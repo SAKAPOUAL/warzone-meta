@@ -1,6 +1,17 @@
 {
   "schemaVersion": 1,
-  "verified": false,
-  "entries": [],
-  "source": "https://www.callofduty.com/patchnotes"
+  "verified": true,
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "title": "Correctifs Warzone",
+      "summary": "Ajustements audio pour mieux distinguer les déplacements adverses et alliés ; correctifs des plaques, des rachats en Résurgence et de la stabilité."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Saison 1 Reloaded",
+      "summary": "Lancement de la mise à jour de mi-saison et de l’événement War on Christmas."
+    }
+  ],
+  "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
 }
