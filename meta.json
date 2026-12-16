@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "reportedDate": "2026-12-16",
+  "verified": false,
+  "automaticUpdate": false,
+  "groups": [
+    [
+      "long",
+      "Longue distance",
+      "#55e5a5",
+      [
+        [
+          "Axion",
+          "52",
+          "S+"
+        ],
+        [
+          "HAN 86",
+          "4",
+          "S"
+        ],
+        [
+          "Cronen Osprey",
+          "Passe de combat",
+          "A"
+        ],
+        [
+          "Kastov 762",
+          "34",
+          "A"
+        ],
+        [
+          "M4",
+          "14",
+          "A"
+        ]
+      ]
+    ],
+    [
+      "short",
+      "Courte distance",
+      "#ffad62",
+      [
+        [
+          "CSG-35",
+          "Palier 36",
+          "S+"
+        ],
+        [
+          "PPSh-41",
+          "30*",
+          "S"
+        ],
+        [
+          "WZ.55 Striga",
+          "18*",
+          "S"
+        ],
+        [
+          "ISO Nightshade",
+          "4",
+          "A"
+        ],
+        [
+          "VEL 46",
+          "5*",
+          "A"
+        ]
+      ]
+    ],
+    [
+      "sniper",
+      "Snipers",
+      "#bca0ff",
+      [
+        [
+          "Mosin-Nagant",
+          "36",
+          "S"
+        ],
+        [
+          "KG-7 Vulcan",
+          "4",
+          "S"
+        ],
+        [
+          "Astaroth .57",
+          "25*",
+          "A"
+        ]
+      ]
+    ]
+  ],
+  "builds": [
+    [
+      "Axion",
+      "long",
+      "Niveau joueur 52",
+      [
+        [
+          "Lunette",
+          "Locus PX3 Canted",
+          "À confirmer"
+        ],
+        [
+          "Bouche",
+          "FSS IS300",
+          "28"
+        ],
+        [
+          "Canon",
+          "SA DMN-L 30″",
+          "6"
+        ],
+        [
+          "Accessoire canon",
+          "FSS Fireline",
+          "7"
+        ],
+        [
+          "Chargeur",
+          "Tambour 100 cartouches",
+          "À confirmer"
+        ]
+      ]
+    ],
+    [
+      "CSG-35",
+      "short",
+      "Passe de combat · palier 36",
+      [
+        [
+          "Bouche",
+          "EXP Forage-Hvy",
+          "35"
+        ],
+        [
+          "Accessoire canon",
+          "CQC Stop",
+          "28"
+        ],
+        [
+          "Chargeur",
+          "40 cartouches",
+          "17"
+        ],
+        [
+          "Crosse",
+          "XRK Slight Stock",
+          "26"
+        ],
+        [
+          "Laser",
+          "SA Laz-500",
+          "40"
+        ]
+      ]
+    ]
+  ]
+}
