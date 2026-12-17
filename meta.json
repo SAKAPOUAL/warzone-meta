@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reportedDate": "2026-12-16",
+  "reportedDate": "2026-12-17",
   "verified": false,
   "automaticUpdate": false,
   "groups": [
@@ -21,7 +21,7 @@
         ],
         [
           "Cronen Osprey",
-          "Passe de combat",
+          "Palier 16",
           "A"
         ],
         [
@@ -99,60 +99,28 @@
       [
         [
           "Lunette",
-          "Locus PX3 Canted",
-          "À confirmer"
+          "LOCUS PX3 INCLINÉ",
+          "20"
         ],
         [
           "Bouche",
           "FSS IS300",
-          "28"
+          "27/28 (à confirmer)"
         ],
         [
           "Canon",
-          "SA DMN-L 30″",
-          "6"
-        ],
-        [
-          "Accessoire canon",
-          "FSS Fireline",
-          "7"
+          "CRONEN DC-FORGE 40",
+          "40"
         ],
         [
           "Chargeur",
-          "Tambour 100 cartouches",
-          "À confirmer"
-        ]
-      ]
-    ],
-    [
-      "CSG-35",
-      "short",
-      "Passe de combat · palier 36",
-      [
-        [
-          "Bouche",
-          "EXP Forage-Hvy",
-          "35"
-        ],
-        [
-          "Accessoire canon",
-          "CQC Stop",
-          "28"
-        ],
-        [
-          "Chargeur",
-          "40 cartouches",
-          "17"
+          "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
+          "37"
         ],
         [
           "Crosse",
-          "XRK Slight Stock",
-          "26"
-        ],
-        [
-          "Laser",
-          "SA Laz-500",
-          "40"
+          "CROSSE TA HARROW",
+          "1"
         ]
       ]
     ],
@@ -187,6 +155,358 @@
           "69–70 (à confirmer)"
         ]
       ]
+    ],
+    [
+      "Cronen Osprey",
+      "long",
+      "Passe de combat · palier 16",
+      [
+        [
+          "Lunette",
+          "LOCUS PX3 INCLINÉ",
+          "32/64 (à confirmer)"
+        ],
+        [
+          "Bouche",
+          "FSS IS300",
+          "21/43 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "IO-556 TAC 18\"",
+          "29/54 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR DE 60 CARTOUCHES",
+          "8/42 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "FT STALWART MK2",
+          "22/50 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "Kastov 762",
+      "long",
+      "Niveau joueur 34",
+      [
+        [
+          "Lunette",
+          "LOCUS PX3 INCLINÉ",
+          "19/20 (à confirmer)"
+        ],
+        [
+          "Bouche",
+          "Gauge-12 Mono (Calibre 12 Mono)",
+          "31/34 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "HAEBANG MT-414 MM",
+          "13/14 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR DE 45 CARTOUCHES DE 7,62",
+          "9/10 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "HANBIT BLITZ V.9",
+          "63/67 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "M4",
+      "long",
+      "Niveau joueur 14",
+      [
+        [
+          "Lunette",
+          "LOCUS PX3 INCLINÉ",
+          "45/46 (à confirmer)"
+        ],
+        [
+          "Bouche",
+          "FSS IS300",
+          "3/4 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "16\" HIGHMARK BARREL",
+          "17/18 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+          "38/39 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "CROSSE DEMO HVR2",
+          "5/6 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "CSG-35",
+      "short",
+      "Passe de combat · palier 36",
+      [
+        [
+          "Bouche",
+          "EXP FORAGE-HVY",
+          "32/35 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR DE 40 CARTOUCHES",
+          "6/17 (à confirmer)"
+        ],
+        [
+          "Poignée arrière",
+          "MATUZEK FIRE-PRO",
+          "38"
+        ],
+        [
+          "Crosse",
+          "CROSSE LÉGÈRE XRK",
+          "18/26 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "SA LAZ-500",
+          "39/40 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "PPSh-41",
+      "short",
+      "Niveau joueur 30 (table officielle ; à confirmer en jeu)",
+      [
+        [
+          "Lunette",
+          "SZ PRIMA-4 POINT ROUGE",
+          "39/40 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "HANBIT CHIMMUK-INTR",
+          "4/5 (à confirmer)"
+        ],
+        [
+          "Accessoire canon",
+          "POIGNÉE FSS TAC90",
+          "1/2 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "MT-L5 JINHWA",
+          "40/41 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "SCHLAGER VISIV-5",
+          "3/4 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "WZ.55 Striga",
+      "short",
+      "Niveau joueur 18 (table officielle ; à confirmer en jeu)",
+      [
+        [
+          "Bouche",
+          "RX-5 OVERSTRIKE",
+          "39/40 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "GW SENDER 500",
+          "4/5 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+          "48/49 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "EXP NARROW-LITE",
+          "1/2 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "SCHLAGER VISIV-5",
+          "31/32 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "ISO Nightshade",
+      "short",
+      "Niveau joueur 4",
+      [
+        [
+          "Bouche",
+          "XRK HERDER 40",
+          "16/17 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "RT OUTRIDE-X 8\"",
+          "21/22 (à confirmer)"
+        ],
+        [
+          "Accessoire canon",
+          "POIGNÉE FSS TAC90",
+          "54/55 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+          "52/53 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "SCHLAGER VISIV-5",
+          "42/43 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "VEL 46",
+      "short",
+      "Niveau joueur 5 (table officielle ; à confirmer en jeu)",
+      [
+        [
+          "Bouche",
+          "TA LIGHTNING R3M",
+          "34/35 (à confirmer)"
+        ],
+        [
+          "Accessoire canon",
+          "POIGNÉE FSS TAC90",
+          "45/46 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+          "32/33 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "CROSSE EXP U-TURN",
+          "36/37 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "XRK CLUTCH-LS",
+          "38/39 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "Mosin-Nagant",
+      "sniper",
+      "Niveau joueur 36",
+      [
+        [
+          "Lunette",
+          "SCHLAGER X7",
+          "33"
+        ],
+        [
+          "Bouche",
+          "FTAC SILENT RECON",
+          "34"
+        ],
+        [
+          "Canon",
+          "CANON MOSIN K025",
+          "2/3 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "XRK CLUTCH-LS",
+          "19/20 (à confirmer)"
+        ],
+        [
+          "Munitions",
+          "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+          "17/18 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "KG-7 Vulcan",
+      "sniper",
+      "Niveau joueur 4",
+      [
+        [
+          "Bouche",
+          "Gauge-12 Mono (Calibre 12 Mono)",
+          "31/32 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "HAEBANG RMT762 29\"",
+          "42/43 (à confirmer)"
+        ],
+        [
+          "Crosse",
+          "BRUEN KG-7 MK. IV",
+          "26/28 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "XRK CLUTCH-LS",
+          "58/59 (à confirmer)"
+        ],
+        [
+          "Munitions",
+          "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+          "70/71 (à confirmer)"
+        ]
+      ]
+    ],
+    [
+      "Astaroth .57",
+      "sniper",
+      "Niveau joueur 25 (table officielle ; à confirmer en jeu)",
+      [
+        [
+          "Bouche",
+          "USENKO 900 BL-X",
+          "33"
+        ],
+        [
+          "Canon",
+          "FTAC Harbinger 45",
+          "22"
+        ],
+        [
+          "Crosse",
+          "USENKO V8-LKR",
+          "2/3 (à confirmer)"
+        ],
+        [
+          "Laser",
+          "XRK CLUTCH-LS",
+          "27"
+        ],
+        [
+          "Munitions",
+          "MUNITIONS HAUTE VITESSE CAL .57",
+          "50"
+        ]
+      ]
     ]
   ],
   "buildSources": {
@@ -213,6 +533,241 @@
       ],
       "verifiedAttachments": true,
       "verifiedUnlockLevels": false
+    },
+    "Axion": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/axion-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-axion/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu. Les niveaux contradictoires de l'ancienne fiche provisoire sont aussi indiqués lorsqu'il s'agit du même accessoire."
+    },
+    "Cronen Osprey": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/cronen-osprey-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-cronen-osprey/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "Kastov 762": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/kastov-762-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-kastov-762/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "M4": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/m4-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-m4/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "CSG-35": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/csg-35-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-csg-35/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu. Les niveaux contradictoires de l'ancienne fiche provisoire sont aussi indiqués lorsqu'il s'agit du même accessoire."
+    },
+    "PPSh-41": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/ppsh-41-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-ppsh-41/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "WZ.55 Striga": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/wz55-striga-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-wz55-striga/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "ISO Nightshade": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/iso-nightshade-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-iso-nightshade/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "VEL 46": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/vel-46-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-vel-46/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "Mosin-Nagant": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/mosin-nagant-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-mosin-nagant/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "KG-7 Vulcan": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/kg-7-vulcan-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-kg-7-vulcan/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+    },
+    "Astaroth .57": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://wzstats.gg/fr/best-loadouts/astaroth-57-mw4",
+          "checkedDate": "2026-12-17"
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-astaroth-57/",
+          "checkedDate": "2026-12-17"
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false,
+      "notes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
     }
-  }
+  },
+  "rankingSources": [
+    {
+      "url": "https://wzstats.gg/fr",
+      "checkedDate": "2026-12-17",
+      "notes": "Classement général Battle Royale, Saison 1 Rechargée ; 13 rangs recoupés sur la liste. S+ désigne notre choix no 1 longue et courte distance, S les autres armes classées META."
+    }
+  ],
+  "unlockSources": [
+    {
+      "url": "https://www.callofduty.com/uk/en/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+      "checkedDate": "2026-12-17",
+      "notes": "Niveaux des armes de base selon les tableaux officiels. VEL 46, WZ.55 Striga, PPSh-41 et Astaroth .57 nécessitent une confirmation en jeu, car d'autres tableaux divergent."
+    },
+    {
+      "url": "https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles",
+      "checkedDate": "2026-12-17",
+      "notes": "Paliers des deux armes saisonnières."
+    }
+  ]
 }
