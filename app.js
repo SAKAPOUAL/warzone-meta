@@ -8,7 +8,7 @@ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=
 try{
 const [meta,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
 if(!Array.isArray(meta.groups)||!Array.isArray(meta.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
-const colors={long:'#8dcbe8',short:'#f3a18d',sniper:'#c3b6ea'};
+const colors={long:'#82bdd9',short:'#ef956d',sniper:'#c3b6ea'};
 const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):d||'Non daté';
 $('stamp').innerHTML='Relevé '+esc(date(meta.reportedDate))+'<br><strong>'+ (meta.verified?'Vérifié':'À confirmer')+'</strong>';
 const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
