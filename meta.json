@@ -155,6 +155,64 @@
           "40"
         ]
       ]
+    ],
+    [
+      "HAN 86",
+      "long",
+      "Niveau joueur 4",
+      [
+        [
+          "Lunette",
+          "Locus PX3 incliné",
+          "19–20 (à confirmer)"
+        ],
+        [
+          "Bouche",
+          "FSS IS300",
+          "5–6 (à confirmer)"
+        ],
+        [
+          "Canon",
+          "Hanbit Lightning-7 465 mm",
+          "17–18 (à confirmer)"
+        ],
+        [
+          "Chargeur",
+          "Chargeur à tambour de 60 cartouches",
+          "9–10 (à confirmer)"
+        ],
+        [
+          "Munitions",
+          "Haute vitesse 5,56 OTAN",
+          "69–70 (à confirmer)"
+        ]
+      ]
     ]
-  ]
+  ],
+  "buildSources": {
+    "HAN 86": {
+      "checkedDate": "2026-12-17",
+      "mode": "Warzone Battle Royale et Résurgence",
+      "season": "Saison 1 Rechargée",
+      "sources": [
+        {
+          "url": "https://ssr.wzstats.gg/fr/best-loadouts/han-86-mw4",
+          "checkedDate": "2026-12-17",
+          "notes": "Configuration et classement longue distance n°2 ; niveaux 19, 5, 17, 9, 69."
+        },
+        {
+          "url": "https://www.cod-france.com/classes/warzone-han-86/",
+          "checkedDate": "2026-12-17",
+          "notes": "Même configuration ; niveaux 20, 6, 18, 10, 70 dans le résultat daté du 16 décembre. Écart à vérifier en jeu."
+        },
+        {
+          "url": "https://infil.app/loadouts/han-86/",
+          "checkedDate": "2026-12-17",
+          "notes": "Déblocage joueur niveau 4 ; confirme bouche, canon et munitions, propose un autre viseur et chargeur."
+        }
+      ],
+      "verifiedAttachments": true,
+      "verifiedUnlockLevels": false
+    }
+  }
 }
