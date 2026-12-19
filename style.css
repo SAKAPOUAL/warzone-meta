@@ -27,10 +27,21 @@ main{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-left:max(14px
 @media(min-width:760px){main{padding-top:calc(24px + env(safe-area-inset-top,0px));padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}}
 
 /* Sélecteur de mode — fond distinct uniquement sur l'onglet Méta. */
-.game-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border:1px solid var(--line);border-radius:13px;background:#14212b;margin:0 0 10px}
-.game-switch button{min-height:44px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--muted);font:inherit;font-weight:800;cursor:pointer;box-shadow:none}
-.game-switch button[aria-pressed=true]{background:#263947;color:var(--ink);border-color:#7793a4}
-.game-switch button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 body[data-page="meta"][data-game-mode="resurgence"]{background:radial-gradient(ellipse at 86% 0,#443139 0,transparent 42%),radial-gradient(ellipse at 0 20%,#2d293b 0,transparent 45%),#211e2c}
 .mode-status{font-size:11px;margin:6px 0}
 #modecontent[hidden],#modeempty[hidden],#modestatus[hidden]{display:none}
+
+/* Interrupteur compact BR / Résurgence dans l’en-tête. */
+header>.game-switch{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:0 0 auto;min-height:44px;padding:0;border:0;background:transparent;box-shadow:none;margin:0;}
+header>.game-switch[hidden]{display:none}
+.game-switch:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.game-label{font-size:10px;font-weight:800;letter-spacing:.15px;color:var(--muted);line-height:1;white-space:nowrap}
+.game-track{position:relative;display:block;width:46px;height:26px;flex:0 0 46px;border-radius:20px;background:#385d72;border:1px solid #6b95a9;transition:background .18s ease,border-color .18s ease}
+.game-thumb{position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#f4f3f0;box-shadow:0 2px 4px #0005;transition:transform .18s ease}
+.game-switch[aria-checked=false] .game-label-br{color:var(--blue)}
+.game-switch[aria-checked=true] .game-label-resu{color:var(--coral)}
+.game-switch[aria-checked=true] .game-track{background:#a96140;border-color:#df956f}
+.game-switch[aria-checked=true] .game-thumb{transform:translateX(20px)}
+@media(max-width:370px){header{gap:4px}.brandline .brand{font-size:20px}.brandline .refresh-page{flex-basis:38px;width:38px}.game-label{font-size:9px}.game-track{width:42px;flex-basis:42px}.game-switch[aria-checked=true] .game-thumb{transform:translateX(16px)}}
+@media(max-width:330px){.brandline .brand{font-size:18px}.brandline .refresh-page{flex-basis:34px;width:34px}header>.game-switch{gap:3px}}
+@media(prefers-reduced-motion:reduce){.game-track,.game-thumb{transition:none}}
