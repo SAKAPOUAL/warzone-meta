@@ -27,7 +27,8 @@ main{padding-top:calc(16px + env(safe-area-inset-top,0px));padding-left:max(14px
 @media(min-width:760px){main{padding-top:calc(24px + env(safe-area-inset-top,0px));padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}}
 
 /* Sélecteur de mode — fond distinct uniquement sur l'onglet Méta. */
-body[data-page="meta"][data-game-mode="resurgence"]{background:radial-gradient(ellipse at 86% 0,#443139 0,transparent 42%),radial-gradient(ellipse at 0 20%,#2d293b 0,transparent 45%),#211e2c}
+body[data-page="meta"][data-game-mode="br"]{background:radial-gradient(ellipse at 85% 0,#1b344c 0,transparent 42%),radial-gradient(ellipse at 0 20%,#142a3e 0,transparent 45%),#101c2c}
+body[data-page="meta"][data-game-mode="resurgence"]{background:radial-gradient(ellipse at 86% 0,#602629 0,transparent 48%),radial-gradient(ellipse at 0 20%,#3c1b22 0,transparent 48%),#26171d}
 .mode-status{font-size:11px;margin:6px 0}
 #modecontent[hidden],#modeempty[hidden],#modestatus[hidden]{display:none}
 
