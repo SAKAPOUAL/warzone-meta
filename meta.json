@@ -924,5 +924,140 @@
       "note": "Classe multijoueur documentée ; performance Warzone non validée",
       "verifiedUnlockLevel": false
     }
-  ]
+  ],
+  "resurgence": {
+    "reportedDate": "2026-12-19",
+    "verified": false,
+    "rankingCheckedDate": "2026-12-19",
+    "groups": [
+      [
+        "long",
+        "Longue distance",
+        "#55e5a5",
+        [
+          [
+            "Axion",
+            "52",
+            "S+"
+          ],
+          [
+            "HAN 86",
+            "4",
+            "S"
+          ],
+          [
+            "Kastov 762",
+            "34",
+            "S"
+          ],
+          [
+            "Cronen Osprey",
+            "Palier 16",
+            "A"
+          ],
+          [
+            "M4",
+            "14",
+            "A"
+          ]
+        ]
+      ],
+      [
+        "short",
+        "Courte distance",
+        "#ffad62",
+        [
+          [
+            "CSG-35",
+            "Palier 36",
+            "S+"
+          ],
+          [
+            "PPSh-41",
+            "30*",
+            "S"
+          ],
+          [
+            "WZ.55 Striga",
+            "18*",
+            "A"
+          ],
+          [
+            "ISO Nightshade",
+            "4",
+            "A"
+          ],
+          [
+            "VEL 46",
+            "5*",
+            "A"
+          ]
+        ]
+      ],
+      [
+        "sniper",
+        "Snipers",
+        "#bca0ff",
+        [
+          [
+            "Mosin-Nagant",
+            "36",
+            "S"
+          ],
+          [
+            "KG-7 Vulcan",
+            "4",
+            "A"
+          ],
+          [
+            "Astaroth .57",
+            "25*",
+            "A"
+          ]
+        ]
+      ]
+    ],
+    "rankingSources": [
+      {
+        "url": "https://wzstats.gg/warzone/meta/resurgence",
+        "checkedDate": "2026-12-19",
+        "notes": "Classement Résurgence non classée, Saison 1 Rechargée. Courte distance filtrée aux mitraillettes, JAK 12 exclu. Ordre et tiers relevés sur une seule source spécialisée ; confirmation indépendante en attente."
+      },
+      {
+        "url": "https://ssr.wzstats.gg/warzone/meta/resurgence/loadouts",
+        "checkedDate": "2026-12-19",
+        "notes": "Confirme les duos Axion/CSG-35 et Mosin-Nagant/Axion ; même éditeur."
+      }
+    ],
+    "builds": [],
+    "buildSources": {},
+    "rankingHistory": [
+      {
+        "date": "2026-12-19",
+        "source": "https://wzstats.gg/warzone/meta/resurgence",
+        "scope": "Warzone Résurgence · MW4 · courte distance : mitraillettes",
+        "groups": {
+          "long": [
+            "Axion",
+            "HAN 86",
+            "Kastov 762",
+            "Cronen Osprey",
+            "M4"
+          ],
+          "short": [
+            "CSG-35",
+            "PPSh-41",
+            "WZ.55 Striga",
+            "ISO Nightshade",
+            "VEL 46"
+          ],
+          "sniper": [
+            "Mosin-Nagant",
+            "KG-7 Vulcan",
+            "Astaroth .57"
+          ]
+        }
+      }
+    ]
+  }
 }
