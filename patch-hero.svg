@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132633"/><stop offset=".55" stop-color="#466172"/><stop offset=".83" stop-color="#a8755b"/><stop offset="1" stop-color="#223540"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#e0aa7b" stop-opacity=".75"/><stop offset="1" stop-color="#d89a6d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#607680"/><stop offset=".45" stop-color="#354956"/><stop offset="1" stop-color="#14232d"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#baa080"/><stop offset=".55" stop-color="#65727a"/><stop offset="1" stop-color="#24343c"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#0e1922" stop-opacity="0"/><stop offset="1" stop-color="#0e1922" stop-opacity=".9"/></linearGradient>
+ <filter id="fog"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="260" fill="url(#sky)"/>
+<ellipse cx="474" cy="96" rx="206" ry="115" fill="url(#glow)"/>
+<path d="M0 160V131H37V107H65V145H95V104H125V127H145V91H179V118H205V78H236V128H260V96H285V130H307V105H346V132H369V96H402V125H440V102H467V147H500V118H540V145H565V111H592V135H640V184H0Z" fill="#243843" opacity=".8"/>
+<path d="M0 183L115 160 245 170 345 156 478 164 640 149V260H0Z" fill="#23343e"/>
+<g opacity=".35" fill="#a8a49a" filter="url(#fog)"><ellipse cx="230" cy="183" rx="150" ry="22"/><ellipse cx="542" cy="199" rx="112" ry="18"/></g>
+<path d="M30 243L222 179M186 260L349 181M588 240L497 181" fill="none" stroke="#71808a" stroke-width="2" opacity=".22"/>
+<!-- Original, fictional armored patrol vehicle -->
+<g transform="translate(165 24)" stroke-linejoin="round">
+ <ellipse cx="259" cy="199" rx="194" ry="19" fill="#0b151d" opacity=".75"/>
+ <!-- far wheels -->
+ <g fill="#101b23" stroke="#34434a" stroke-width="3"><circle cx="124" cy="170" r="31"/><circle cx="323" cy="170" r="32"/><circle cx="395" cy="164" r="29"/></g>
+ <!-- hull and front face -->
+ <path d="M59 128L123 95 350 83 417 116 432 151 407 178 100 185 50 158Z" fill="#192b36" stroke="#526571" stroke-width="2"/>
+ <path d="M59 128L123 95 350 83 390 111 330 135 111 145Z" fill="url(#steel)" stroke="#6b7b82" stroke-width="2"/>
+ <path d="M50 130L111 145 100 185 50 158Z" fill="#283c48" stroke="#4d626e" stroke-width="2"/>
+ <!-- angular passenger compartment -->
+ <path d="M123 95L173 42 310 33 350 83 330 135 140 143 111 117Z" fill="url(#steel)" stroke="#667b86" stroke-width="2.6"/>
+ <path d="M173 42L310 33 329 51 164 62Z" fill="#788789" stroke="#536872" stroke-width="2"/>
+ <path d="M131 97L168 60 214 58 196 94Z" fill="url(#glass)" stroke="#192a35" stroke-width="5"/>
+ <path d="M224 57L297 52 323 83 279 95 212 96Z" fill="url(#glass)" stroke="#192a35" stroke-width="5"/>
+ <path d="M211 104L326 99 311 137 204 143Z" fill="#374c57" stroke="#6a7981" stroke-width="2"/>
+ <path d="M257 103L250 140M276 109h16" stroke="#152932" stroke-width="3" fill="none"/>
+ <path d="M333 96L381 111 419 127 402 158 333 153Z" fill="#263946" stroke="#526572" stroke-width="2"/>
+ <path d="M351 107L390 120 381 137 344 130Z" fill="#152631" stroke="#5d727c" stroke-width="2"/>
+ <path d="M110 149L330 139 403 157 390 174 104 181Z" fill="#121f29" stroke="#4c606c" stroke-width="2"/>
+ <path d="M61 139L93 147 90 155 59 148Z" fill="#e1ae79" stroke="#655346" stroke-width="2"/>
+ <path d="M62 158L91 166M120 146L193 141M326 145L374 151" stroke="#92a1a1" opacity=".6" stroke-width="2.5"/>
+ <!-- near wheels -->
+ <g stroke="#4c5c65" stroke-width="3" fill="#101920"><circle cx="143" cy="174" r="38"/><circle cx="344" cy="169" r="38"/></g>
+ <g fill="#263741" stroke="#62717a" stroke-width="2.5"><circle cx="143" cy="174" r="22"/><circle cx="344" cy="169" r="22"/></g>
+ <g fill="#9b9d92" opacity=".7"><circle cx="143" cy="174" r="8"/><circle cx="344" cy="169" r="8"/></g>
+ <g fill="none" stroke="#40505a" stroke-width="3" stroke-dasharray="6 6"><circle cx="143" cy="174" r="31"/><circle cx="344" cy="169" r="31"/></g>
+ <path d="M329 47L335 5" stroke="#25343c" stroke-width="2"/>
+</g>
+<g fill="#b4a69a" opacity=".25" filter="url(#fog)"><ellipse cx="321" cy="233" rx="185" ry="11"/><ellipse cx="558" cy="238" rx="83" ry="15"/></g>
+<rect width="640" height="260" fill="url(#fade)"/>
+</svg>
