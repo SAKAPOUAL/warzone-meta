@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="SAKAPOUAL, THEJOCKILER, ANTOINELOTHBROK et MIKAZABCD à bord d'un hélicoptère fictif ; CARLITOS37400 accroché au patin d'atterrissage">
+<defs>
+<linearGradient id="sky" x2="1" y2=".75"><stop stop-color="#0e1922"/><stop offset="1" stop-color="#271d2a"/></linearGradient>
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#ba6557" stop-opacity=".08"/><stop offset="1" stop-color="#b77559" stop-opacity=".65"/></linearGradient>
+<linearGradient id="body" x2=".95" y2="1"><stop stop-color="#78838a"/><stop offset=".45" stop-color="#4a5765"/><stop offset="1" stop-color="#263743"/></linearGradient>
+<linearGradient id="window" x2="1" y2="1"><stop stop-color="#405867"/><stop offset="1" stop-color="#132633"/></linearGradient>
+<clipPath id="cabin"><path d="M470 121Q481 94 503 92H543L535 166H460Z M555 97H744V166H550Z"/></clipPath>
+</defs>
+<rect width="900" height="300" fill="url(#sky)"/>
+<path d="M415 178l65-8 43 7 52-14 40 4 47-16 51 9 44-12 40 5 103-10v100H415Z" fill="url(#dusk)"/>
+<path d="M350 270v-16h38v-11h23v10h22v-33h33v26h17v-49h7v-14h3v14h9v39h22v24h19v-15h36v-28h39v18h22v-45h9v-14h3v14h9v38h13v-10h35v35h22v-14h30v-25h23v31h34v-15h23v11h37v45H350Z" fill="#26313d" opacity=".8"/>
+<path d="M330 285l210-24 220 9 140-13v43H330Z" fill="#172632"/>
+<!-- Helicopter silhouette, original stylised fictional vehicle. -->
+<g stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="631" cy="68" rx="211" ry="5" fill="#9ea8ac" opacity=".12"/>
+<path d="M433 65l194-4 199 4-196 6Z" fill="#53636e" stroke="#84939a" stroke-width="1.5"/>
+<path d="M628 65v23" stroke="#6b7984" stroke-width="7"/><path d="M598 82h58l10 13h-81Z" fill="#4a5b68" stroke="#6b7b85" stroke-width="2"/>
+<!-- tail and rotor -->
+<path d="M737 116l108-27 21 5-9 24-105 43Z" fill="url(#body)" stroke="#657682" stroke-width="2"/>
+<path d="M842 91l4-34 20-10 4 61Z" fill="#586b76" stroke="#71838e" stroke-width="2"/>
+<circle cx="861" cy="82" r="20" fill="#263440" stroke="#6a7c86" stroke-width="2"/><path d="M861 61v42m-21-21h42" stroke="#819098" stroke-width="4"/><circle cx="861" cy="82" r="5" fill="#c3a36a"/>
+<!-- hull -->
+<path d="M444 153q6-39 39-60l33-9h195q35 2 50 19l17 30-7 32-29 17H493q-33-2-49-29Z" fill="url(#body)" stroke="#73818b" stroke-width="2.5"/>
+<path d="M470 121q11-27 33-29h40l-8 74h-75Z" fill="url(#window)" stroke="#202f3b" stroke-width="4"/>
+<path d="M555 97h189v69H550Z" fill="#14232d" stroke="#1a2934" stroke-width="4"/>
+<g clip-path="url(#cabin)"><g transform="translate(493 103) scale(0.75)">
+  <path d="M-24 73Q-18 53 4 49h17q21 4 26 24v29h-71Z" fill="#455567"/>
+  <path d="M-7 44L-9 24 6 8 30 9 39 30 31 51 12 59Z" fill="#162632"/>
+  <path d="M-14 28Q-15 5 5-1 27-9 42 13L46 29 29 23-7 33Z" fill="#556777"/>
+  <g transform="translate(-1 -4) rotate(25)"><rect x="-7" y="-11" width="11" height="22" rx="4" fill="#2b4052"/><rect x="7" y="-12" width="11" height="22" rx="4" fill="#405368"/><path d="M-7 2H4v5H-7ZM7 1h11v5H7Z" fill="#b3975e"/></g>
+  <path d="M-7 31l38-8 7 8-11 13-29-4Z" fill="#0c1923"/>
+  <path d="M-6 31l35-8 2 3-35 7Z" fill="#b47e57"/>
+  <path d="M1 43l28-1-10 14-9 1Z" fill="#243542"/>
+  <path d="M0 63l12 29h9L10 61Z" fill="#b49a65"/>
+  <path d="M-18 70l-27 12 2 11 36-9 8-13Z" fill="#475b69"/>
+ </g>
+<g transform="translate(562 104) scale(0.7)">
+  <path d="M-21 75q4-23 23-26h17q22 4 26 26v28h-66Z" fill="#304657"/>
+  <path d="M-4 49L-8 31 1 8 29 9 38 29 25 54 11 59Z" fill="#14212b"/>
+  <path d="M-12 30Q-15 9 6 1 26-6 39 13l4 15-12 3-37 4Z" fill="#667a89"/>
+  <path d="M-6 31l33-6 6 8-8 11-27-4Z" fill="#091721"/>
+  <path d="M-5 31l30-6 1 3-31 6Z" fill="#c18d63"/>
+  <path d="M3 43l24-1-8 13-9 2Z" fill="#253747"/>
+  <path d="M2 62l10 34h7L12 62Z" fill="#a88c57"/>
+ </g>
+<g transform="translate(628 103) scale(0.69)">
+  <path d="M-21 80Q-17 58 2 50h20q20 8 22 30v28h-65Z" fill="#364b5c"/>
+  <path d="M-13 34Q-18 17-5 4 14-9 33 4l13 22-4 23-21 18-21-9Z" fill="#465a6a"/>
+  <path d="M-7 32l11-19 20-3 13 12 1 22-17 13-17-7Z" fill="#111e29"/>
+  <path d="M2 28l26-6 4 8-27 4Z" fill="#a57c50"/>
+  <path d="M-7 31L3 15 24 11" fill="none" stroke="#aa8d5b" stroke-width="2.5"/>
+  <path d="M-1 67l9 31h7L7 65Z" fill="#a88c57"/>
+ </g>
+<g transform="translate(697 102) scale(0.69)">
+  <path d="M-25 80Q-18 58 1 48h23q22 9 28 32v29h-77Z" fill="#405366"/>
+  <path d="M-8 43L-11 18 2 5 28 4 43 17 42 44 23 62 4 54Z" fill="#23333f"/>
+  <path d="M-15 29L-15 12 1-3 27-4 45 11 49 29 31 28-7 33Z" fill="#657584"/>
+  <path d="M-8 30l39-5 10 5-8 15-36-3Z" fill="#101a22"/>
+  <path d="M-7 30l36-5 2 3-37 5Z" fill="#a97654"/>
+  <path d="M0 46l12 3 19-4-9 13-12 1Z" fill="#40505c"/>
+  <path d="M-7 64l10 30h8L1 64Zm40 0-5 30h8l5-27Z" fill="#a58a56"/>
+ </g></g>
+<path d="M548 94l-9 76m69-72v68m64-68v68m76-71v74" fill="none" stroke="#647787" stroke-width="3"/>
+<path d="M471 114l22-13h42" fill="none" stroke="#91a2ae" stroke-width="1.8" opacity=".65"/>
+<path d="M451 161q25 12 50 13h250l11-12v15l-19 9H493q-27-1-42-17Z" fill="#2b3c49"/>
+<path d="M490 179h250" stroke="#71828a" stroke-width="2"/>
+<path d="M530 165h12m181 0h13" stroke="#d4b77a" stroke-width="3"/>
+<path d="M513 180l-11 17m195-17 8 17" stroke="#89969c" stroke-width="5"/>
+<path d="M482 192q0 10 14 10h240q9 0 14-7" fill="none" stroke="#23323f" stroke-width="9"/>
+<path d="M482 192q0 8 14 8h240q9 0 14-7" fill="none" stroke="#82929b" stroke-width="4"/>
+<circle cx="452" cy="153" r="5" fill="#e1bb79"/>
+</g>
+<!-- Carlitos, hanging by one hand from the skid, boots suspended above the skyline. -->
+<g transform="translate(733 212)" stroke-linejoin="round">
+<path d="M-15 35l12 4-11 20-12 9-7-8 12-14Z" fill="#293d4d" stroke="#152430" stroke-width="1.5"/>
+<path d="M4 35l12 1 8 21-7 13-9-5 4-12-10-6Z" fill="#3c5161" stroke="#152430" stroke-width="1.5"/>
+<path d="M-33 60l9 7-5 7-16-2-2-5ZM8 65l9 5 6 6-4 5-14-4Z" fill="#111e28"/>
+<path d="M-11 7h19l15 11-2 19-17 13-22-9-5-20Z" fill="#435768" stroke="#1d303d" stroke-width="1.5"/>
+<path d="M-13 13l9-2 14 31-6 3Z" fill="#b09b68"/>
+<path d="M14 14L28 2 22-13 18-19 10-17 14-7 17 0 8 9Z" fill="#526575" stroke="#233440" stroke-width="1.6"/>
+<rect x="11" y="-20" width="11" height="11" rx="4" fill="#182630" stroke="#71828a"/>
+<path d="M-20 18l-15 8 3 19 7-1 1-15 10-5Z" fill="#506372" stroke="#263746" stroke-width="1.5"/>
+<g transform="translate(-8 -13) scale(.74)">
+<path d="M-14 25l2-18 20-6 18 12 1 17-11 13-21-3Z" fill="#233542"/>
+<path d="M-19 24q-2-21 17-26 19-4 30 9l5 17-11 3-37 2Z" fill="#657684"/>
+<path d="M-14 26l35-5 6 7-10 10-26-4Z" fill="#0d1b25"/>
+<path d="M-12 26l32-5 2 3-33 5Z" fill="#c6a366"/>
+<path d="M-6 35l23 3-8 8-11-3Z" fill="#2f414f"/>
+</g></g>
+<!-- Existing squad name colours. -->
+<g fill="none" stroke-width="1.8" stroke-linejoin="round" opacity=".9"><path d="M493 31v51l10 18" stroke="#ffac46"/><path d="M568 56v31l7 14" stroke="#64bdff"/><path d="M686 31v46l-48 24" stroke="#c49aff"/><path d="M755 56v25l-42 19" stroke="#79e58b"/><path d="M754 217l-15-6" stroke="#f4dc79"/></g>
+<g fill="#0b1720" fill-opacity=".92">
+<rect x="429" y="6" width="145" height="24" rx="4" stroke="#ffac46" stroke-opacity=".55"/>
+<rect x="590" y="6" width="195" height="24" rx="4" stroke="#c49aff" stroke-opacity=".55"/>
+<rect x="495" y="32" width="157" height="24" rx="4" stroke="#64bdff" stroke-opacity=".55"/>
+<rect x="681" y="32" width="154" height="24" rx="4" stroke="#79e58b" stroke-opacity=".55"/>
+<rect x="751" y="208" width="145" height="24" rx="4" stroke="#f4dc79" stroke-opacity=".7"/>
+</g>
+<g font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="550" text-anchor="middle" paint-order="stroke fill" stroke="#0e1922" stroke-width=".6">
+<text x="501.5" y="24" textLength="133" lengthAdjust="spacingAndGlyphs" fill="#ffac46">SAKAPOUAL</text>
+<text x="687.5" y="24" textLength="183" lengthAdjust="spacingAndGlyphs" fill="#c49aff">ANTOINELOTHBROK</text>
+<text x="573.5" y="50" textLength="145" lengthAdjust="spacingAndGlyphs" fill="#64bdff">THEJOCKILER</text>
+<text x="758" y="50" textLength="142" lengthAdjust="spacingAndGlyphs" fill="#79e58b">MIKAZABCD</text>
+<text x="823.5" y="226" textLength="133" lengthAdjust="spacingAndGlyphs" fill="#f4dc79">CARLITOS37400</text>
+</g></svg>

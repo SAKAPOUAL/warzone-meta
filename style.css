@@ -11,10 +11,8 @@
 .patchhero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:122px;padding:14px 12px;margin:0 0 12px;border:1px solid var(--line);border-radius:12px;background-color:var(--bg);background-image:linear-gradient(90deg,#0e1922 0%,#0e1922f0 24%,#0e1922b8 43%,#0e192219 75%,transparent 100%),url("patch-squad.svg?v=thin-tags");background-repeat:no-repeat;background-position:center,right center;background-size:cover,auto 100%}.patchhero h1{position:relative;margin:0;font-size:clamp(24px,6.6vw,36px);line-height:1.04;font-weight:950;letter-spacing:-.8px;text-shadow:0 2px 6px #0009}.patchhero h1 em{color:var(--coral);font-style:italic}.patchhero p{position:relative;max-width:52%;margin:7px 0 0;font-size:12px;line-height:1.3;color:#e0e6ea;text-shadow:0 1px 5px #0009}.patchhero:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,var(--gold),transparent 55%,var(--blue));opacity:.6;pointer-events:none}@media(min-width:760px){.patchhero{min-height:156px;padding:20px;background-size:cover,auto 116%}.patchhero p{max-width:48%;font-size:14px}.patchhero h1{font-size:36px}}
 
 /* Dimensions communes des bandeaux Méta et Patch notes */
-.patchhero{height:122px;min-height:122px}.metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("hero-meta-squad.svg?v=thin-tags")}.metahero h1{font-size:clamp(22px,6.6vw,28px)}.metahero p{max-width:76%}@media(min-width:760px){.patchhero{height:156px;min-height:156px}.metahero h1{font-size:36px}}
+.patchhero{height:122px;min-height:122px}.metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("patch-squad.svg?v=thin-tags")}.metahero h1{font-size:clamp(22px,6.6vw,28px)}.metahero p{max-width:76%}@media(min-width:760px){.patchhero{height:156px;min-height:156px}.metahero h1{font-size:36px}}
 
-/* Garder tous les pseudos visibles sur le bandeau escouade. */
-#patch .patchhero{background-size:cover,auto 100%}
 
 /* Garder les cinq silhouettes debout entièrement visibles. */
 #meta .metahero{background-size:cover,auto 100%}
@@ -72,3 +70,10 @@ body[data-page="patch"]{background:radial-gradient(ellipse at 86% 0,#8a741b 0,tr
 
 /* Navigation prioritaire : accès direct aux trois modes, Patch notes secondaires. */
 .patch-shortcut{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex-shrink:0;min-height:44px;padding:4px 8px;border:0;background:transparent;color:var(--gold);font-size:12px;font-weight:650;white-space:nowrap;box-shadow:none}.patch-shortcut svg{width:18px;height:18px}.patch-shortcut:hover,.patch-shortcut[aria-current="page"]{background:#d7bb8319;border-radius:9px}.mode-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.mode-nav button{min-height:56px;font-size:13px;font-weight:800;gap:4px;--mode-color:var(--blue)}.mode-nav button[data-game="resurgence"]{--mode-color:var(--coral)}.mode-nav button[data-game="multiplayer"]{--mode-color:#a9c49b}.mode-nav button svg{color:var(--mode-color);width:22px;height:22px}.mode-nav button[aria-pressed="true"]{color:var(--mode-color);border-color:var(--mode-color);background:linear-gradient(145deg,color-mix(in srgb,var(--mode-color) 20%,#14212b),#172630)}@media(max-width:350px){.patch-shortcut{font-size:11px;padding:4px 3px;gap:4px}.patch-shortcut svg{width:16px;height:16px}}
+
+/* Illustrations originales propres aux trois modes Méta. */
+body[data-game-mode="br"] #meta .metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("patch-squad.svg?v=thin-tags")}
+body[data-game-mode="resurgence"] #meta .metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("hero-resurgence-heli.svg?v=1")}
+body[data-game-mode="multiplayer"] #meta .metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("hero-meta-squad.svg?v=thin-tags")}
+/* Patch notes : titre simple, aucun bandeau. */
+.patch-heading{margin:8px 0 4px;font-size:clamp(25px,6.6vw,36px);line-height:1.15;font-weight:950;letter-spacing:-.8px}.patch-heading em{color:var(--gold);font-style:italic}.patch-intro{margin:0 0 12px;color:#f0e5c4;font-size:13px}
