@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Soldat tactique anonyme à visière opaque sur fond urbain">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#0e1922"/><stop offset="1" stop-color="#111f2a"/></linearGradient>
+ <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9b624c" stop-opacity=".2"/><stop offset="1" stop-color="#c78058"/></linearGradient>
+ <linearGradient id="helmet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#667384"/><stop offset="1" stop-color="#465365"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#253540"/><stop offset=".45" stop-color="#101c27"/><stop offset="1" stop-color="#0a151d"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".65" stop-color="#0e1922" stop-opacity="0"/><stop offset="1" stop-color="#0e1922" stop-opacity=".23"/></linearGradient>
+</defs>
+<rect width="900" height="300" fill="url(#sky)"/>
+<!-- A quiet dusk skyline, kept behind the original anonymous silhouette. -->
+<path d="M715 146l29-5 23 2 24-11 20 1 32-9 22-1 35-8v81H715Z" fill="url(#horizon)"/>
+<path d="M812 146l36-5 21 3 31-5v12h-88ZM803 160l26-4 36 4 35-2v7h-97Z" fill="#192b3a"/>
+<path d="M453 232l28-8v-6h36v-12h29v6h16v-20h20v-9h27v19h8v-7h17v-44h5l3-24 2 24h6v27h9v-9h21v16h5v-6h31v-9h27v13h19v-8h14v16h20v-15h20v-11h19v20h12v-5h32v9h10v-14h20v12h10v-4h21v34Z" fill="#233546"/>
+<!-- Helmet, opaque visor, and dark face cover. -->
+<g transform="translate(602 7)">
+ <path d="M65 193Q83 169 111 166L121 145 197 151 218 165 260 172 298 202 298 300H0L13 258 39 218Z" fill="#0b151e"/>
+ <path d="M132 118L211 100 220 141 219 170 204 190 159 176 129 155Z" fill="#1d2b38"/>
+ <path d="M97 80Q98 31 146 22Q183 15 215 26Q252 37 265 70L276 95 270 101 232 95 117 107 99 118Z" fill="url(#helmet)"/>
+ <path d="M102 91L127 78 151 74 157 55 194 59 190 71 165 67 156 82 226 79 246 89 270 95 270 101 229 94 108 112 99 118Z" fill="#2c3b4b"/>
+ <path d="M110 101Q162 81 206 86L225 93 227 126 197 154 123 143 112 127Z" fill="#09151e"/>
+ <path d="M109 105Q151 89 200 89L195 119 177 132 140 119 116 129Z" fill="url(#glass)"/>
+ <path d="M111 104Q145 91 199 89L199 92Q151 94 111 107Z" fill="#aa7154"/>
+ <path d="M120 129L145 118 174 130 198 116 200 151 137 167 133 163Z" fill="#1c2a37"/>
+ <path d="M199 89L209 91 200 148 190 151Z" fill="#a78b53"/>
+ <path d="M234 78Q248 78 256 87L260 115 252 137 228 137 214 126 216 94Z" fill="#0d1923"/>
+ <path d="M228 82L245 83Q252 88 253 100L253 120 230 120 220 113 220 93Z" fill="#495767"/>
+ <path d="M222 136L171 152" stroke="#667383" stroke-width="4" stroke-linecap="round"/>
+ <path d="M169 146l-12 4q-5 2-3 7l2 3q2 2 7 0l11-4q4-1 2-6Z" fill="#697687"/>
+ <!-- Folded three-lens observation goggles. Simplified anonymous geometry. -->
+ <g transform="translate(133 24) rotate(29)">
+ <rect x="-32" y="-13" width="79" height="29" rx="8" fill="#243342"/>
+ <g transform="translate(-36 -24)"><rect width="25" height="54" rx="11" fill="#3c4b5e"/><path d="M0 27Q12 21 25 27v18q-12-5-25 0Z" fill="#b0945c"/><ellipse cx="12.5" cy="50" rx="12.5" ry="7" fill="#101c26"/></g>
+ <g transform="translate(-6 -28)"><rect width="25" height="55" rx="11" fill="#435165"/><path d="M0 28Q12 22 25 28v18q-12-5-25 0Z" fill="#af9056"/><ellipse cx="12.5" cy="51" rx="12.5" ry="7" fill="#101c26"/></g>
+ <g transform="translate(24 -31)"><rect width="25" height="56" rx="11" fill="#354557"/><path d="M0 29Q12 23 25 29v18q-12-5-25 0Z" fill="#a98a52"/><ellipse cx="12.5" cy="52" rx="12.5" ry="7" fill="#101c26"/></g>
+ </g>
+ <!-- Simple shoulder, collar and single gold strap. -->
+ <path d="M112 167L153 181 203 194 251 177 248 191 207 224 155 206 94 188Z" fill="#3b495d"/>
+ <path d="M18 248Q36 212 64 211Q104 206 116 252L124 300H0Z" fill="#414f62"/>
+ <path d="M99 254L124 300H80Z" fill="#354354"/>
+ <path d="M69 198Q87 187 101 189Q142 195 163 247L149 259Q122 214 87 209L70 210Z" fill="#a88a52"/>
+ <path d="M139 245l24-8 9 18-25 10Z" fill="#c29b5b"/><path d="M145 248l15-5 5 10-15 5Z" fill="#101a23"/>
+ <path d="M155 243H268L292 300H178Z" fill="#253342"/>
+</g>
+<rect width="900" height="300" fill="url(#fade)"/>
+</svg>
