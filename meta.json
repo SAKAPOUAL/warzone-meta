@@ -756,6 +756,16 @@
       "url": "https://wzstats.gg/fr",
       "checkedDate": "2026-12-17",
       "notes": "Classement général Battle Royale, Saison 1 Rechargée ; 13 rangs recoupés sur la liste. S+ désigne notre choix no 1 longue et courte distance, S les autres armes classées META."
+    },
+    {
+      "url": "https://wzstats.gg/",
+      "checkedDate": "2026-12-19",
+      "notes": "Ordre vérifié sur les armes du classement publié ; courte distance limitée aux mitraillettes (le JAK 12 est #5 toutes armes, VEL 46 #6 général). CODMunity du 17 confirme les deux premiers choix longue et courte mais privilégie KG-7 Vulcan en sniper. WZStats reste la référence de l'ordre. Tiers et classes inchangés."
+    },
+    {
+      "url": "https://codmunity.gg/fr/assistant/faq/what-is-the-current-warzone-meta-4",
+      "checkedDate": "2026-12-19",
+      "notes": "Publication 17 décembre ; confirme Axion et CSG-35 ; avis divergent sur le sniper."
     }
   ],
   "unlockSources": [
@@ -768,6 +778,151 @@
       "url": "https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles",
       "checkedDate": "2026-12-17",
       "notes": "Paliers des deux armes saisonnières."
+    }
+  ],
+  "rankingHistory": [
+    {
+      "date": "2026-12-17",
+      "source": "https://wzstats.gg/fr",
+      "scope": "Warzone · MW4 · courte distance : mitraillettes",
+      "groups": {
+        "long": [
+          "Axion",
+          "HAN 86",
+          "Cronen Osprey",
+          "Kastov 762",
+          "M4"
+        ],
+        "short": [
+          "CSG-35",
+          "PPSh-41",
+          "WZ.55 Striga",
+          "ISO Nightshade",
+          "VEL 46"
+        ],
+        "sniper": [
+          "Mosin-Nagant",
+          "KG-7 Vulcan",
+          "Astaroth .57"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "source": "https://wzstats.gg/",
+      "scope": "Warzone · MW4 · courte distance : mitraillettes",
+      "groups": {
+        "long": [
+          "Axion",
+          "HAN 86",
+          "Cronen Osprey",
+          "Kastov 762",
+          "M4"
+        ],
+        "short": [
+          "CSG-35",
+          "PPSh-41",
+          "WZ.55 Striga",
+          "ISO Nightshade",
+          "VEL 46"
+        ],
+        "sniper": [
+          "Mosin-Nagant",
+          "KG-7 Vulcan",
+          "Astaroth .57"
+        ]
+      }
+    }
+  ],
+  "rankingCheckedDate": "2026-12-19",
+  "alternatives": [
+    {
+      "weapon": "Axion",
+      "slot": "Canon",
+      "replaces": "CRONEN DC-FORGE 40",
+      "name": "SA DMN-L 30\"",
+      "level": "6",
+      "source": "https://infil.app/loadouts/axion/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe Warzone alternative documentée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "HAN 86",
+      "slot": "Lunette",
+      "replaces": "Locus PX3 incliné",
+      "name": "SZ Micro D-3",
+      "level": "5",
+      "source": "https://infil.app/loadouts/han-86/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur de progression ; performance Warzone non validée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "HAN 86",
+      "slot": "Canon",
+      "replaces": "Hanbit Lightning-7 465 mm",
+      "name": "Hanbit RK8 406 mm",
+      "level": "7",
+      "source": "https://infil.app/loadouts/han-86/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur de progression ; performance Warzone non validée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "M4",
+      "slot": "Lunette",
+      "replaces": "LOCUS PX3 INCLINÉ",
+      "name": "Slimline Elite",
+      "level": "13",
+      "source": "https://infil.app/loadouts/m4/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur de progression ; performance Warzone non validée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "ISO Nightshade",
+      "slot": "Bouche",
+      "replaces": "XRK HERDER 40",
+      "name": "FSS Crackdown",
+      "level": "4",
+      "source": "https://infil.app/loadouts/iso-nightshade/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur de progression ; performance Warzone non validée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "ISO Nightshade",
+      "slot": "Canon",
+      "replaces": "RT OUTRIDE-X 8\"",
+      "name": "ZLR MAG-Z 9\"",
+      "level": "2",
+      "source": "https://infil.app/loadouts/iso-nightshade/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe Warzone alternative documentée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "ISO Nightshade",
+      "slot": "Chargeur",
+      "replaces": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+      "name": "Chargeur de 40 cartouches",
+      "level": "10",
+      "source": "https://infil.app/loadouts/iso-nightshade/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe Warzone alternative documentée",
+      "verifiedUnlockLevel": false
+    },
+    {
+      "weapon": "Mosin-Nagant",
+      "slot": "Lunette",
+      "replaces": "SCHLAGER X7",
+      "name": "Cronen R808",
+      "level": "9",
+      "source": "https://infil.app/loadouts/mosin-nagant/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur documentée ; performance Warzone non validée",
+      "verifiedUnlockLevel": false
     }
   ]
 }
