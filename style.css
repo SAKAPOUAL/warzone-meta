@@ -47,7 +47,7 @@ header>.game-switch[hidden]{display:none}
 @media(max-width:330px){.brandline .brand{font-size:18px}.brandline .refresh-page{flex-basis:34px;width:34px}header>.game-switch{gap:3px}}
 @media(prefers-reduced-motion:reduce){.game-track,.game-thumb{transition:none}}
 
-/* Trois modes : sélecteur tactile agrandi et fond militaire, sans changement sur Patch notes. */
+/* Trois modes : sélecteur tactile agrandi et fond militaire. */
 body[data-page="meta"][data-game-mode="multiplayer"]{background:radial-gradient(ellipse at 86% 0,#334a37 0,transparent 48%),radial-gradient(ellipse at 0 20%,#263d32 0,transparent 48%),#131f1b}
 .mode-selector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;flex:0 0 auto;gap:3px;border:1px solid var(--line);border-radius:29px;padding:3px;background:#0e1922b0}
 .mode-selector[hidden],#duoarea[hidden],#mpsearch[hidden],#ranklegend[hidden]{display:none}
@@ -66,3 +66,6 @@ body[data-game-mode="multiplayer"] .rankrow .name{font-size:15px}
 @media(max-width:350px){.brandline .brand{font-size:17px}.brandline .refresh-page{width:29px;flex-basis:29px}.mode-selector{flex-basis:100%;max-width:none}.mode-selector button{font-size:13px}}
 
 body[data-page="meta"][data-game-mode="multiplayer"] .rankrow{grid-template-columns:24px minmax(0,1fr) auto}
+
+/* Patch notes : fond jaune doré sombre indépendant des modes Méta. */
+body[data-page="patch"]{background:radial-gradient(ellipse at 86% 0,#675322 0,transparent 48%),radial-gradient(ellipse at 0 20%,#44371d 0,transparent 48%),#231f16}
