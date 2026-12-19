@@ -1043,7 +1043,7 @@
           [
             "Lunette",
             "LOCUS PX3 INCLINÉ",
-            "20"
+            "20/21 (à confirmer)"
           ],
           [
             "Bouche",
@@ -1053,17 +1053,17 @@
           [
             "Canon",
             "SA DMN-L 30\"",
-            "À confirmer"
+            "5/6 (à confirmer)"
           ],
           [
             "Accessoire canon",
-            "FSS Fireline Grip",
-            "À confirmer"
+            "POIGNÉE FSS FIRELINE",
+            "6/7 (à confirmer)"
           ],
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-            "37"
+            "37/38 (à confirmer)"
           ]
         ]
       ],
@@ -1213,7 +1213,7 @@
           [
             "Poignée arrière",
             "MATUZEK FIRE-PRO",
-            "38"
+            "38/39 (à confirmer)"
           ],
           [
             "Crosse",
@@ -1234,18 +1234,18 @@
         [
           [
             "Bouche",
-            "FTAC Silent Recon",
-            "À confirmer"
+            "FTAC SILENT RECON",
+            "11/12 (à confirmer)"
           ],
           [
             "Canon",
-            "Hanbit RDR-Tiger 50-XL",
-            "À confirmer"
+            "HANBIT RDR-TIGER 50-XL",
+            "14/15 (à confirmer)"
           ],
           [
             "Chargeur",
-            "53 Round Mag",
-            "À confirmer"
+            "CHARGEUR DE 53 CARTOUCHES",
+            "2/3 (à confirmer)"
           ],
           [
             "Crosse",
@@ -1461,10 +1461,20 @@
           {
             "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/axion?slice=resurgence",
             "checkedDate": "2026-12-19",
-            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue."
+          },
+          {
+            "url": "https://codmunity.gg/fr/weapon/mw4/axion",
+            "checkedDate": "2026-12-19",
+            "notes": "Les cinq accessoires de cette variante sont identiques à la classe Warzone publique. Niveaux 21, 28, 6, 7, 38 ; recommandation Résurgence spécifique réservée aux abonnés."
+          },
+          {
+            "url": "https://ssr.wzstats.gg/fr/best-loadouts/axion-mw4",
+            "checkedDate": "2026-12-19",
+            "notes": "Autre variante BR/Résurgence ; niveaux indiqués 20, 27, 37 pour lunette, bouche, chargeur ; 5 et 6 pour canon et poignée dans la table DMZ. Écarts à vérifier en jeu."
           }
         ],
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "observedBuild": true,
         "sameAsBR": false
@@ -1573,6 +1583,16 @@
           {
             "url": "https://www.cod-france.com/classes/warzone-csg-35/",
             "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://ssr.wzstats.gg/fr/best-loadouts/csg-35-mw4",
+            "checkedDate": "2026-12-19",
+            "notes": "Les cinq accessoires de la classe Résurgence correspondent. Niveaux 32, 6, 38, 18, 39."
+          },
+          {
+            "url": "https://codmunity.gg/fr/weapon/mw4/csg-35",
+            "checkedDate": "2026-12-19",
+            "notes": "Base des accessoires : niveaux 35, 17, 39, 26, 40 dans le même ordre. Écarts non tranchés ; la classe générale peut différer."
           }
         ],
         "verifiedAttachments": true,
@@ -1588,10 +1608,25 @@
           {
             "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/ppsh-41?slice=resurgence",
             "checkedDate": "2026-12-19",
-            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue."
+          },
+          {
+            "url": "https://codmunity.gg/fr/loadout/diazbiffle-ppsh-41-warzone-2-close-range-1",
+            "checkedDate": "2026-12-19",
+            "notes": "Classe Warzone de Diaz Biffle du 03/12/2026 : cinq accessoires identiques, y compris le canon 50-XL."
+          },
+          {
+            "url": "https://codmunity.gg/fr/weapon/mw4/ppsh-41",
+            "checkedDate": "2026-12-19",
+            "notes": "Table d'accessoires : niveaux 12, 15, 3, 41, 4. La recommandation générale utilise le canon 50 (non XL)."
+          },
+          {
+            "url": "https://ssr.wzstats.gg/fr/best-loadouts/ppsh-41-mw4",
+            "checkedDate": "2026-12-19",
+            "notes": "Table DMZ : niveaux 11, 14, 2, 3 pour bouche, canon XL, chargeur et laser ; niveau 40 pour crosse en multijoueur. Écarts à vérifier en jeu."
           }
         ],
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "observedBuild": true,
         "sameAsBR": false
@@ -1669,6 +1704,16 @@
           {
             "url": "https://www.cod-france.com/classes/warzone-mosin-nagant/",
             "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://ssr.wzstats.gg/fr/best-loadouts/mosin-nagant-mw4",
+            "checkedDate": "2026-12-19",
+            "notes": "Même configuration Résurgence ; niveaux 33, 34, 2, 19, 17. En-tête de saison incohérent avec le corps de page Saison 1 Rechargée."
+          },
+          {
+            "url": "https://codmunity.gg/fr/weapon/mw4/mosin-nagant",
+            "checkedDate": "2026-12-19",
+            "notes": "Même configuration Warzone ; niveaux 33, 34, 3, 20, 18. Deux niveaux concordants mais aucun contrôlé en jeu."
           }
         ],
         "verifiedAttachments": true,
