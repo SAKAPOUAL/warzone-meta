@@ -24,6 +24,8 @@ const safeUrl=url=>typeof url==='string'&&/^https:\/\//.test(url)?esc(url):'';
 const norm=v=>String(v??'').trim().toLowerCase();
 const tuning=x=>entries.find(e=>norm(e.weapon)===norm(x.name)&&['buff','nerf'].includes(e.type));
 const chip=x=>{const e=tuning(x);return e?'<span class="chip '+e.type+'" title="Warzone · '+esc(date(e.date))+'">'+(e.type==='buff'?'BUFF':'NERF')+'</span>':''};
+// Garder le style de duo et la catégorie d’arme sélectionnée lors du changement de mode.
+let preferredDuoMode=0, preferredDuoKey=null;
 function renderMeta(meta, gameMode){
 const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
 function modeStat(x){const v=meta.modeStats?.values?.[x.name];return typeof v==='number'?'<small style="color:var(--muted);font-weight:500;display:block">'+esc(v.toLocaleString('fr-FR',{maximumFractionDigits:1}))+' % des éliminations</small>':''}
@@ -33,8 +35,8 @@ const comparable=latest&&previous&&latest.scope===previous.scope&&latest.source&
 function trend(x){if(!comparable)return '<span class="trend" title="Historique insuffisant">—</span>';let old=previous.groups[x.key]?.map(norm).indexOf(norm(x.name));if(old===undefined)return '<span class="trend">—</span>';if(old<0)return '<span class="trend up" title="Nouvelle entrée">•</span>';let delta=old+1-x.rank;return '<span class="trend '+(delta>0?'up':delta<0?'down':'')+'" title="'+(delta>0?'Monte de '+delta+' place(s)':delta<0?'Descend de '+(-delta)+' place(s)':'Stable')+'">'+(delta>0?'↑'+delta:delta<0?'↓'+(-delta):'＝')+'</span>'}
 $('rankdate').textContent=(comparable?'Comparaison du '+date(previous.date)+' au '+date(latest.date)+' · ':'Historique en cours · ')+'Courte distance : mitraillettes. Tiers selon WZStats.'+(meta.modeStats?.checkedDate?' · Part des éliminations : GG Ranked, 24 h, '+date(meta.modeStats.checkedDate)+'.':'');
 const modes=[{label:'Polyvalent',sub:'Longue + courte',keys:['long','short'],note:'Le duo recommandé pour couvrir les deux distances.'},{label:'Distance',sub:'Sniper + longue',keys:['sniper','long'],note:'Deux armes de distance ; moins adapté au combat rapproché.'},{label:'Agressif',sub:'Sniper + courte',keys:['sniper','short'],note:'Une arme de précision et une mitraillette pour la proximité.'}];
-let activeMode=0,duo=[],selectedHome=null,selectedMeta=null,filter='all';
-function chooseDuo(){duo=modes[activeMode].keys.map(k=>catalog.find(x=>x.key===k&&x.rank===1)).filter(Boolean);selectedHome=duo[0]||null}
+let activeMode=preferredDuoMode,duo=[],selectedHome=null,selectedMeta=null,filter='all';
+function chooseDuo(){duo=modes[activeMode].keys.map(k=>catalog.find(x=>x.key===k&&x.rank===1)).filter(Boolean);selectedHome=duo.find(x=>x.key===preferredDuoKey)||duo[0]||null;preferredDuoKey=selectedHome?.key||null}
 chooseDuo();
 function renderBuild(target,x){
  const el=$(target);if(!x){el.innerHTML='';return}
@@ -55,10 +57,10 @@ function renderBuild(target,x){
 }
 function renderHome(){
  $('duotypes').innerHTML=modes.map((m,i)=>'<button data-mode="'+i+'" aria-pressed="'+(i===activeMode)+'">'+esc(m.label)+'<span>'+esc(m.sub)+'</span></button>').join('');
- $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);chooseDuo();renderHome()});
+ $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);preferredDuoMode=activeMode;preferredDuoKey=null;chooseDuo();renderHome()});
  $('duonote').textContent=modes[activeMode].note;
  $('featured').innerHTML=duo.map((x,i)=>'<button class="duocard" style="--accent:'+x.color+'" data-duo="'+i+'" aria-pressed="'+(x===selectedHome)+'"><div class="cat">'+esc(x.label)+'</div><div class="name">'+esc(x.name)+'</div>'+tier(x.tier)+chip(x)+modeStat(x)+'<span class="choice">'+(x===selectedHome?'Classe affichée':'Voir la classe →')+'</span></button>').join('');
- $('featured').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedHome=duo[Number(b.dataset.duo)];renderHome()});renderBuild('homebuild',selectedHome)
+ $('featured').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedHome=duo[Number(b.dataset.duo)];preferredDuoKey=selectedHome?.key||null;renderHome()});renderBuild('homebuild',selectedHome)
 }
 $('filters').innerHTML=[['all','Toutes'],['long','Longue'],['short','Courte'],['sniper','Snipers']].map(([k,l])=>'<button data-filter="'+k+'" aria-pressed="'+(k==='all')+'">'+l+'</button>').join('');
 function renderRank(){const keys=filter==='all'?meta.groups.map(g=>g[0]):[filter];$('ranking').classList.toggle('single',keys.length===1);$('ranking').innerHTML=keys.map(key=>{const items=catalog.filter(x=>x.key===key).slice(0,key==='sniper'?3:5);if(!items.length)return '';return '<article class="rankgroup" style="--accent:'+items[0].color+'"><h2>Top '+items.length+' · '+esc(items[0].label)+'</h2>'+items.map(x=>'<button class="rankrow" data-rank="'+catalog.indexOf(x)+'" aria-pressed="'+(x===selectedMeta)+'"><span class="rank">#'+x.rank+'</span><span class="name">'+esc(x.name) +modeStat(x)+(tuning(x)?'<small class="'+tuning(x).type+'">'+tuning(x).type.toUpperCase()+' · '+esc(date(tuning(x).date).slice(0,5))+'</small>':'')+'</span>'+trend(x)+tier(x.tier)+'</button>').join('')+'</article>'}).join('');$('ranking').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedMeta=catalog[Number(b.dataset.rank)];renderRank();$('metabuild').scrollIntoView({block:'nearest',behavior:'smooth'})});$('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));renderBuild('metabuild',selectedMeta)}
