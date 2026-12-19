@@ -67,5 +67,5 @@ body[data-game-mode="multiplayer"] .rankrow .name{font-size:15px}
 
 body[data-page="meta"][data-game-mode="multiplayer"] .rankrow{grid-template-columns:24px minmax(0,1fr) auto}
 
-/* Patch notes : fond jaune doré sombre indépendant des modes Méta. */
-body[data-page="patch"]{background:radial-gradient(ellipse at 86% 0,#675322 0,transparent 48%),radial-gradient(ellipse at 0 20%,#44371d 0,transparent 48%),#231f16}
+/* Patch notes : fond jaune or marqué indépendant des modes Méta. */
+body[data-page="patch"]{background:radial-gradient(ellipse at 86% 0,#8a741b 0,transparent 58%),radial-gradient(ellipse at 0 20%,#756014 0,transparent 60%),#4c3f12;background-attachment:fixed}
