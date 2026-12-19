@@ -1779,5 +1779,423 @@
       "Kastov 762": 1.7,
       "Astaroth .57": 0.6
     }
+  },
+  "multiplayer": {
+    "reportedDate": "2026-12-19",
+    "rankingCheckedDate": "2026-12-19",
+    "verified": false,
+    "scope": "MW4 Multiplayer",
+    "groups": [
+      [
+        "ar",
+        "Fusils d’assaut",
+        "#82bdd9",
+        [
+          [
+            "Axion",
+            52,
+            "S+"
+          ],
+          [
+            "Cronen Osprey",
+            "Passe de combat S1 · palier 16",
+            "S+"
+          ],
+          [
+            "M4",
+            14,
+            "S+"
+          ],
+          [
+            "Hyeon Burst",
+            21,
+            "A"
+          ],
+          [
+            "Kastov 762",
+            34,
+            "A"
+          ],
+          [
+            "Patriot XMR",
+            27,
+            "A"
+          ],
+          [
+            "Oden",
+            39,
+            "A"
+          ],
+          [
+            "Han 86",
+            4,
+            "A"
+          ],
+          [
+            "Cronen Squall",
+            55,
+            "B"
+          ]
+        ]
+      ],
+      [
+        "smg",
+        "Mitraillettes",
+        "#ef956d",
+        [
+          [
+            "ISO Nightshade",
+            4,
+            "S+"
+          ],
+          [
+            "VEL 46",
+            "Niv. 5 ou 13 · à confirmer",
+            "A"
+          ],
+          [
+            "CSG-35",
+            "Passe de combat S1 · palier 36",
+            "A"
+          ],
+          [
+            "PPSh-41",
+            "Niv. 27 ou 30 · à confirmer",
+            "A"
+          ],
+          [
+            "X-58 Nyx",
+            "Niv. 34 ou 46 · à confirmer",
+            "A"
+          ],
+          [
+            "Wz.55 Striga",
+            "Niv. 18 ou 21 · à confirmer",
+            "A"
+          ]
+        ]
+      ],
+      [
+        "shotgun",
+        "Fusils à pompe",
+        "#d7bb83",
+        [
+          [
+            "JAK 12",
+            "Événement War on Christmas",
+            "S+"
+          ],
+          [
+            "Rezi 12",
+            4,
+            "A"
+          ],
+          [
+            "Warlord",
+            32,
+            "B"
+          ]
+        ]
+      ],
+      [
+        "lmg",
+        "Mitrailleuses",
+        "#a8c9a1",
+        [
+          [
+            "Finn LMG",
+            4,
+            "A"
+          ],
+          [
+            "APOC-338",
+            44,
+            "B"
+          ],
+          [
+            "Type 73",
+            9,
+            "B"
+          ]
+        ]
+      ],
+      [
+        "marksman",
+        "Fusils tactiques",
+        "#b1c9da",
+        [
+          [
+            "Mosin-Nagant",
+            36,
+            "S+"
+          ],
+          [
+            "Oris 8.6",
+            11,
+            "A"
+          ],
+          [
+            "MAR-9",
+            4,
+            "B"
+          ]
+        ]
+      ],
+      [
+        "sniper",
+        "Fusils de précision",
+        "#c3b6ea",
+        [
+          [
+            "KG-7 Vulcan",
+            4,
+            "S+"
+          ],
+          [
+            "Astaroth .57",
+            "Niv. 10 ou 25 · à confirmer",
+            "A"
+          ],
+          [
+            "Signal 50",
+            "Niv. 35 ou 50 · à confirmer",
+            "B"
+          ]
+        ]
+      ],
+      [
+        "pistol",
+        "Pistolets",
+        "#b4c4cf",
+        [
+          [
+            "Krait P68",
+            7,
+            "C"
+          ],
+          [
+            ".50 GS",
+            41,
+            "C"
+          ],
+          [
+            "Sang 9mm",
+            4,
+            "C"
+          ],
+          [
+            "Mojave .357",
+            48,
+            "C"
+          ]
+        ]
+      ],
+      [
+        "launcher",
+        "Lanceurs",
+        "#b4c4cf",
+        [
+          [
+            "PILA",
+            4,
+            "D"
+          ],
+          [
+            "RPG-8",
+            23,
+            "D"
+          ],
+          [
+            "JOKR",
+            43,
+            "D"
+          ],
+          [
+            "PM-40 Anvil",
+            54,
+            "D"
+          ]
+        ]
+      ],
+      [
+        "melee",
+        "Corps à corps",
+        "#b4c4cf",
+        [
+          [
+            "FSS Carbon Edge 1095",
+            4,
+            "D"
+          ],
+          [
+            "ZLR Talonhawk",
+            "Événement War on Christmas",
+            "D"
+          ]
+        ]
+      ]
+    ],
+    "builds": [
+      [
+        "JAK 12",
+        "shotgun",
+        "Événement War on Christmas",
+        [
+          [
+            "Bouche",
+            "EXP Firelite 12",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "XRK Rev-1200",
+            "À confirmer"
+          ],
+          [
+            "Laser",
+            "QFL-S4.5",
+            "À confirmer"
+          ],
+          [
+            "Chargeur",
+            "30 Round Drum",
+            "À confirmer"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée tactique Mire-50",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "Rezi 12",
+        "shotgun",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "Mugi-X VIR0",
+            "À confirmer"
+          ],
+          [
+            "Crosse",
+            "Pas de crosse",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "ZLR L48 Siege 13",
+            "À confirmer"
+          ],
+          [
+            "Laser",
+            "QFL-S4.5",
+            "À confirmer"
+          ],
+          [
+            "Culasse",
+            "U12G Match 9",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "Warlord",
+        "shotgun",
+        "Niveau joueur 32",
+        [
+          [
+            "Bouche",
+            "Mugi Kalnal-T calibre 12",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "NK Gangta-12G",
+            "À confirmer"
+          ],
+          [
+            "Culasse",
+            "L-Strike Bolt",
+            "À confirmer"
+          ],
+          [
+            "Crosse",
+            "Crosse Mugi Tac-717",
+            "À confirmer"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée DV3-Sinsok",
+            "À confirmer"
+          ],
+          [
+            "Apex",
+            "Warlord Lumen",
+            "À confirmer"
+          ]
+        ]
+      ]
+    ],
+    "buildSources": {
+      "JAK 12": {
+        "mode": "multiplayer",
+        "verifiedAttachments": false,
+        "sources": [
+          {
+            "url": "https://codmunity.gg/fr/loadout/codmunity-jak-12-mw4-versatile",
+            "date": "2026-12-02",
+            "checkedDate": "2026-12-19"
+          }
+        ]
+      },
+      "Rezi 12": {
+        "mode": "multiplayer",
+        "verifiedAttachments": false,
+        "sources": [
+          {
+            "url": "https://codmunity.gg/fr/loadout/knt-rezi-12-mw4-versatile",
+            "date": "2026-11-03",
+            "checkedDate": "2026-12-19"
+          }
+        ]
+      },
+      "Warlord": {
+        "mode": "multiplayer",
+        "verifiedAttachments": false,
+        "sources": [
+          {
+            "url": "https://codmunity.gg/fr/loadout/codmunity-warlord-mw4-versatile",
+            "date": "2026-10-25",
+            "checkedDate": "2026-12-19"
+          }
+        ]
+      }
+    },
+    "rankingSources": [
+      {
+        "url": "https://ssr.wzstats.gg/mw4/meta",
+        "date": "2026-12-19",
+        "note": "Classement principal par catégorie, une seule source ; le récapitulatif de pied de page diffère. Indication non recoupée."
+      }
+    ],
+    "unlockSources": [
+      {
+        "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+        "checkedDate": "2026-12-19",
+        "note": "Les divergences entre tableaux et fiches individuelles officielles sont signalées."
+      },
+      {
+        "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles",
+        "checkedDate": "2026-12-19"
+      },
+      {
+        "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+        "checkedDate": "2026-12-19"
+      }
+    ],
+    "rankingHistory": [],
+    "alternatives": []
   }
 }
