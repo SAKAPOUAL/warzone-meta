@@ -117,7 +117,7 @@
  <rect x="547" y="31" width="145" height="24" rx="4" stroke="#ffac46" stroke-opacity=".46"/>
  <rect x="737" y="31" width="154" height="24" rx="4" stroke="#79e58b" stroke-opacity=".46"/><rect x="399" y="51" width="148" height="24" rx="4" stroke="#f4dc79" stroke-opacity=".55"/>
 </g>
-<g font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="850" text-anchor="middle" paint-order="stroke fill" stroke="#0e1922" stroke-width="2" stroke-linejoin="round">
+<g font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="550" text-anchor="middle" paint-order="stroke fill" stroke="#0e1922" stroke-width=".6" stroke-linejoin="round">
  <text x="525.5" y="23" textLength="145" lengthAdjust="spacingAndGlyphs" fill="#64bdff">THEJOCKILER</text>
  <text x="710.5" y="23" textLength="183" lengthAdjust="spacingAndGlyphs" fill="#c49aff">ANTOINELOTHBROK</text>
  <text x="619.5" y="49" textLength="133" lengthAdjust="spacingAndGlyphs" fill="#ffac46">SAKAPOUAL</text>
