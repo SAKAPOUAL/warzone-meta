@@ -11,6 +11,126 @@
       "date": "2026-12-02",
       "title": "Saison 1 Reloaded",
       "summary": "Lancement de la mise à jour de mi-saison et de l’événement War on Christmas."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Axion",
+      "weapon": "Axion",
+      "type": "buff",
+      "summary": "Portée intermédiaire prolongée, dégâts minimum de 30 à 32 et recul atténué.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cronen Osprey",
+      "weapon": "Cronen Osprey",
+      "type": "nerf",
+      "summary": "Dégâts réduits à toutes les distances ; recul accru de 8 %.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Patriot XMR",
+      "weapon": "Patriot XMR",
+      "type": "buff",
+      "summary": "Recul réduit ; amélioration de la stabilisation avec un canon spécifique.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ISO Nightshade",
+      "weapon": "ISO Nightshade",
+      "type": "nerf",
+      "summary": "Dégâts et portée diminués ; visée plus lente (185 ms contre 175).",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "WZ.55 Striga",
+      "weapon": "WZ.55 Striga",
+      "type": "nerf",
+      "summary": "Dégâts proches et intermédiaires réduits ; portée intermédiaire raccourcie.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "PPSh-41",
+      "weapon": "PPSh-41",
+      "type": "buff",
+      "summary": "Portée renforcée, recul diminué et visée accélérée.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "CSG-35",
+      "weapon": "CSG-35",
+      "type": "buff",
+      "summary": "Dégâts maximaux de 26 à 27, portée proche accrue et recul réduit.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "VEL 46",
+      "weapon": "VEL 46",
+      "type": "nerf",
+      "summary": "Multiplicateurs de dégâts du cou et du haut du torse réduits de 5 %.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Astaroth .57",
+      "weapon": "Astaroth .57",
+      "type": "buff",
+      "summary": "Temps de mise en joue ramené de 693 à 658 ms.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "KG-7 Vulcan",
+      "weapon": "KG-7 Vulcan",
+      "type": "buff",
+      "summary": "Temps de mise en joue ramené de 610 à 590 ms.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Maniabilité des armes MW4",
+      "type": "balance",
+      "summary": "Moins de balancement en tir automatique et de sursaut à l'impact.",
+      "affectsMeta": true,
+      "mode": "Warzone",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "checkedDate": "2026-12-19"
     }
   ],
   "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
