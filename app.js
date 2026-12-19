@@ -9,15 +9,14 @@ window.addEventListener('pageshow',()=>{
  requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,0)));
 });
 $('refresh-page')?.addEventListener('click',()=>window.location.reload());
-function show(k){k=sections.includes(k)?k:'meta';sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
+let stampForPage=()=>{};
+function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);stampForPage();document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 try{
-const [meta,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
-if(!Array.isArray(meta.groups)||!Array.isArray(meta.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
+const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
+if(!Array.isArray(br.groups)||!Array.isArray(br.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
 const colors={long:'#82bdd9',short:'#ef956d',sniper:'#c3b6ea'};
 const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):d||'Non daté';
-$('stamp').innerHTML='Relevé '+esc(date(meta.reportedDate))+'<br><strong>'+ (meta.verified?'Vérifié':'À confirmer')+'</strong>';
-const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
 const tier=x=>'<span class="tier '+(x==='S+'?'top':x==='S'?'good':'other')+'">'+esc(x)+'</span>';
 const level=l=>/^\d/.test(String(l))?'Niv. '+l:l||'À confirmer';
 const entries=patch.entries.filter(e=>['buff','nerf','balance','weapon','meta'].includes(String(e.type||'').toLowerCase())||e.affectsMeta===true).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
@@ -26,6 +25,8 @@ const safeUrl=url=>typeof url==='string'&&/^https:\/\//.test(url)?esc(url):'';
 const norm=v=>String(v??'').trim().toLowerCase();
 const tuning=x=>entries.find(e=>norm(e.weapon)===norm(x.name)&&['buff','nerf'].includes(e.type));
 const chip=x=>{const e=tuning(x);return e?'<span class="chip '+e.type+'" title="Warzone · '+esc(date(e.date))+'">'+(e.type==='buff'?'BUFF':'NERF')+'</span>':''};
+function renderMeta(meta, gameMode){
+const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
 const snapshots=(Array.isArray(meta.rankingHistory)?meta.rankingHistory:[]).filter(s=>s.groups&&s.date).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
 const latest=snapshots.at(-1),previous=snapshots.at(-2);
 const comparable=latest&&previous&&latest.scope===previous.scope&&latest.source&&previous.source&&latest.date!==previous.date&&meta.groups.every(([k,_,c,items])=>JSON.stringify(latest.groups[k]?.map(norm))===JSON.stringify(items.map(x=>norm(x[0]))));
@@ -40,9 +41,10 @@ function renderBuild(target,x){
  const parts=x.build?.[3]||[], provenance=meta.buildSources?.[x.name], t=tuning(x);
  const alternatives=parts.map(([slot,part])=>(Array.isArray(meta.alternatives)?meta.alternatives:[]).filter(a=>norm(a.weapon)===norm(x.name)&&norm(a.slot)===norm(slot)&&norm(a.replaces)===norm(part)&&a.name&&a.level&&safeUrl(a.source)));
  const chosen=parts.map(()=>-1);
- const info=provenance?.verifiedAttachments?'Accessoires recoupés · niveaux à confirmer en jeu.':'Configuration et niveaux à confirmer.';
+ const shared=gameMode==='resurgence'&&!meta.modeBuildNames?.includes(norm(x.name))&&!provenance?.mode?.toLowerCase().includes('résurgence');
+ const info=shared?'Classe BR proposée à titre indicatif · adaptation Résurgence et niveaux à confirmer.':provenance?.verifiedAttachments?'Accessoires recoupés · niveaux à confirmer en jeu.':'Configuration et niveaux à confirmer.';
  function row([slot,part,lvl],i){const a=chosen[i]>=0?alternatives[i][chosen[i]]:null,removed=chosen[i]===-2;return '<div class="partrow '+(a||removed?'modified':'')+'"><span class="slot">'+esc(slot)+'</span><span class="part">'+(removed?'Emplacement libre':esc(a?a.name:part))+'<small class="level">'+(removed?'Accessoire retiré':(a?'Alternative · ':'Déblocage : ')+esc(level(a?a.level: lvl))+(a&&!a.verifiedUnlockLevel?' (à confirmer)':''))+'</small></span></div>'}
- el.innerHTML='<article class="build"><h2><em>'+esc(x.name)+'</em> — Classe méta</h2><div class="unlock">'+esc(x.build?.[2]||level(x.level))+'</div>'+(t?'<div class="tuning">'+chip(x)+esc(date(t.date))+' · '+esc(t.summary)+'</div>':'')+(parts.length?'<div class="partrows"></div><details class="progress"><summary>Un accessoire encore verrouillé ?</summary><p class="note">Choisis une alternative de progression ou laisse la case libre. Les performances ne sont pas garanties équivalentes. Les niveaux des alternatives sont à vérifier en jeu.</p><div class="progress-options">'+parts.map(([slot,part],i)=>'<div class="progress-option"><label for="'+target+'-part-'+i+'">'+esc(slot)+' · '+esc(part)+'</label><select id="'+target+'-part-'+i+'" data-i="'+i+'"><option value="-1">Garder la méta</option>'+alternatives[i].map((a,n)=>'<option value="'+n+'">'+esc(a.name)+' — '+esc(level(a.level))+'</option>').join('')+'<option value="-2">Laisser libre</option></select>'+(alternatives[i].length?alternatives[i].map(a=>'<p>'+esc(a.note||'Alternative de progression')+' · <a target="_blank" rel="noopener" href="'+safeUrl(a.source)+'">Source</a></p>').join(''):'<p>Pas de remplacement documenté.</p>')+'</div>').join('')+'</div></details><button class="copy" type="button">▢ Copier la classe</button><p class="copy-status" role="status">'+esc(info)+'</p>':'<p class="note">Configuration non documentée pour le moment.</p>')+'</article>';
+ el.innerHTML='<article class="build"><h2><em>'+esc(x.name)+'</em> — Classe méta</h2><div class="unlock">'+esc(x.build?.[2]||level(x.level))+'</div>'+(shared?'<p class="note">Configuration BR indicative, non revérifiée en Résurgence.</p>':'')+(t?'<div class="tuning">'+chip(x)+esc(date(t.date))+' · '+esc(t.summary)+'</div>':'')+(parts.length?'<div class="partrows"></div><details class="progress"><summary>Un accessoire encore verrouillé ?</summary><p class="note">Choisis une alternative de progression ou laisse la case libre. Les performances ne sont pas garanties équivalentes. Les niveaux des alternatives sont à vérifier en jeu.</p><div class="progress-options">'+parts.map(([slot,part],i)=>'<div class="progress-option"><label for="'+target+'-part-'+i+'">'+esc(slot)+' · '+esc(part)+'</label><select id="'+target+'-part-'+i+'" data-i="'+i+'"><option value="-1">Garder la méta</option>'+alternatives[i].map((a,n)=>'<option value="'+n+'">'+esc(a.name)+' — '+esc(level(a.level))+'</option>').join('')+'<option value="-2">Laisser libre</option></select>'+(alternatives[i].length?alternatives[i].map(a=>'<p>'+esc(a.note||'Alternative de progression')+' · <a target="_blank" rel="noopener" href="'+safeUrl(a.source)+'">Source</a></p>').join(''):'<p>Pas de remplacement documenté.</p>')+'</div>').join('')+'</div></details><button class="copy" type="button">▢ Copier la classe</button><p class="copy-status" role="status">'+esc(info)+'</p>':'<p class="note">Configuration non documentée pour le moment.</p>')+'</article>';
  if(!parts.length)return;
  const rows=el.querySelector('.partrows'),status=el.querySelector('.copy-status'),button=el.querySelector('.copy');
  function refresh(){rows.innerHTML=parts.map(row).join('');const modified=chosen.some(n=>n!==-1);button.textContent=modified?'▢ Copier la classe adaptée':'▢ Copier la classe';status.textContent=modified?'Classe de progression · non équivalente à la méta.':info;button.disabled=chosen.every(n=>n===-2)}
@@ -60,6 +62,8 @@ function renderHome(){
 $('filters').innerHTML=[['all','Toutes'],['long','Longue'],['short','Courte'],['sniper','Snipers']].map(([k,l])=>'<button data-filter="'+k+'" aria-pressed="'+(k==='all')+'">'+l+'</button>').join('');
 function renderRank(){const keys=filter==='all'?meta.groups.map(g=>g[0]):[filter];$('ranking').classList.toggle('single',keys.length===1);$('ranking').innerHTML=keys.map(key=>{const items=catalog.filter(x=>x.key===key).slice(0,key==='sniper'?3:5);if(!items.length)return '';return '<article class="rankgroup" style="--accent:'+items[0].color+'"><h2>Top '+items.length+' · '+esc(items[0].label)+'</h2>'+items.map(x=>'<button class="rankrow" data-rank="'+catalog.indexOf(x)+'" aria-pressed="'+(x===selectedMeta)+'"><span class="rank">#'+x.rank+'</span><span class="name">'+esc(x.name)+(tuning(x)?'<small class="'+tuning(x).type+'">'+tuning(x).type.toUpperCase()+' · '+esc(date(tuning(x).date).slice(0,5))+'</small>':'')+'</span>'+trend(x)+tier(x.tier)+'</button>').join('')+'</article>'}).join('');$('ranking').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedMeta=catalog[Number(b.dataset.rank)];renderRank();$('metabuild').scrollIntoView({block:'nearest',behavior:'smooth'})});$('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));renderBuild('metabuild',selectedMeta)}
 $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;selectedMeta=null;renderRank()});
+renderHome();renderRank();
+}
 let patchFilter='all';
 function renderPatch(){
  $('patchfilters').innerHTML=[['all','Tous'],['buff','Buffs'],['nerf','Nerfs']].map(([k,l])=>'<button data-patch="'+k+'" aria-pressed="'+(k===patchFilter)+'">'+l+'</button>').join('');
@@ -68,6 +72,21 @@ function renderPatch(){
  $('patchlist').innerHTML=(shown.length?shown.map(e=>'<article class="patchitem"><div class="patchtype '+(e.type==='buff'?'buff':e.type==='nerf'?'nerf':'')+'">'+esc(({buff:'Buff',nerf:'Nerf',balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||'Impact méta')+' · '+esc(date(e.date))+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.summary)+'</p>'+ (safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>').join(''):'<article class="patchitem"><p>Aucun changement d’équilibrage documenté dans cette catégorie.</p></article>')+'<p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
 }
 renderPatch();
-renderHome();renderRank();
+let gameMode='br';
+try{if(localStorage.getItem('wz-game-mode')==='resurgence')gameMode='resurgence'}catch{}
+function currentMode(){return gameMode==='resurgence'?br.resurgence:br}
+stampForPage=()=>{const d=document.body.dataset.page==='meta'?currentMode():br;$('stamp').innerHTML=d?'Relevé '+esc(date(d.reportedDate))+'<br><strong>'+(d.verified?'Vérifié':'À confirmer')+'</strong>':'Résurgence<br><strong>À confirmer</strong>'};
+function selectGame(mode){
+ gameMode=mode;document.body.dataset.gameMode=mode;
+ try{localStorage.setItem('wz-game-mode',mode)}catch{}
+ document.querySelectorAll('[data-game-mode]').forEach(b=>{if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',String(b.dataset.gameMode===mode))});
+ const d=currentMode(),available=Array.isArray(d?.groups)&&d.groups.length>0;
+ $('modecontent').hidden=!available;$('modeempty').hidden=available;
+ $('modestatus').hidden=mode==='br';
+ if(mode==='resurgence')$('modestatus').textContent=available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes BR indicatives si non vérifiées dans ce mode.':'Classement Résurgence en cours de vérification.';
+ if(available){const data=mode==='br'?br:{...d,modeBuildNames:(d.builds||[]).map(b=>norm(b[0])),builds:[...(d.builds||[]),...br.builds.filter(b=>!(d.builds||[]).some(x=>norm(x[0])===norm(b[0])))],buildSources:{...br.buildSources,...d.buildSources},alternatives:d.alternatives||[]};renderMeta(data,mode)}
+ stampForPage();
+}
+document.querySelectorAll('button[data-game-mode]').forEach(b=>b.onclick=()=>selectGame(b.dataset.gameMode));selectGame(gameMode);
 }catch(e){console.error(e);$('stamp').textContent='Données indisponibles';const msg=document.createElement('p');msg.className='error';msg.setAttribute('role','alert');msg.textContent='Impossible de charger les données. Actualise la page.';document.querySelector('header').after(msg)}
 })();
