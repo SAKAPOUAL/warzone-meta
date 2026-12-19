@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Quatre soldats anonymes à bord d'un 4x4 militaire décapotable au crépuscule">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#0e1922"/><stop offset="1" stop-color="#111f2a"/></linearGradient>
+ <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a36b52" stop-opacity=".2"/><stop offset="1" stop-color="#ba7853" stop-opacity=".9"/></linearGradient>
+ <linearGradient id="body" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#687985"/><stop offset=".5" stop-color="#465767"/><stop offset="1" stop-color="#263743"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8298a7" stop-opacity=".5"/><stop offset="1" stop-color="#243c4d" stop-opacity=".18"/></linearGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0e1922" stop-opacity="0"/><stop offset="1" stop-color="#0e1922" stop-opacity=".5"/></linearGradient>
+</defs>
+<rect width="900" height="300" fill="url(#sky)"/>
+<path d="M470 131l65-8 43 7 52-14 40 4 47-16 51 9 44-12 40 5 48-10v100H470Z" fill="url(#dusk)"/>
+<path d="M590 138l81-6 44 5 53-5 72 8 60-7v9H590ZM760 160l61-5 45 4 34-7v12H760Z" fill="#192b3a"/>
+<path d="M330 205l28-7v-14h28v8h21v-24h34v13h19v-31h25v21h19v-44h7v-15h3v15h7v34h16v16h20v-9h22v-33h31v18h25v-39h8v-14h3v14h9v39h14v-14h37v31h18v-14h23v-5h24v-34h23v31h17v-6h23v26h21v-17h28v-10h27v10h24v-8h22v30H330Z" fill="#233546"/>
+<path d="M350 229l170-31 202 10 178-12v104H350Z" fill="#172733"/>
+<path d="M401 270l143-38M689 285l134-49" fill="none" stroke="#455766" stroke-width="2" opacity=".28"/>
+<!-- Four friends, in an original open-top 4x4. Far side seats first. -->
+<g transform="translate(0 6)" stroke-linejoin="round">
+ <ellipse cx="693" cy="248" rx="206" ry="20" fill="#0b151d" opacity=".86"/>
+ <g fill="#101b23" stroke="#33444f" stroke-width="3"><circle cx="542" cy="224" r="31"/><circle cx="803" cy="224" r="31"/></g>
+ <!-- Seats and open cabin, no roof. -->
+ <path d="M536 159L594 147 771 140 862 169 851 211H531Z" fill="#14222d" stroke="#455766" stroke-width="2"/>
+ <path d="M569 155v-48q0-6 8-7l30 1q8 1 8 8v48Zm139-9v-42q0-6 8-6h27q7 1 8 8v40Z" fill="#2c3e4b"/>
+ <!-- Far front passenger: blue helmet, dark opaque visor. -->
+ <g transform="translate(552 67)">
+  <path d="M-21 75q4-23 23-26h17q22 4 26 26v28h-66Z" fill="#304657"/>
+  <path d="M-4 49L-8 31 1 8 29 9 38 29 25 54 11 59Z" fill="#14212b"/>
+  <path d="M-12 30Q-15 9 6 1 26-6 39 13l4 15-12 3-37 4Z" fill="#667a89"/>
+  <path d="M-6 31l33-6 6 8-8 11-27-4Z" fill="#091721"/>
+  <path d="M-5 31l30-6 1 3-31 6Z" fill="#c18d63"/>
+  <path d="M3 43l24-1-8 13-9 2Z" fill="#253747"/>
+  <path d="M2 62l10 34h7L12 62Z" fill="#a88c57"/>
+ </g>
+ <!-- Far rear passenger: hood with ochre rim. -->
+ <g transform="translate(703 61)">
+  <path d="M-21 80Q-17 58 2 50h20q20 8 22 30v28h-65Z" fill="#364b5c"/>
+  <path d="M-13 34Q-18 17-5 4 14-9 33 4l13 22-4 23-21 18-21-9Z" fill="#465a6a"/>
+  <path d="M-7 32l11-19 20-3 13 12 1 22-17 13-17-7Z" fill="#111e29"/>
+  <path d="M2 28l26-6 4 8-27 4Z" fill="#a57c50"/>
+  <path d="M-7 31L3 15 24 11" fill="none" stroke="#aa8d5b" stroke-width="2.5"/>
+  <path d="M-1 67l9 31h7L7 65Z" fill="#a88c57"/>
+ </g>
+ <!-- Near front / driver: raised goggles and opaque mask. -->
+ <g transform="translate(608 83)">
+  <path d="M-24 73Q-18 53 4 49h17q21 4 26 24v29h-71Z" fill="#455567"/>
+  <path d="M-7 44L-9 24 6 8 30 9 39 30 31 51 12 59Z" fill="#162632"/>
+  <path d="M-14 28Q-15 5 5-1 27-9 42 13L46 29 29 23-7 33Z" fill="#556777"/>
+  <g transform="translate(-1 -4) rotate(25)"><rect x="-7" y="-11" width="11" height="22" rx="4" fill="#2b4052"/><rect x="7" y="-12" width="11" height="22" rx="4" fill="#405368"/><path d="M-7 2H4v5H-7ZM7 1h11v5H7Z" fill="#b3975e"/></g>
+  <path d="M-7 31l38-8 7 8-11 13-29-4Z" fill="#0c1923"/>
+  <path d="M-6 31l35-8 2 3-35 7Z" fill="#b47e57"/>
+  <path d="M1 43l28-1-10 14-9 1Z" fill="#243542"/>
+  <path d="M0 63l12 29h9L10 61Z" fill="#b49a65"/>
+  <path d="M-18 70l-27 12 2 11 36-9 8-13Z" fill="#475b69"/>
+ </g>
+ <!-- Near rear: heavier helmet, dark broad faceplate. -->
+ <g transform="translate(765 79)">
+  <path d="M-25 80Q-18 58 1 48h23q22 9 28 32v29h-77Z" fill="#405366"/>
+  <path d="M-8 43L-11 18 2 5 28 4 43 17 42 44 23 62 4 54Z" fill="#23333f"/>
+  <path d="M-15 29L-15 12 1-3 27-4 45 11 49 29 31 28-7 33Z" fill="#657584"/>
+  <path d="M-8 30l39-5 10 5-8 15-36-3Z" fill="#101a22"/>
+  <path d="M-7 30l36-5 2 3-37 5Z" fill="#a97654"/>
+  <path d="M0 46l12 3 19-4-9 13-12 1Z" fill="#40505c"/>
+  <path d="M-7 64l10 30h8L1 64Zm40 0-5 30h8l5-27Z" fill="#a58a56"/>
+ </g>
+ <!-- Windshield frame (free-standing, convertible open top). -->
+ <path d="M528 155l14-53h33l-7 51" fill="url(#glass)" stroke="#738794" stroke-width="4" stroke-linecap="round"/>
+ <path d="M542 102l-14 53M572 103l-7 30" stroke="#435766" stroke-width="2" fill="none"/>
+ <!-- Body: squared hood, flat front grille, exposed wheel arches, open cabin. -->
+ <path d="M468 179l62-34 40 13 25 22 258-8 27 15-2 34-34 18-309 2-65-23Z" fill="url(#body)" stroke="#71828e" stroke-width="2"/>
+ <path d="M468 179l62-34 40 13-34 27-66 6Z" fill="#617482" stroke="#70828f" stroke-width="1.6"/>
+ <path d="M470 191l66-6-4 38-61-5Z" fill="#263741" stroke="#536775" stroke-width="2"/>
+ <rect x="476" y="195" width="10" height="9" rx="2" fill="#d9b477"/><rect x="517" y="192" width="10" height="9" rx="2" fill="#d9b477"/>
+ <path d="M489 191l-1 20m7-21-1 20m7-21-1 20m7-21-1 20" fill="none" stroke="#101c25" stroke-width="3"/>
+ <path d="M465 218l68 8 3 10-70-7Z" fill="#14232d" stroke="#546774" stroke-width="1.8"/>
+ <path d="M541 186l54-6 258-8 27 15-12 20-327 14Z" fill="#465b6c" stroke="#667b88" stroke-width="2"/>
+ <path d="M607 184v30m109-35v32m106-36v30" fill="none" stroke="#293c4a" stroke-width="2.5"/>
+ <path d="M620 190h16m91-5h16" stroke="#b2b7b0" stroke-width="3" stroke-linecap="round"/>
+ <path d="M544 210l326-10-13 13-316 12Z" fill="#273946"/>
+ <path d="M541 219h315v13H541Z" fill="#182831"/>
+ <rect x="855" y="181" width="14" height="7" rx="2" fill="#be785b"/>
+ <!-- Near side wheels and spare tire. -->
+ <g fill="#0d1922" stroke="#41535f" stroke-width="3"><circle cx="584" cy="224" r="37"/><circle cx="810" cy="224" r="37"/></g>
+ <path d="M547 218q5-35 37-35t37 35M773 218q5-35 37-35t37 35" fill="none" stroke="#82929b" stroke-width="5"/>
+ <g fill="#3c4e5e" stroke="#6e7c84" stroke-width="2"><circle cx="584" cy="224" r="21"/><circle cx="810" cy="224" r="21"/></g>
+ <g fill="#a5a18e"><circle cx="584" cy="224" r="7"/><circle cx="810" cy="224" r="7"/></g>
+ <circle cx="874" cy="181" r="20" fill="#15222d" stroke="#536573" stroke-width="3"/><circle cx="874" cy="181" r="9" fill="#344754"/>
+</g>
+<rect width="900" height="300" fill="url(#ground)"/>
+</svg>
