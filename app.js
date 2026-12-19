@@ -9,8 +9,7 @@ window.addEventListener('pageshow',()=>{
  requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,0)));
 });
 $('refresh-page')?.addEventListener('click',()=>window.location.reload());
-let stampForPage=()=>{};
-function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);stampForPage();document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
+function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);$('game-switch').hidden=k!=='meta';document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 try{
 const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
@@ -75,18 +74,16 @@ renderPatch();
 let gameMode='br';
 try{if(localStorage.getItem('wz-game-mode')==='resurgence')gameMode='resurgence'}catch{}
 function currentMode(){return gameMode==='resurgence'?br.resurgence:br}
-stampForPage=()=>{const d=document.body.dataset.page==='meta'?currentMode():br;$('stamp').innerHTML=d?'Relevé '+esc(date(d.reportedDate))+'<br><strong>'+(d.verified?'Vérifié':'À confirmer')+'</strong>':'Résurgence<br><strong>À confirmer</strong>'};
 function selectGame(mode){
  gameMode=mode;document.body.dataset.gameMode=mode;
  try{localStorage.setItem('wz-game-mode',mode)}catch{}
- document.querySelectorAll('[data-game-mode]').forEach(b=>{if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',String(b.dataset.gameMode===mode))});
+ $('game-switch').setAttribute('aria-checked',String(mode==='resurgence'));
  const d=currentMode(),available=Array.isArray(d?.groups)&&d.groups.length>0;
  $('modecontent').hidden=!available;$('modeempty').hidden=available;
  $('modestatus').hidden=mode==='br';
  if(mode==='resurgence')$('modestatus').textContent=available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes BR indicatives si non vérifiées dans ce mode.':'Classement Résurgence en cours de vérification.';
  if(available){const data=mode==='br'?br:{...d,modeBuildNames:(d.builds||[]).map(b=>norm(b[0])),builds:[...(d.builds||[]),...br.builds.filter(b=>!(d.builds||[]).some(x=>norm(x[0])===norm(b[0])))],buildSources:{...br.buildSources,...d.buildSources},alternatives:d.alternatives||[]};renderMeta(data,mode)}
- stampForPage();
 }
-document.querySelectorAll('button[data-game-mode]').forEach(b=>b.onclick=()=>selectGame(b.dataset.gameMode));selectGame(gameMode);
-}catch(e){console.error(e);$('stamp').textContent='Données indisponibles';const msg=document.createElement('p');msg.className='error';msg.setAttribute('role','alert');msg.textContent='Impossible de charger les données. Actualise la page.';document.querySelector('header').after(msg)}
+$('game-switch').onclick=()=>selectGame(gameMode==='br'?'resurgence':'br');selectGame(gameMode);
+}catch(e){console.error(e);const msg=document.createElement('p');msg.className='error';msg.setAttribute('role','alert');msg.textContent='Impossible de charger les données. Actualise la page.';document.querySelector('header').after(msg)}
 })();
