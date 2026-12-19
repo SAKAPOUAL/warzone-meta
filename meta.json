@@ -1027,10 +1027,688 @@
         "url": "https://ssr.wzstats.gg/warzone/meta/resurgence/loadouts",
         "checkedDate": "2026-12-19",
         "notes": "Confirme les duos Axion/CSG-35 et Mosin-Nagant/Axion ; même éditeur."
+      },
+      {
+        "url": "https://ggranked.com/games/call-of-duty-warzone/modes/resurgence/meta",
+        "checkedDate": "2026-12-19",
+        "notes": "Les données de jeu confirment les premières places Axion/CSG-35 ; part des éliminations distincte du classement éditorial WZStats. Les rangs suivants divergent, le classement WZStats reste la référence."
       }
     ],
-    "builds": [],
-    "buildSources": {},
+    "builds": [
+      [
+        "Axion",
+        "long",
+        "Niveau joueur 52",
+        [
+          [
+            "Lunette",
+            "LOCUS PX3 INCLINÉ",
+            "20"
+          ],
+          [
+            "Bouche",
+            "FSS IS300",
+            "27/28 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "SA DMN-L 30\"",
+            "À confirmer"
+          ],
+          [
+            "Accessoire canon",
+            "FSS Fireline Grip",
+            "À confirmer"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
+            "37"
+          ]
+        ]
+      ],
+      [
+        "HAN 86",
+        "long",
+        "Niveau joueur 4",
+        [
+          [
+            "Lunette",
+            "Locus PX3 incliné",
+            "19–20 (à confirmer)"
+          ],
+          [
+            "Bouche",
+            "FSS IS300",
+            "5–6 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "Hanbit Lightning-7 465 mm",
+            "17–18 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "Chargeur à tambour de 60 cartouches",
+            "9–10 (à confirmer)"
+          ],
+          [
+            "Munitions",
+            "Haute vitesse 5,56 OTAN",
+            "69–70 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "Cronen Osprey",
+        "long",
+        "Passe de combat · palier 16",
+        [
+          [
+            "Lunette",
+            "LOCUS PX3 INCLINÉ",
+            "32/64 (à confirmer)"
+          ],
+          [
+            "Bouche",
+            "FSS IS300",
+            "21/43 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "IO-556 TAC 18\"",
+            "29/54 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR DE 60 CARTOUCHES",
+            "8/42 (à confirmer)"
+          ],
+          [
+            "Munitions",
+            "5.56 NATO High Velocity",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "Kastov 762",
+        "long",
+        "Niveau joueur 34",
+        [
+          [
+            "Lunette",
+            "LOCUS PX3 INCLINÉ",
+            "19/20 (à confirmer)"
+          ],
+          [
+            "Bouche",
+            "Gauge-12 Mono (Calibre 12 Mono)",
+            "31/34 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "HAEBANG MT-414 MM",
+            "13/14 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR DE 45 CARTOUCHES DE 7,62",
+            "9/10 (à confirmer)"
+          ],
+          [
+            "Crosse",
+            "HANBIT BLITZ V.9",
+            "63/67 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "M4",
+        "long",
+        "Niveau joueur 14",
+        [
+          [
+            "Lunette",
+            "Cronen R808",
+            "À confirmer"
+          ],
+          [
+            "Bouche",
+            "FSS IS300",
+            "3/4 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "16\" HIGHMARK BARREL",
+            "17/18 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+            "38/39 (à confirmer)"
+          ],
+          [
+            "Crosse",
+            "PF1 Fixed Stock",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "CSG-35",
+        "short",
+        "Passe de combat · palier 36",
+        [
+          [
+            "Bouche",
+            "EXP FORAGE-HVY",
+            "32/35 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR DE 40 CARTOUCHES",
+            "6/17 (à confirmer)"
+          ],
+          [
+            "Poignée arrière",
+            "MATUZEK FIRE-PRO",
+            "38"
+          ],
+          [
+            "Crosse",
+            "CROSSE LÉGÈRE XRK",
+            "18/26 (à confirmer)"
+          ],
+          [
+            "Laser",
+            "SA LAZ-500",
+            "39/40 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "PPSh-41",
+        "short",
+        "Niveau joueur 30 (table officielle ; à confirmer en jeu)",
+        [
+          [
+            "Bouche",
+            "FTAC Silent Recon",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "Hanbit RDR-Tiger 50-XL",
+            "À confirmer"
+          ],
+          [
+            "Chargeur",
+            "53 Round Mag",
+            "À confirmer"
+          ],
+          [
+            "Crosse",
+            "MT-L5 JINHWA",
+            "40/41 (à confirmer)"
+          ],
+          [
+            "Laser",
+            "SCHLAGER VISIV-5",
+            "3/4 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "WZ.55 Striga",
+        "short",
+        "Niveau joueur 18 (table officielle ; à confirmer en jeu)",
+        [
+          [
+            "Lunette",
+            "Slimline Elite",
+            "À confirmer"
+          ],
+          [
+            "Bouche",
+            "FTAC Silent Recon",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "GW SENDER 500",
+            "4/5 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+            "48/49 (à confirmer)"
+          ],
+          [
+            "Crosse",
+            "Wire Stock",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "ISO Nightshade",
+        "short",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "XRK HERDER 40",
+            "16/17 (à confirmer)"
+          ],
+          [
+            "Canon",
+            "RT OUTRIDE-X 8\"",
+            "21/22 (à confirmer)"
+          ],
+          [
+            "Accessoire canon",
+            "POIGNÉE FSS TAC90",
+            "54/55 (à confirmer)"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+            "52/53 (à confirmer)"
+          ],
+          [
+            "Laser",
+            "SCHLAGER VISIV-5",
+            "42/43 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "VEL 46",
+        "short",
+        "Niveau joueur 5 (table officielle ; à confirmer en jeu)",
+        [
+          [
+            "Bouche",
+            "FSS Crackdown",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "VB-46 Series 11",
+            "À confirmer"
+          ],
+          [
+            "Chargeur",
+            "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+            "32/33 (à confirmer)"
+          ],
+          [
+            "Crosse",
+            "CROSSE EXP U-TURN",
+            "36/37 (à confirmer)"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "À confirmer"
+          ]
+        ]
+      ],
+      [
+        "Mosin-Nagant",
+        "sniper",
+        "Niveau joueur 36",
+        [
+          [
+            "Lunette",
+            "SCHLAGER X7",
+            "33"
+          ],
+          [
+            "Bouche",
+            "FTAC SILENT RECON",
+            "34"
+          ],
+          [
+            "Canon",
+            "CANON MOSIN K025",
+            "2/3 (à confirmer)"
+          ],
+          [
+            "Laser",
+            "XRK CLUTCH-LS",
+            "19/20 (à confirmer)"
+          ],
+          [
+            "Munitions",
+            "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+            "17/18 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "KG-7 Vulcan",
+        "sniper",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "TT Solgae F7",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "HAEBANG RMT762 29\"",
+            "42/43 (à confirmer)"
+          ],
+          [
+            "Appui-joue",
+            "TT Type 40 Comb",
+            "À confirmer"
+          ],
+          [
+            "Culasse",
+            "KT76 Light Bolt",
+            "À confirmer"
+          ],
+          [
+            "Crosse",
+            "BRUEN KG-7 MK. IV",
+            "26/28 (à confirmer)"
+          ]
+        ]
+      ],
+      [
+        "Astaroth .57",
+        "sniper",
+        "Niveau joueur 25 (table officielle ; à confirmer en jeu)",
+        [
+          [
+            "Lunette",
+            "SZ Castaway",
+            "À confirmer"
+          ],
+          [
+            "Bouche",
+            "TA Honeypot 670",
+            "À confirmer"
+          ],
+          [
+            "Canon",
+            "FTAC Harbinger 45",
+            "22"
+          ],
+          [
+            "Poignée arrière",
+            "FSS Centre Grip",
+            "À confirmer"
+          ],
+          [
+            "Crosse",
+            "USENKO V8-LKR",
+            "2/3 (à confirmer)"
+          ]
+        ]
+      ]
+    ],
+    "buildSources": {
+      "Axion": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/axion?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "HAN 86": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/han-86?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Correspond à la recommandation déjà documentée en BR."
+          },
+          {
+            "url": "https://ssr.wzstats.gg/fr/best-loadouts/han-86-mw4",
+            "checkedDate": "2026-12-17",
+            "notes": "Configuration et classement longue distance n°2 ; niveaux 19, 5, 17, 9, 69."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-han-86/",
+            "checkedDate": "2026-12-17",
+            "notes": "Même configuration ; niveaux 20, 6, 18, 10, 70 dans le résultat daté du 16 décembre. Écart à vérifier en jeu."
+          },
+          {
+            "url": "https://infil.app/loadouts/han-86/",
+            "checkedDate": "2026-12-17",
+            "notes": "Déblocage joueur niveau 4 ; confirme bouche, canon et munitions, propose un autre viseur et chargeur."
+          }
+        ],
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": true
+      },
+      "Cronen Osprey": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/cronen-osprey?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "Kastov 762": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kastov-762?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Correspond à la recommandation déjà documentée en BR."
+          },
+          {
+            "url": "https://wzstats.gg/fr/best-loadouts/kastov-762-mw4",
+            "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-kastov-762/",
+            "checkedDate": "2026-12-17"
+          }
+        ],
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": true
+      },
+      "M4": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/m4?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "CSG-35": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/csg-35?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Correspond à la recommandation déjà documentée en BR."
+          },
+          {
+            "url": "https://wzstats.gg/fr/best-loadouts/csg-35-mw4",
+            "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-csg-35/",
+            "checkedDate": "2026-12-17"
+          }
+        ],
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": true
+      },
+      "PPSh-41": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/ppsh-41?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "WZ.55 Striga": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/wz55-striga?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "ISO Nightshade": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/iso-nightshade?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Correspond à la recommandation déjà documentée en BR."
+          },
+          {
+            "url": "https://wzstats.gg/fr/best-loadouts/iso-nightshade-mw4",
+            "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-iso-nightshade/",
+            "checkedDate": "2026-12-17"
+          }
+        ],
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": true
+      },
+      "VEL 46": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/vel-46?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "Mosin-Nagant": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/mosin-nagant?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Correspond à la recommandation déjà documentée en BR."
+          },
+          {
+            "url": "https://wzstats.gg/fr/best-loadouts/mosin-nagant-mw4",
+            "checkedDate": "2026-12-17"
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-mosin-nagant/",
+            "checkedDate": "2026-12-17"
+          }
+        ],
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": true
+      },
+      "KG-7 Vulcan": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kg-7-vulcan?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      },
+      "Astaroth .57": {
+        "checkedDate": "2026-12-19",
+        "mode": "Warzone Résurgence",
+        "season": "Saison 1 Rechargée",
+        "sources": [
+          {
+            "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/astaroth-57?slice=resurgence",
+            "checkedDate": "2026-12-19",
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+          }
+        ],
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "observedBuild": true,
+        "sameAsBR": false
+      }
+    },
     "rankingHistory": [
       {
         "date": "2026-12-19",
@@ -1058,6 +1736,48 @@
           ]
         }
       }
-    ]
+    ],
+    "modeStats": {
+      "source": "https://ggranked.com/games/call-of-duty-warzone/modes/resurgence/meta",
+      "checkedDate": "2026-12-19",
+      "metric": "killShare",
+      "period": "24 h",
+      "values": {
+        "Axion": 32.4,
+        "CSG-35": 13,
+        "PPSh-41": 7,
+        "M4": 6.8,
+        "VEL 46": 4.9,
+        "WZ.55 Striga": 3.6,
+        "HAN 86": 3.5,
+        "ISO Nightshade": 2.9,
+        "Mosin-Nagant": 2.6,
+        "Cronen Osprey": 2,
+        "Kastov 762": 1.8,
+        "KG-7 Vulcan": 1.7,
+        "Astaroth .57": 0.3
+      }
+    }
+  },
+  "modeStats": {
+    "source": "https://ggranked.com/games/call-of-duty-warzone/modes/battle-royale/meta",
+    "checkedDate": "2026-12-19",
+    "metric": "killShare",
+    "period": "24 h",
+    "values": {
+      "Axion": 32,
+      "CSG-35": 8,
+      "M4": 7.5,
+      "KG-7 Vulcan": 5.5,
+      "HAN 86": 4.7,
+      "PPSh-41": 4.5,
+      "WZ.55 Striga": 4,
+      "Mosin-Nagant": 3.7,
+      "Cronen Osprey": 2.8,
+      "ISO Nightshade": 2.4,
+      "VEL 46": 2.1,
+      "Kastov 762": 1.7,
+      "Astaroth .57": 0.6
+    }
   }
 }
