@@ -118,13 +118,10 @@
  <rect x="737" y="31" width="154" height="24" rx="4" stroke="#79e58b" stroke-opacity=".46"/><rect x="399" y="51" width="148" height="24" rx="4" stroke="#f4dc79" stroke-opacity=".55"/>
 </g>
 <g font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="850" text-anchor="middle" paint-order="stroke fill" stroke="#0e1922" stroke-width="2" stroke-linejoin="round">
- <text x="533" y="23" textLength="130" lengthAdjust="spacingAndGlyphs" fill="#64bdff">THEJOCKILER</text>
- <text x="719" y="23" textLength="166" lengthAdjust="spacingAndGlyphs" fill="#c49aff">ANTOINELOTHBROK</text>
- <text x="625" y="49" textLength="119" lengthAdjust="spacingAndGlyphs" fill="#ffac46">SAKAPOUAL</text>
- <text x="821" y="49" textLength="128" lengthAdjust="spacingAndGlyphs" fill="#79e58b">MIKAZABCD</text><text x="481" y="69" textLength="123" lengthAdjust="spacingAndGlyphs" fill="#f4dc79">CARLITOS37400</text>
+ <text x="525.5" y="23" textLength="145" lengthAdjust="spacingAndGlyphs" fill="#64bdff">THEJOCKILER</text>
+ <text x="710.5" y="23" textLength="183" lengthAdjust="spacingAndGlyphs" fill="#c49aff">ANTOINELOTHBROK</text>
+ <text x="619.5" y="49" textLength="133" lengthAdjust="spacingAndGlyphs" fill="#ffac46">SAKAPOUAL</text>
+ <text x="814" y="49" textLength="142" lengthAdjust="spacingAndGlyphs" fill="#79e58b">MIKAZABCD</text><text x="473" y="69" textLength="136" lengthAdjust="spacingAndGlyphs" fill="#f4dc79">CARLITOS37400</text>
 </g>
-<g stroke="#0e1922" stroke-width="1">
- <circle cx="456" cy="17" r="4" fill="#64bdff"/><circle cx="622" cy="17" r="4" fill="#c49aff"/>
- <circle cx="556" cy="43" r="4" fill="#ffac46"/><circle cx="746" cy="43" r="4" fill="#79e58b"/><circle cx="408" cy="63" r="4" fill="#f4dc79"/>
-</g>
+
 </svg>
