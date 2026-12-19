@@ -18,3 +18,6 @@
 
 /* Garder les cinq silhouettes debout entièrement visibles. */
 #meta .metahero{background-size:cover,auto 100%}
+
+/* Actualisation rapide à côté du logo. */
+.brandline{display:flex;align-items:center;gap:3px}.brandline .brand{flex:0 0 auto}.refresh-page{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:10px;background:transparent;color:var(--blue);box-shadow:none}.refresh-page svg{width:21px;height:21px;transition:transform .18s ease}.refresh-page:hover{background:#20323f;color:var(--ink)}.refresh-page:active svg{transform:rotate(90deg)}.refresh-page:focus-visible{outline:2px solid var(--gold);outline-offset:0}@media(max-width:350px){.brandline{gap:0}.refresh-page{flex-basis:40px;width:40px}.stamp{font-size:9px}}@media(prefers-reduced-motion:reduce){.refresh-page svg{transition:none}}
