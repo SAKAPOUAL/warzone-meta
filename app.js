@@ -3,6 +3,7 @@
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sections=['meta','patch'];
+$('refresh-page')?.addEventListener('click',()=>window.location.reload());
 function show(k){k=sections.includes(k)?k:'meta';sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 try{
