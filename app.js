@@ -84,8 +84,12 @@ function selectGame(mode){
  $('game-switch').setAttribute('aria-checked',String(mode==='resurgence'));
  const d=currentMode(),available=Array.isArray(d?.groups)&&d.groups.length>0;
  $('modecontent').hidden=!available;$('modeempty').hidden=available;
- $('modestatus').hidden=mode==='br';
- if(mode==='resurgence')$('modestatus').textContent=available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes observées dans ce mode ; les variantes non recoupées sont signalées.':'Classement Résurgence en cours de vérification.';
+ const checked=d?.rankingCheckedDate||d?.reportedDate||'';
+ const newerPatch=entries.find(e=>e.affectsMeta===true&&String(e.date)>checked);
+ const pending=d?.pendingMetaPatch?.date||newerPatch?.date;
+ $('modestatus').hidden=mode==='br'&&!pending;
+ $('modestatus').textContent=pending?'Patch du '+date(pending)+' publié · méta post-patch en cours de vérification. Les classes restent indicatives.':mode==='resurgence'?(available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes observées dans ce mode ; les variantes non recoupées sont signalées.':'Classement Résurgence en cours de vérification.'):'';
+
  if(available){const data=mode==='br'?br:{...d,builds:d.builds||[],buildSources:d.buildSources||{},alternatives:d.alternatives||[]};renderMeta(data,mode)}
 }
 $('game-switch').onclick=()=>selectGame(gameMode==='br'?'resurgence':'br');selectGame(gameMode);
