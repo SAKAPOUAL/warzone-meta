@@ -26,6 +26,380 @@ const tuning=x=>entries.find(e=>norm(e.weapon)===norm(x.name)&&['buff','nerf'].i
 const chip=x=>{const e=tuning(x);return e?'<span class="chip '+e.type+'" title="Warzone · '+esc(date(e.date))+'">'+(e.type==='buff'?'BUFF':'NERF')+'</span>':''};
 // Garder le style de duo et la catégorie d’arme sélectionnée lors du changement de mode.
 let preferredDuoMode=0, preferredDuoKey=null;
+
+const fullClassPresets={
+  "br": [
+    {
+      "perks": [
+        [
+          "Examinateur",
+          "Repérage après élimination"
+        ],
+        [
+          "Habileté",
+          "Plaques plus rapides"
+        ],
+        [
+          "Trempé",
+          "Armure complète en 2 plaques"
+        ]
+      ],
+      "tac": [
+        "Grenade fumigène"
+      ],
+      "lethal": [
+        "Grenade collante"
+      ],
+      "elite": [
+        "Art du terrain"
+      ],
+      "field": [
+        "Boîte d’armure"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone amélioré"
+        ],
+        [
+          "Bombardement"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Incognito",
+          "Détection réduite"
+        ],
+        [
+          "Habileté",
+          "Plaques plus rapides"
+        ],
+        [
+          "Survivant",
+          "Résistance et récupération"
+        ]
+      ],
+      "tac": [
+        "Grenade fumigène"
+      ],
+      "lethal": [
+        "Charge pénétrante"
+      ],
+      "elite": [
+        "Fantôme"
+      ],
+      "field": [
+        "Boîte multifonction"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone amélioré"
+        ],
+        [
+          "Bombardement"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Examinateur",
+          "Repérage après élimination"
+        ],
+        [
+          "Adaptation",
+          "Mobilité et maniement"
+        ],
+        [
+          "Régénération rapide",
+          "Récupération de santé"
+        ]
+      ],
+      "tac": [
+        "Stimulant"
+      ],
+      "lethal": [
+        "Grenade collante"
+      ],
+      "elite": [
+        "Athlétisme"
+      ],
+      "field": [
+        "Boîte d’armure"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone de brouillage"
+        ],
+        [
+          "Bombardement"
+        ]
+      ]
+    }
+  ],
+  "resurgence": [
+    {
+      "perks": [
+        [
+          "Examinateur",
+          "Repérage après élimination"
+        ],
+        [
+          "Habileté",
+          "Plaques plus rapides"
+        ],
+        [
+          "Frère d’armes",
+          "Redéploiement et rachat"
+        ]
+      ],
+      "tac": [
+        "Grenade fumigène"
+      ],
+      "lethal": [
+        "Grenade collante"
+      ],
+      "elite": [
+        "Art du terrain"
+      ],
+      "field": [
+        "Boîte d’armure"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone de brouillage"
+        ],
+        [
+          "Drone amélioré"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Incognito",
+          "Détection réduite"
+        ],
+        [
+          "Habileté",
+          "Plaques plus rapides"
+        ],
+        [
+          "Survivant",
+          "Résistance et récupération"
+        ]
+      ],
+      "tac": [
+        "Grenade fumigène"
+      ],
+      "lethal": [
+        "Charge pénétrante"
+      ],
+      "elite": [
+        "Fantôme"
+      ],
+      "field": [
+        "Boîte multifonction"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone amélioré"
+        ],
+        [
+          "Bombardement"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Examinateur",
+          "Repérage après élimination"
+        ],
+        [
+          "Habileté",
+          "Plaques plus rapides"
+        ],
+        [
+          "Berserker",
+          "Maniement après élimination"
+        ]
+      ],
+      "tac": [
+        "Stimulant"
+      ],
+      "lethal": [
+        "Grenade collante"
+      ],
+      "elite": [
+        "Athlétisme"
+      ],
+      "field": [
+        "Boîte de munitions"
+      ],
+      "streaks": [
+        [
+          "Drone"
+        ],
+        [
+          "Drone de brouillage"
+        ],
+        [
+          "Bombardement"
+        ]
+      ]
+    }
+  ],
+  "multiplayer": [
+    {
+      "perks": [
+        [
+          "Régénération rapide",
+          "Niv. joueur 4 · récupération"
+        ],
+        [
+          "Réflexes",
+          "Niv. joueur 20 · maniement"
+        ],
+        [
+          "Endurci au combat",
+          "Niv. joueur 12 · résistance"
+        ]
+      ],
+      "tac": [
+        "Grenade flash",
+        "Niv. joueur 4"
+      ],
+      "lethal": [
+        "Grenade collante",
+        "Niv. joueur 4"
+      ],
+      "field": [
+        "Système Trophy",
+        "Niv. joueur 14"
+      ],
+      "streaks": [
+        [
+          "Drone",
+          "4 élim. · niv. 4"
+        ],
+        [
+          "Drone de brouillage",
+          "6 élim. · niv. 31"
+        ],
+        [
+          "Wheelson",
+          "8 élim. · niv. 16"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Régénération rapide",
+          "Niv. joueur 4 · récupération"
+        ],
+        [
+          "Ruée sanglante",
+          "Niv. joueur 4 · sprint tactique"
+        ],
+        [
+          "Endurci au combat",
+          "Niv. joueur 12 · résistance"
+        ]
+      ],
+      "tac": [
+        "Stimulant",
+        "Niv. joueur 47"
+      ],
+      "lethal": [
+        "Grenade collante",
+        "Niv. joueur 4"
+      ],
+      "field": [
+        "Boîte de munitions",
+        "Niv. joueur 6"
+      ],
+      "streaks": [
+        [
+          "Drone",
+          "4 élim. · niv. 4"
+        ],
+        [
+          "Drone de combat",
+          "6 élim. · niv. 26"
+        ],
+        [
+          "Wheelson",
+          "8 élim. · niv. 16"
+        ]
+      ]
+    },
+    {
+      "perks": [
+        [
+          "Fantôme",
+          "Niv. joueur 24 · discrétion"
+        ],
+        [
+          "Ninja",
+          "Niv. joueur 30 · pas silencieux"
+        ],
+        [
+          "Traqueur",
+          "Niv. joueur 32 · repérage"
+        ]
+      ],
+      "tac": [
+        "Grenade fumigène",
+        "Niv. joueur 4"
+      ],
+      "lethal": [
+        "Grenade à fragmentation",
+        "Niv. joueur 4"
+      ],
+      "field": [
+        "Radar portatif",
+        "Niv. joueur 4"
+      ],
+      "streaks": [
+        [
+          "Drone",
+          "4 élim. · niv. 4"
+        ],
+        [
+          "Drone de brouillage",
+          "6 élim. · niv. 31"
+        ],
+        [
+          "Drone amélioré",
+          "10 élim. · niv. 40"
+        ]
+      ]
+    }
+  ]
+};
+const wzGearSource='https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1';
+const mpGearSource='https://www.callofduty.com/fr/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class';
+const wzGearPatch='https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes';
+const mpGearPatch='https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes';
+
 function renderMeta(meta, gameMode){
 const isMP=gameMode==='multiplayer';
 const tune=x=>isMP?null:tuning(x);
@@ -60,12 +434,39 @@ function renderBuild(target,x){
  button.onclick=async()=>{const text=x.name+' — WZ META FR · '+modeLabel+'\n'+parts.map(([s,p,l],i)=>chosen[i]===-2?null:chosen[i]>=0?s+' : '+alternatives[i][chosen[i]].name+' ('+level(alternatives[i][chosen[i]].level)+', à confirmer)':s+' : '+p+' ('+level(l)+')').filter(Boolean).join('\n')+(chosen.some(n=>n!==-1)?'\nClasse de progression.':'')+'\n'+info;try{await navigator.clipboard.writeText(text);status.textContent='Classe copiée dans le presse-papiers.'}catch{status.textContent='Copie indisponible sur ce navigateur.'}};
  refresh();
 }
+
+function renderFullClass(){
+ const el=$('fullclass'),p=fullClassPresets[gameMode]?.[activeMode];
+ if(!p||!duo.length){el.innerHTML='';return}
+ const secondary=isMP?catalog.find(x=>x.name==='Sang 9mm'&&x.build?.[3]?.length):duo[1];
+ const guns=isMP?[selectedHome,secondary]:duo;
+ const label=isMP?'MULTI':gameMode==='resurgence'?'RÉSU':'BR';
+ const tile=(title,item,cls='')=>'<div class="fc-slot '+cls+'"><span class="fc-label">'+esc(title)+'</span><strong>'+esc(item?.[0]||'À confirmer')+'</strong>'+(item?.[1]?'<small>'+esc(item[1])+'</small>':'')+'</div>';
+ const weapon=(x,i)=>tile(i===0?'Arme principale':'Arme secondaire',[x?.name,x?.build?.[3]?.length?x.build[3].length+' accessoires · '+x.tier:'Configuration à confirmer'],'fc-weapon');
+ const src=isMP?mpGearSource:wzGearSource,patchSrc=isMP?mpGearPatch:wzGearPatch;
+ el.innerHTML='<article class="fullclass-card"><div class="fc-heading"><div><h2>Classe complète</h2><p>'+esc(label)+' · '+esc(modes[activeMode].label)+'</p></div><span class="fc-tag">Conseillée</span></div>'+
+ '<div class="fc-grid fc-weapons">'+guns.map(weapon).join('')+'</div>'+
+ '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
+ '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
+ (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div><p class="fc-note">Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.</p>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div><p class="fc-note">Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.</p></div>')+
+ '<button type="button" class="copy fc-copy">▢ Copier la classe complète</button><p class="copy-status" role="status">Recommandation WZ META FR · Vérifiée le 21/12/2026 · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></article>';
+ el.querySelector('.fc-copy').onclick=async()=>{
+ const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
+ guns.forEach((g,i)=>{lines.push('',(i===0?'Arme principale : ':'Arme secondaire : ')+(g?.name||'À confirmer'));if(g?.build?.[3]?.length)g.build[3].forEach(([s,n,l])=>lines.push(s+' : '+n+' ('+level(l)+')'));else lines.push('Accessoires à confirmer')});
+ p.perks.forEach((v,i)=>lines.push('Atout '+(i+1)+' : '+v[0]));
+ lines.push('Tactique : '+p.tac[0],'Mortel : '+p.lethal[0]);
+ if(isMP)lines.push('Corps à corps : FSS Carbon Edge 1095');else lines.push('À récupérer en partie :','Atout d’élite : '+p.elite[0]);
+ lines.push('Amélioration de combat : '+p.field[0],(isMP?'Séries : ':'Séries à privilégier : ')+p.streaks.map(v=>v.join(' · ')).join(' / '),'Recommandation indicative · Saison 1 Rechargée');
+ const status=el.querySelector('.copy-status');try{await navigator.clipboard.writeText(lines.join('\n'));status.textContent='Classe complète copiée.'}catch{status.textContent='Copie indisponible sur ce navigateur.'}
+ };
+}
+
 function renderHome(){
  $('duotypes').innerHTML=modes.map((m,i)=>'<button data-mode="'+i+'" aria-pressed="'+(i===activeMode)+'">'+esc(m.label)+'<span>'+esc(m.sub)+'</span></button>').join('');
  $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);if(!isMP){preferredDuoMode=activeMode;preferredDuoKey=null}chooseDuo();renderHome()});
  $('duonote').textContent=modes[activeMode].note;
  $('featured').innerHTML=duo.map((x,i)=>'<button class="duocard" style="--accent:'+x.color+'" data-duo="'+i+'" aria-pressed="'+(x===selectedHome)+'"><div class="cat">'+esc(x.label)+'</div><div class="name">'+esc(x.name)+'</div>'+tier(x.tier)+chip(x)+modeStat(x)+'<span class="choice">'+(x===selectedHome?'Classe affichée':'Voir la classe →')+'</span></button>').join('');
- $('featured').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedHome=duo[Number(b.dataset.duo)];if(!isMP)preferredDuoKey=selectedHome?.key||null;renderHome()});renderBuild('homebuild',selectedHome)
+ $('featured').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedHome=duo[Number(b.dataset.duo)];if(!isMP)preferredDuoKey=selectedHome?.key||null;renderHome()});renderBuild('homebuild',selectedHome);renderFullClass()
 }
 $('filters').innerHTML=(isMP?[['all','Toutes'],...meta.groups.map(([k,l])=>[k,({ar:'Assaut',smg:'Mitraillettes',shotgun:'Pompes',lmg:'Mitrailleuses',marksman:'Fusils tactiques',sniper:'Snipers',pistol:'Pistolets',launcher:'Lanceurs',melee:'Corps à corps'})[k]||l])]:[['all','Toutes'],['long','Longue'],['short','Courte'],['sniper','Snipers']]).map(([k,l])=>'<button data-filter="'+k+'" aria-pressed="'+(k==='all')+'">'+l+'</button>').join('');
 function renderRank(){const keys=filter==='all'?meta.groups.map(g=>g[0]):[filter];$('ranking').classList.toggle('single',keys.length===1);$('ranking').innerHTML=keys.map(key=>{const all=catalog.filter(x=>x.key===key&&(!isMP||norm(x.name).includes(norm($('weapon-search').value))));const items=isMP?all:all.slice(0,key==='sniper'?3:5);if(!items.length)return '';return '<article class="rankgroup" style="--accent:'+items[0].color+'"><h2>'+(isMP?esc(items[0].label)+' · '+items.length:'Top '+items.length+' · '+esc(items[0].label))+'</h2>'+items.map(x=>'<button class="rankrow" data-rank="'+catalog.indexOf(x)+'" aria-pressed="'+(x===selectedMeta)+'"><span class="rank">#'+x.rank+'</span><span class="name">'+esc(x.name) +modeStat(x)+(isMP?'<small class="unlock-small">'+esc(level(x.level))+(x.build?(meta.buildSources?.[x.name]?.verifiedAttachments?' · Classe concordante':' · Classe disponible'):'')+'</small>':tune(x)?'<small class="'+tune(x).type+'">'+tune(x).type.toUpperCase()+' · '+esc(date(tune(x).date).slice(0,5))+'</small>':'')+'</span>'+(isMP?'':trend(x))+tier(x.tier)+'</button>').join('')+'</article>'}).join('');$('ranking').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedMeta=catalog[Number(b.dataset.rank)];renderRank();$('metabuild').scrollIntoView({block:'nearest',behavior:'smooth'})});$('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));renderBuild('metabuild',selectedMeta)}
