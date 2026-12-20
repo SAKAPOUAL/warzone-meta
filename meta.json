@@ -147,7 +147,7 @@
         [
           "Chargeur",
           "Chargeur à tambour de 60 cartouches",
-          "61 (Hyeon Burst) / 39 (M4) (à confirmer)"
+          "10 · HAN 86 (9 selon d'autres sources, à confirmer)"
         ],
         [
           "Munitions",
@@ -586,7 +586,39 @@
                 "level": 39
               }
             ],
-            "note": "Plusieurs accessoires homonymes dans le catalogue ; variante non identifiée."
+            "note": "Les fiches propres au HAN 86 indiquent des niveaux 9 ou 10. Les entrées homonymes M4 et Hyeon Burst du catalogue général ne sont pas retenues pour cette classe.",
+            "weaponSpecificUnlock": {
+              "checkedDate": "2026-12-20",
+              "unlockWeapon": "HAN 86",
+              "level": 10,
+              "alternativeLevel": 9,
+              "verifiedInGame": false,
+              "sources": [
+                {
+                  "url": "https://codmunity.gg/fr/weapon/mw4/han-86",
+                  "level": 10
+                },
+                {
+                  "url": "https://games.gg/call-of-duty-modern-warfare-4/guides/dmz-weapons-tier-list/",
+                  "level": 10,
+                  "mode": "DMZ"
+                },
+                {
+                  "url": "https://mw4intel.app/loadouts",
+                  "level": 10,
+                  "mode": "DMZ"
+                },
+                {
+                  "url": "https://ssr.wzstats.gg/fr/best-loadouts/han-86-mw4",
+                  "level": 9,
+                  "mode": "BR/Résurgence"
+                },
+                {
+                  "url": "https://codcentral.net/mw4-weapons/han-86/",
+                  "level": 9
+                }
+              ]
+            }
           },
           {
             "slot": "Munitions",
@@ -1943,7 +1975,7 @@
           [
             "Chargeur",
             "Chargeur à tambour de 60 cartouches",
-            "61 (Hyeon Burst) / 39 (M4) (à confirmer)"
+            "10 · HAN 86 (9 selon d'autres sources, à confirmer)"
           ],
           [
             "Munitions",
@@ -2472,7 +2504,39 @@
                   "level": 39
                 }
               ],
-              "note": "Plusieurs accessoires homonymes dans le catalogue ; variante non identifiée."
+              "note": "Les fiches propres au HAN 86 indiquent des niveaux 9 ou 10. Les entrées homonymes M4 et Hyeon Burst du catalogue général ne sont pas retenues pour cette classe.",
+              "weaponSpecificUnlock": {
+                "checkedDate": "2026-12-20",
+                "unlockWeapon": "HAN 86",
+                "level": 10,
+                "alternativeLevel": 9,
+                "verifiedInGame": false,
+                "sources": [
+                  {
+                    "url": "https://codmunity.gg/fr/weapon/mw4/han-86",
+                    "level": 10
+                  },
+                  {
+                    "url": "https://games.gg/call-of-duty-modern-warfare-4/guides/dmz-weapons-tier-list/",
+                    "level": 10,
+                    "mode": "DMZ"
+                  },
+                  {
+                    "url": "https://mw4intel.app/loadouts",
+                    "level": 10,
+                    "mode": "DMZ"
+                  },
+                  {
+                    "url": "https://ssr.wzstats.gg/fr/best-loadouts/han-86-mw4",
+                    "level": 9,
+                    "mode": "BR/Résurgence"
+                  },
+                  {
+                    "url": "https://codcentral.net/mw4-weapons/han-86/",
+                    "level": 9
+                  }
+                ]
+              }
             },
             {
               "slot": "Munitions",
