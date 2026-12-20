@@ -77,3 +77,19 @@ body[data-game-mode="resurgence"] #meta .metahero{background-image:linear-gradie
 body[data-game-mode="multiplayer"] #meta .metahero{background-image:linear-gradient(90deg,#0e1922 0%,#0e1922ef 24%,#0e1922b0 43%,#0e192219 75%,transparent 100%),url("hero-meta-squad.svg?v=thin-tags")}
 /* Patch notes : titre simple, aucun bandeau. */
 .patch-heading{margin:8px 0 4px;font-size:clamp(25px,6.6vw,36px);line-height:1.15;font-weight:950;letter-spacing:-.8px}.patch-heading em{color:var(--gold);font-style:italic}.patch-intro{margin:0 0 12px;color:#f0e5c4;font-size:13px}
+
+/* Classe complète : composition originale WZ META FR, par mode. */
+.fullclass-card{--fc-accent:var(--blue);margin:14px 0 18px;padding:14px;border:1px solid color-mix(in srgb,var(--fc-accent) 60%,#34424c);border-radius:16px;background:linear-gradient(145deg,color-mix(in srgb,var(--fc-accent) 9%,#17242b),#14212a 70%);box-shadow:0 6px 18px #080f1526}
+body[data-game-mode="resurgence"] .fullclass-card{--fc-accent:var(--coral)}
+body[data-game-mode="multiplayer"] .fullclass-card{--fc-accent:#a9c49b}
+.fc-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.fc-heading h2{font-size:21px;letter-spacing:-.6px;line-height:1.15;margin:0;color:var(--ink)}.fc-heading p{margin:4px 0 0;color:var(--fc-accent);font-size:12px;font-weight:700}
+.fc-tag{flex:none;color:var(--fc-accent);font-size:11px;font-weight:750;border:1px solid color-mix(in srgb,var(--fc-accent) 48%,transparent);padding:4px 7px;border-radius:6px}
+.fc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fc-perks,.fc-streaks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fc-slot{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:59px;padding:9px 10px;background:#0d1922aa;border:1px solid #ffffff1a;border-radius:8px;overflow-wrap:anywhere}
+.fc-label{color:var(--muted);font-size:10px;font-weight:750;line-height:1.15;letter-spacing:.35px;text-transform:uppercase;margin-bottom:5px}
+.fc-slot strong{font-size:13px;font-weight:800;line-height:1.25;color:var(--ink)}.fc-slot small{font-size:11px;line-height:1.25;margin-top:5px;color:var(--muted)}
+.fc-weapon{border-left:3px solid var(--fc-accent)}.fc-weapon strong{font-size:17px;font-style:italic;letter-spacing:-.35px}.fc-wide{grid-column:1/-1}
+.fullclass-card h3{margin:14px 0 6px;font-size:13px;font-weight:850;color:var(--fc-accent)}.fullclass-card h4{margin:11px 0 6px;font-size:12px;color:var(--muted)}.fc-loot{border-top:1px solid #ffffff20;margin-top:13px}.fc-note{font-size:11px;color:var(--muted);margin:8px 0 0}
+.fc-copy{margin-top:14px;width:100%;min-height:44px}.fullclass-card .copy-status{font-size:11px;line-height:1.4;margin-bottom:0}
+@media(max-width:365px){.fullclass-card{padding:10px}.fc-slot{padding:7px 6px}.fc-slot strong{font-size:12px}.fc-weapon strong{font-size:15px}.fc-slot small{font-size:10px}.fc-grid{gap:5px}}
