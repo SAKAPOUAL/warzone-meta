@@ -398,7 +398,7 @@
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-          "61 (Hyeon Burst) / 39 (M4) (à confirmer)"
+          "VEL 46 · Obtenez 17 arme(s) supplémentaire(s)"
         ],
         [
           "Crosse",
@@ -1273,7 +1273,16 @@
                 "level": 39
               }
             ],
-            "note": "Plusieurs accessoires homonymes dans le catalogue ; variante non identifiée."
+            "note": "Les homonymes du catalogue ne correspondent pas à la condition affichée en jeu. Le niveau d'arme n'est pas indiqué.",
+            "inGame": {
+              "checkedDate": "2026-12-20",
+              "source": "Capture de l'armurerie MW4 fournie par Rémi",
+              "unlockWeapon": "VEL 46",
+              "displayedCondition": "Obtenez 17 arme(s) supplémentaire(s) en utilisant : VEL 46",
+              "numericUnlockLevel": null,
+              "verifiedCondition": true,
+              "notes": "Libellé affiché en jeu, à ne pas interpréter comme un niveau d'arme ou un nombre d'éliminations."
+            }
           },
           {
             "slot": "Crosse",
@@ -2185,7 +2194,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-            "61 (Hyeon Burst) / 39 (M4) (à confirmer)"
+            "VEL 46 · Obtenez 17 arme(s) supplémentaire(s)"
           ],
           [
             "Crosse",
@@ -3100,7 +3109,16 @@
                   "level": 39
                 }
               ],
-              "note": "Plusieurs accessoires homonymes dans le catalogue ; variante non identifiée."
+              "note": "Les homonymes du catalogue ne correspondent pas à la condition affichée en jeu. Le niveau d'arme n'est pas indiqué.",
+              "inGame": {
+                "checkedDate": "2026-12-20",
+                "source": "Capture de l'armurerie MW4 fournie par Rémi",
+                "unlockWeapon": "VEL 46",
+                "displayedCondition": "Obtenez 17 arme(s) supplémentaire(s) en utilisant : VEL 46",
+                "numericUnlockLevel": null,
+                "verifiedCondition": true,
+                "notes": "Libellé affiché en jeu, à ne pas interpréter comme un niveau d'arme ou un nombre d'éliminations."
+              }
             },
             {
               "slot": "Crosse",
