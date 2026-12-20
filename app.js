@@ -437,6 +437,7 @@ function renderBuild(target,x){
 
 function renderFullClass(){
  const el=$('fullclass'),p=fullClassPresets[gameMode]?.[activeMode];
+ if(!el)return;
  if(!p||!duo.length){el.innerHTML='';return}
  const secondary=isMP?catalog.find(x=>x.name==='Sang 9mm'&&x.build?.[3]?.length):duo[1];
  const guns=isMP?[selectedHome,secondary]:duo;
