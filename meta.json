@@ -3575,8 +3575,8 @@
     }
   },
   "multiplayer": {
-    "reportedDate": "2026-12-19",
-    "rankingCheckedDate": "2026-12-19",
+    "reportedDate": "2026-12-20",
+    "rankingCheckedDate": "2026-12-20",
     "verified": false,
     "scope": "MW4 Multiplayer",
     "groups": [
@@ -3930,6 +3930,917 @@
             "59"
           ]
         ]
+      ],
+      [
+        "Axion",
+        "ar",
+        "Niveau joueur 52",
+        [
+          [
+            "Canon",
+            "Matuzek S5-Brace",
+            "29"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée de verrouillage Matuzek",
+            "23"
+          ],
+          [
+            "Crosse",
+            "Crosse TA Harrow",
+            "2"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "ISO Nightshade",
+        "smg",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "XRK Herder 40",
+            "17"
+          ],
+          [
+            "Canon",
+            "ZLR Carbon-900",
+            "41"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Demo STP-1",
+            "6"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "Cronen Osprey",
+        "ar",
+        "Passe de combat S1 · palier 16",
+        [
+          [
+            "Bouche",
+            "FSS IS300",
+            "4 · M4"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée robuste A56",
+            "46"
+          ],
+          [
+            "Crosse",
+            "FT Stalwart MK2",
+            "50"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "M4",
+        "ar",
+        "Niveau joueur 14",
+        [
+          [
+            "Bouche",
+            "FSS IS300",
+            "4"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée Schlager STB",
+            "22"
+          ],
+          [
+            "Crosse",
+            "Crosse Demo HVR2",
+            "6"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24"
+          ]
+        ]
+      ],
+      [
+        "Mosin-Nagant",
+        "marksman",
+        "Niveau joueur 36",
+        [
+          [
+            "Lunette",
+            "Cronen R808",
+            "70 · M4"
+          ],
+          [
+            "Bouche",
+            "DS RKT-90",
+            "49 · Kastov 762"
+          ],
+          [
+            "Canon",
+            "Canon 762 Dozor",
+            "41"
+          ],
+          [
+            "Crosse",
+            "Crosse Lockwood Eagle",
+            "27"
+          ],
+          [
+            "Culasse",
+            "Verrou TV-Light 7",
+            "57"
+          ]
+        ]
+      ],
+      [
+        "KG-7 Vulcan",
+        "sniper",
+        "Niveau joueur 4",
+        [
+          [
+            "Lunette",
+            "Cronen R808",
+            "70 · M4"
+          ],
+          [
+            "Bouche",
+            "Ivanov QR600",
+            "65 · Kastov 762"
+          ],
+          [
+            "Canon",
+            "TT Baem 12\"",
+            "5"
+          ],
+          [
+            "Appui-joue",
+            "Busc TT Type 40",
+            "6"
+          ],
+          [
+            "Culasse",
+            "Verrou léger KT76",
+            "63"
+          ]
+        ]
+      ],
+      [
+        "VEL 46",
+        "smg",
+        "Niv. 5 ou 13 · à confirmer",
+        [
+          [
+            "Bouche",
+            "XRK Herder 40",
+            "17 · ISO Nightshade"
+          ],
+          [
+            "Canon",
+            "VB-46 Series 11",
+            "3"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Fireline",
+            "38 · M4"
+          ],
+          [
+            "Crosse",
+            "VEL 46 Étendue",
+            "20"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "Hyeon Burst",
+        "ar",
+        "Niveau joueur 21",
+        [
+          [
+            "Apex",
+            "Hyeon Auto",
+            "Défi Wager Match · à confirmer"
+          ],
+          [
+            "Bouche",
+            "Silencieux XRK Mil-Tac",
+            "65 · M4"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée Mugi UN-R5",
+            "43"
+          ],
+          [
+            "Crosse",
+            "Sabot de crosse tactique Hyeon",
+            "57"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "Kastov 762",
+        "ar",
+        "Niveau joueur 34",
+        [
+          [
+            "Lunette",
+            "Cronen Zero-K",
+            "35"
+          ],
+          [
+            "Bouche",
+            "FT Hyperport 408",
+            "16"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Crosse",
+            "Kastov Ridgewood 7",
+            "5"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "Patriot XMR",
+        "ar",
+        "Niveau joueur 27",
+        [
+          [
+            "Bouche",
+            "Meiko 30CAL-SP",
+            "62"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée Schlager Attack-7",
+            "30"
+          ],
+          [
+            "Crosse",
+            "Hanbit B56T-L9",
+            "22"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "CSG-35",
+        "smg",
+        "Passe de combat S1 · palier 36",
+        [
+          [
+            "Bouche",
+            "EXP Forage-HVY",
+            "35"
+          ],
+          [
+            "Accessoire canon",
+            "Butée de combat rapproché",
+            "28"
+          ],
+          [
+            "Chargeur",
+            "Chargeurs de 40 Cartouches",
+            "6/17 · à confirmer"
+          ],
+          [
+            "Crosse",
+            "Crosse légère XRK",
+            "26"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "Oden",
+        "ar",
+        "Niveau joueur 39",
+        [
+          [
+            "Lunette",
+            "Slimline Elite",
+            "13 · M4"
+          ],
+          [
+            "Bouche",
+            "Bryson Bullhide 90",
+            "37"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Crosse",
+            "Haebang Stal-W5",
+            "3"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "PPSh-41",
+        "smg",
+        "Niv. 27 ou 30 · à confirmer",
+        [
+          [
+            "Canon",
+            "Hanbit Chimmuk-INTR",
+            "5"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Chargeur",
+            "Chargeur de 53 cartouches",
+            "3"
+          ],
+          [
+            "Crosse",
+            "MT-L5 Jinhwa",
+            "41"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "X-58 Nyx",
+        "smg",
+        "Niv. 34 ou 46 · à confirmer",
+        [
+          [
+            "Canon",
+            "Doksa 4F 305 mm",
+            "37"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "BOK-980",
+            "20"
+          ],
+          [
+            "Crosse",
+            "Crosse Mugi HUL-73.M",
+            "3"
+          ],
+          [
+            "Laser",
+            "XRK Clutch-LS",
+            "3 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "Wz.55 Striga",
+        "smg",
+        "Niv. 18 ou 21 · à confirmer",
+        [
+          [
+            "Lunette",
+            "SZ Prima-4 point rouge",
+            "33 · M4"
+          ],
+          [
+            "Bouche",
+            "FTAC Silent Recon",
+            "13"
+          ],
+          [
+            "Canon",
+            "DS 9x18 Pro",
+            "44"
+          ],
+          [
+            "Chargeur",
+            "Chargeur de 35 cartouches",
+            "9/10 · à confirmer"
+          ],
+          [
+            "Crosse",
+            "Crosse Wire",
+            "52"
+          ]
+        ]
+      ],
+      [
+        "Han 86",
+        "ar",
+        "Niveau joueur 4",
+        [
+          [
+            "Lunette",
+            "SZ Prima-4 point rouge",
+            "33 · M4"
+          ],
+          [
+            "Canon",
+            "Han 86 Silenced 412.75mm",
+            "54"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Crosse",
+            "Meiko L9P-Fold",
+            "45"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46"
+          ]
+        ]
+      ],
+      [
+        "Oris 8.6",
+        "marksman",
+        "Niveau joueur 11",
+        [
+          [
+            "Apex",
+            "Oris 8.6 Rasoir",
+            "70"
+          ],
+          [
+            "Lunette",
+            "SZ Micro D-3",
+            "43 · M4"
+          ],
+          [
+            "Bouche",
+            "EXP Undertow Gen. 2",
+            "25 · Patriot XMR"
+          ],
+          [
+            "Crosse",
+            "BR7 Invader",
+            "23"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ],
+          [
+            "Culasse",
+            "Verrou rapide Lightfire-5",
+            "45"
+          ]
+        ]
+      ],
+      [
+        "Finn LMG",
+        "lmg",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "Silencieux XRK Mil-Tac",
+            "65 · M4"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée Bruen Renegade",
+            "51"
+          ],
+          [
+            "Chargeur",
+            "Chargeur boîte de 75 cartouches",
+            "38"
+          ],
+          [
+            "Crosse",
+            "EXP Bulldog-9",
+            "55"
+          ],
+          [
+            "Laser",
+            "SZ Gen.6 PEQ",
+            "2 · M4"
+          ]
+        ]
+      ],
+      [
+        "Astaroth .57",
+        "sniper",
+        "Niv. 10 ou 25 · à confirmer",
+        [
+          [
+            "Lunette",
+            "Cronen R808",
+            "70 · M4"
+          ],
+          [
+            "Bouche",
+            "FSS Moodkiller",
+            "5"
+          ],
+          [
+            "Canon",
+            "FTAC Crosswind 30\"",
+            "4"
+          ],
+          [
+            "Crosse",
+            "Usenko V8-LKR",
+            "3"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "APOC-338",
+        "lmg",
+        "Niveau joueur 44",
+        [
+          [
+            "Lunette",
+            "SZ Prima-4 point rouge",
+            "33 · M4"
+          ],
+          [
+            "Bouche",
+            "EXP 450 RTL",
+            "19"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée Bruen Renegade",
+            "51 · FiNN LMG"
+          ],
+          [
+            "Crosse",
+            "Crosse EXP Exodus-338",
+            "5"
+          ],
+          [
+            "Laser",
+            "SZ Gen.6 PEQ",
+            "2 · M4"
+          ]
+        ]
+      ],
+      [
+        "Type 73",
+        "lmg",
+        "Niveau joueur 9",
+        [
+          [
+            "Lunette",
+            "SZ Prima-4 point rouge",
+            "33 · M4"
+          ],
+          [
+            "Bouche",
+            "Calibre 12 Mono",
+            "34 · Kastov 762"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée Bruen Renegade",
+            "51 · FiNN LMG"
+          ],
+          [
+            "Crosse",
+            "Crosse FTAC RZR0",
+            "22"
+          ],
+          [
+            "Laser",
+            "Schlager Visiv-5",
+            "46 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "MAR-9",
+        "marksman",
+        "Niveau joueur 4",
+        [
+          [
+            "Lunette",
+            "FJX 708 PRO",
+            "58 · M4"
+          ],
+          [
+            "Canon",
+            "Bruen Reaper-X",
+            "22"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Poignée arrière",
+            "Hanbit Wrap 76",
+            "38"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "Cronen Squall",
+        "ar",
+        "Niveau joueur 55",
+        [
+          [
+            "Bouche",
+            "EXP Undertow Gen. 2",
+            "25 · Patriot XMR"
+          ],
+          [
+            "Canon",
+            "Bryson Longhorn 20\"",
+            "35"
+          ],
+          [
+            "Accessoire canon",
+            "Poignée FSS Tac90",
+            "17 · M4"
+          ],
+          [
+            "Appui-joue",
+            "EXP FCO-44",
+            "30"
+          ],
+          [
+            "Laser",
+            "SA Laz-500",
+            "24 · M4"
+          ]
+        ]
+      ],
+      [
+        "Signal 50",
+        "sniper",
+        "Niv. 35 ou 50 · à confirmer",
+        [
+          [
+            "Apex",
+            "Signal Inferno",
+            "74"
+          ],
+          [
+            "Bouche",
+            "FSS Moodkiller",
+            "5 · Astaroth .57"
+          ],
+          [
+            "Canon",
+            "TV Icarus 50 24,5\"",
+            "57"
+          ],
+          [
+            "Poignée arrière",
+            "GL Zero Drop 6",
+            "63"
+          ],
+          [
+            "Crosse",
+            "Cronen SN-Pad50",
+            "27"
+          ],
+          [
+            "Laser",
+            "XRK Clutch-LS",
+            "3 · Han 86"
+          ]
+        ]
+      ],
+      [
+        "Krait P68",
+        "pistol",
+        "Niveau joueur 7",
+        [
+          [
+            "Apex",
+            "Krait P68 Commando",
+            "38"
+          ],
+          [
+            "Bouche",
+            "SFO Proto-33",
+            "36 · SANG 9mm"
+          ],
+          [
+            "Canon",
+            "XRK Doc-40 6\"",
+            "23"
+          ],
+          [
+            "Poignée arrière",
+            "MAGTAC .45",
+            "5"
+          ],
+          [
+            "Laser",
+            "GW 700-V",
+            "20"
+          ],
+          [
+            "Gâchette",
+            "P68 Tapper 9",
+            "33"
+          ]
+        ]
+      ],
+      [
+        ".50 GS",
+        "pistol",
+        "Niveau joueur 41",
+        [
+          [
+            "Bouche",
+            "TA SVG-50K",
+            "2"
+          ],
+          [
+            "Chargeur",
+            "Chargeur de 14 cartouches",
+            "9"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée TT Bulkkot",
+            "39"
+          ],
+          [
+            "Laser",
+            "GW 700-V",
+            "20 · Krait P68"
+          ],
+          [
+            "Gâchette",
+            "Schlager GS Match",
+            "6"
+          ]
+        ]
+      ],
+      [
+        "Sang 9mm",
+        "pistol",
+        "Niveau joueur 4",
+        [
+          [
+            "Bouche",
+            "Expedite Drill L4",
+            "23"
+          ],
+          [
+            "Lunette",
+            "Z-Dot 9",
+            "12 · Kastov 762"
+          ],
+          [
+            "Chargeur",
+            "Chargeur de 17 cartouches",
+            "5"
+          ],
+          [
+            "Poignée arrière",
+            "Poignée en bois SANG",
+            "3"
+          ],
+          [
+            "Apex",
+            "Sang Brèche",
+            "38"
+          ]
+        ]
+      ],
+      [
+        "Mojave .357",
+        "pistol",
+        "Niveau joueur 48",
+        [
+          [
+            "Bouche",
+            "Compensateur Matuzek H357-M",
+            "2"
+          ],
+          [
+            "Canon",
+            "XRK Greywolf 7,5\"",
+            "7"
+          ],
+          [
+            "Laser",
+            "GW MDL-2",
+            "3 · Krait P68"
+          ],
+          [
+            "Apex",
+            "Mojave Hors-la-loi",
+            "44"
+          ]
+        ]
       ]
     ],
     "buildSources": {
@@ -4148,13 +5059,2972 @@
           ]
         },
         "verifiedUnlockLevels": false
+      },
+      "Axion": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/axion-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-axion/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Matuzek S5-Brace",
+              "sourceName": "MATUZEK S5-BRACE",
+              "sourceLevel": "28",
+              "sourceSpecificLevels": {
+                "WZStats": 28,
+                "CODFrance": 29
+              },
+              "verifiedInGame": false,
+              "name": "Matuzek S5-Brace",
+              "unlockWeapon": "Axion",
+              "level": 29,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "30",
+              "sourceSpecificLevels": {
+                "WZStats": 30,
+                "CODFrance": 31
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée de verrouillage Matuzek",
+              "sourceName": "MATUZEK LOCKGRIP",
+              "sourceLevel": "22",
+              "sourceSpecificLevels": {
+                "WZStats": 22,
+                "CODFrance": 23
+              },
+              "verifiedInGame": false,
+              "name": "Poignée de verrouillage Matuzek",
+              "unlockWeapon": "Axion",
+              "level": 23,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse TA Harrow",
+              "sourceName": "TA HARROW STOCK",
+              "sourceLevel": "1",
+              "sourceSpecificLevels": {
+                "WZStats": 1,
+                "CODFrance": 2
+              },
+              "verifiedInGame": false,
+              "name": "Crosse TA Harrow",
+              "unlockWeapon": "Axion",
+              "level": 2,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "8",
+              "sourceSpecificLevels": {
+                "WZStats": 8,
+                "CODFrance": 9
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "ISO Nightshade": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/iso-nightshade-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-iso-nightshade/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "XRK Herder 40",
+              "sourceName": "XRK HERDER 40",
+              "sourceLevel": "16",
+              "sourceSpecificLevels": {
+                "WZStats": 16,
+                "CODFrance": 17
+              },
+              "verifiedInGame": false,
+              "name": "XRK Herder 40",
+              "unlockWeapon": "ISO Nightshade",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "ZLR Carbon-900",
+              "sourceName": "ZLR CARBON-900",
+              "sourceLevel": "40",
+              "sourceSpecificLevels": {
+                "WZStats": 40,
+                "CODFrance": 41
+              },
+              "verifiedInGame": false,
+              "name": "ZLR Carbon-900",
+              "unlockWeapon": "ISO Nightshade",
+              "level": 41,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "54",
+              "sourceSpecificLevels": {
+                "WZStats": 54,
+                "CODFrance": 55
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Demo STP-1",
+              "sourceName": "DEMO STP-1",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": 6
+              },
+              "verifiedInGame": false,
+              "name": "Demo STP-1",
+              "unlockWeapon": "ISO Nightshade",
+              "level": 6,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "42",
+              "sourceSpecificLevels": {
+                "WZStats": 42,
+                "CODFrance": 43
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Cronen Osprey": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/cronen-osprey-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-cronen-osprey/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "sourceName": "FSS IS300",
+              "sourceLevel": "43",
+              "sourceSpecificLevels": {
+                "WZStats": 43,
+                "CODFrance": 21
+              },
+              "verifiedInGame": false,
+              "name": "FSS IS300",
+              "unlockWeapon": "M4",
+              "level": 4,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "16",
+              "sourceSpecificLevels": {
+                "WZStats": 16,
+                "CODFrance": 6
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée robuste A56",
+              "sourceName": "A56 STOUT",
+              "sourceLevel": "15",
+              "sourceSpecificLevels": {
+                "WZStats": 15,
+                "CODFrance": 46
+              },
+              "verifiedInGame": false,
+              "name": "Poignée robuste A56",
+              "unlockWeapon": "Cronen Osprey",
+              "level": 46,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "FT Stalwart MK2",
+              "sourceName": "FT STALWART MK2",
+              "sourceLevel": "22",
+              "sourceSpecificLevels": {
+                "WZStats": 22,
+                "CODFrance": 50
+              },
+              "verifiedInGame": false,
+              "name": "FT Stalwart MK2",
+              "unlockWeapon": "Cronen Osprey",
+              "level": 50,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "26",
+              "sourceSpecificLevels": {
+                "WZStats": 26,
+                "CODFrance": 52
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "M4": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/m4-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-m4/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "sourceName": "FSS IS300",
+              "sourceLevel": "3",
+              "sourceSpecificLevels": {
+                "WZStats": 3,
+                "CODFrance": 4
+              },
+              "verifiedInGame": false,
+              "name": "FSS IS300",
+              "unlockWeapon": "M4",
+              "level": 4,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "16",
+              "sourceSpecificLevels": {
+                "WZStats": 16,
+                "CODFrance": 17
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée Schlager STB",
+              "sourceName": "SCHLAGER STB GRIP",
+              "sourceLevel": "21",
+              "sourceSpecificLevels": {
+                "WZStats": 21,
+                "CODFrance": 22
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Schlager STB",
+              "unlockWeapon": "M4",
+              "level": 22,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Demo HVR2",
+              "sourceName": "DEMO HVR2 STOCK",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": 6
+              },
+              "verifiedInGame": false,
+              "name": "Crosse Demo HVR2",
+              "unlockWeapon": "M4",
+              "level": 6,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "23",
+              "sourceSpecificLevels": {
+                "WZStats": 23,
+                "CODFrance": 24
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Mosin-Nagant": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/mosin-nagant-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-mosin-nagant/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen R808",
+              "sourceName": "CRONEN R808",
+              "sourceLevel": "8",
+              "sourceSpecificLevels": {
+                "WZStats": 8,
+                "CODFrance": 9
+              },
+              "verifiedInGame": false,
+              "name": "Cronen R808",
+              "unlockWeapon": "M4",
+              "level": 70,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "DS RKT-90",
+              "sourceName": "DS RKT-90",
+              "sourceLevel": "21",
+              "sourceSpecificLevels": {
+                "WZStats": 21,
+                "CODFrance": 22
+              },
+              "verifiedInGame": false,
+              "name": "DS RKT-90",
+              "unlockWeapon": "Kastov 762",
+              "level": 49,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Canon 762 Dozor",
+              "sourceName": "762 DOZOR BARREL",
+              "sourceLevel": "41",
+              "sourceSpecificLevels": {
+                "WZStats": 41,
+                "CODFrance": 41
+              },
+              "verifiedInGame": false,
+              "name": "Canon 762 Dozor",
+              "unlockWeapon": "Mosin-Nagant",
+              "level": 41,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Lockwood Eagle",
+              "sourceName": "LOCKWOOD EAGLE STOCK",
+              "sourceLevel": "27",
+              "sourceSpecificLevels": {
+                "WZStats": 27,
+                "CODFrance": 27
+              },
+              "verifiedInGame": false,
+              "name": "Crosse Lockwood Eagle",
+              "unlockWeapon": "Mosin-Nagant",
+              "level": 27,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou TV-Light 7",
+              "sourceName": "TV-LIGHT 7- BOLT",
+              "sourceLevel": "57",
+              "sourceSpecificLevels": {
+                "WZStats": 57,
+                "CODFrance": 57
+              },
+              "verifiedInGame": false,
+              "name": "Verrou TV-Light 7",
+              "unlockWeapon": "Mosin-Nagant",
+              "level": 57,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "KG-7 Vulcan": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/kg-7-vulcan-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-kg-7-vulcan/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen R808",
+              "sourceName": "CRONEN R808",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "Cronen R808",
+              "unlockWeapon": "M4",
+              "level": 70,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Ivanov QR600",
+              "sourceName": "IVANOV QR600",
+              "sourceLevel": "64",
+              "sourceSpecificLevels": {
+                "WZStats": 64,
+                "CODFrance": 64
+              },
+              "verifiedInGame": false,
+              "name": "Ivanov QR600",
+              "unlockWeapon": "Kastov 762",
+              "level": 65,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "TT Baem 12\"",
+              "sourceName": "TT BAEM 12\"",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": 5
+              },
+              "verifiedInGame": false,
+              "name": "TT Baem 12\"",
+              "unlockWeapon": "KG-7 Vulcan",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Appui-joue",
+              "accessory": "Busc TT Type 40",
+              "sourceName": "TT TYPE 40 COMB",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": 6
+              },
+              "verifiedInGame": false,
+              "name": "Busc TT Type 40",
+              "unlockWeapon": "KG-7 Vulcan",
+              "level": 6,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou léger KT76",
+              "sourceName": "KT76 LIGHT BOLT",
+              "sourceLevel": "63",
+              "sourceSpecificLevels": {
+                "WZStats": 63,
+                "CODFrance": 63
+              },
+              "verifiedInGame": false,
+              "name": "Verrou léger KT76",
+              "unlockWeapon": "KG-7 Vulcan",
+              "level": 63,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "VEL 46": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/vel-46-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-vel-46/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "XRK Herder 40",
+              "sourceName": "XRK HERDER 40",
+              "sourceLevel": "50",
+              "sourceSpecificLevels": {
+                "WZStats": 50,
+                "CODFrance": 51
+              },
+              "verifiedInGame": false,
+              "name": "XRK Herder 40",
+              "unlockWeapon": "ISO Nightshade",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "VB-46 Series 11",
+              "sourceName": "VB-46 SERIES 11",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "VB-46 Series 11",
+              "unlockWeapon": "VEL 46",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Fireline",
+              "sourceName": "FSS FIRELINE GRIP",
+              "sourceLevel": "9",
+              "sourceSpecificLevels": {
+                "WZStats": 9,
+                "CODFrance": 10
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Fireline",
+              "unlockWeapon": "M4",
+              "level": 38,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "VEL 46 Étendue",
+              "sourceName": "VEL 46 EXTENDED",
+              "sourceLevel": "19",
+              "sourceSpecificLevels": {
+                "WZStats": 19,
+                "CODFrance": 20
+              },
+              "verifiedInGame": false,
+              "name": "VEL 46 Étendue",
+              "unlockWeapon": "VEL 46",
+              "level": 20,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "22",
+              "sourceSpecificLevels": {
+                "WZStats": 22,
+                "CODFrance": 23
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Hyeon Burst": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/hyeon-burst-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-hyeon-burst/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Hyeon Auto",
+              "sourceName": "HYEON AUTO",
+              "sourceLevel": "Wager Match",
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Hyeon Auto",
+              "unlockWeapon": "Hyeon Burst",
+              "level": null,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Silencieux XRK Mil-Tac",
+              "sourceName": "XRK MIL-TAC SUPPRESSOR",
+              "sourceLevel": "63",
+              "sourceSpecificLevels": {
+                "WZStats": 63,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Silencieux XRK Mil-Tac",
+              "unlockWeapon": "M4",
+              "level": 65,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "40",
+              "sourceSpecificLevels": {
+                "WZStats": 40,
+                "CODFrance": 41
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée Mugi UN-R5",
+              "sourceName": "MUGI UN-R5 GRIP",
+              "sourceLevel": "42",
+              "sourceSpecificLevels": {
+                "WZStats": 42,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Mugi UN-R5",
+              "unlockWeapon": "Hyeon Burst",
+              "level": 43,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Sabot de crosse tactique Hyeon",
+              "sourceName": "HYEON STOCKPAD TAC",
+              "sourceLevel": "57",
+              "sourceSpecificLevels": {
+                "WZStats": 57,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Sabot de crosse tactique Hyeon",
+              "unlockWeapon": "Hyeon Burst",
+              "level": 57,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "51",
+              "sourceSpecificLevels": {
+                "WZStats": 51,
+                "CODFrance": 51
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Kastov 762": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/kastov-762-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-kastov-762/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen Zero-K",
+              "sourceName": "CRONEN ZERO-K",
+              "sourceLevel": "33",
+              "sourceSpecificLevels": {
+                "WZStats": 33,
+                "CODFrance": 35
+              },
+              "verifiedInGame": false,
+              "name": "Cronen Zero-K",
+              "unlockWeapon": "Kastov 762",
+              "level": 35,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FT Hyperport 408",
+              "sourceName": "FT HYPERPORT 408",
+              "sourceLevel": "15",
+              "sourceSpecificLevels": {
+                "WZStats": 15,
+                "CODFrance": 16
+              },
+              "verifiedInGame": false,
+              "name": "FT Hyperport 408",
+              "unlockWeapon": "Kastov 762",
+              "level": 16,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "44",
+              "sourceSpecificLevels": {
+                "WZStats": 44,
+                "CODFrance": 47
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Kastov Ridgewood 7",
+              "sourceName": "KASTOV RIDGEWOOD 7",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": 5
+              },
+              "verifiedInGame": false,
+              "name": "Kastov Ridgewood 7",
+              "unlockWeapon": "Kastov 762",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "29",
+              "sourceSpecificLevels": {
+                "WZStats": 29,
+                "CODFrance": 30
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Patriot XMR": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/patriot-xmr-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-patriot-xmr/",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement partiel : 4/5 accessoires."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Meiko 30CAL-SP",
+              "sourceName": "MEIKO 30CAL-SP",
+              "sourceLevel": "63",
+              "sourceSpecificLevels": {
+                "WZStats": 63,
+                "CODFrance": 62
+              },
+              "verifiedInGame": false,
+              "name": "Meiko 30CAL-SP",
+              "unlockWeapon": "Patriot XMR",
+              "level": 62,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "7",
+              "sourceSpecificLevels": {
+                "WZStats": 7,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée Schlager Attack-7",
+              "sourceName": "SCHLAGER ATTACK-7 GRIP",
+              "sourceLevel": "31",
+              "sourceSpecificLevels": {
+                "WZStats": 31,
+                "CODFrance": 28
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Schlager Attack-7",
+              "unlockWeapon": "Patriot XMR",
+              "level": 30,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Hanbit B56T-L9",
+              "sourceName": "HANBIT B56T-L9",
+              "sourceLevel": "23",
+              "sourceSpecificLevels": {
+                "WZStats": 23,
+                "CODFrance": 22
+              },
+              "verifiedInGame": false,
+              "name": "Hanbit B56T-L9",
+              "unlockWeapon": "Patriot XMR",
+              "level": 22,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "12",
+              "sourceSpecificLevels": {
+                "WZStats": 12,
+                "CODFrance": 12
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "CSG-35": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/csg-35-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-csg-35/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "EXP Forage-HVY",
+              "sourceName": "EXP FORAGE-HVY",
+              "sourceLevel": "32",
+              "sourceSpecificLevels": {
+                "WZStats": 32,
+                "CODFrance": 35
+              },
+              "verifiedInGame": false,
+              "name": "EXP Forage-HVY",
+              "unlockWeapon": "CSG-35",
+              "level": 35,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Butée de combat rapproché",
+              "sourceName": "CQC STOP",
+              "sourceLevel": "20",
+              "sourceSpecificLevels": {
+                "WZStats": 20,
+                "CODFrance": 28
+              },
+              "verifiedInGame": false,
+              "name": "Butée de combat rapproché",
+              "unlockWeapon": "CSG-35",
+              "level": 28,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeurs de 40 Cartouches",
+              "sourceName": "40 ROUND MAG",
+              "sourceLevel": "6",
+              "sourceSpecificLevels": {
+                "WZStats": 6,
+                "CODFrance": 17
+              },
+              "verifiedInGame": false,
+              "name": "Chargeurs de 40 Cartouches",
+              "unlockWeapon": "Hyeon Burst",
+              "level": 10,
+              "match": "homonyme de chargeur, arme différente",
+              "note": "Ne pas attribuer automatiquement le niveau du chargeur d’une autre arme."
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse légère XRK",
+              "sourceName": "XRK SLIGHT STOCK",
+              "sourceLevel": "18",
+              "sourceSpecificLevels": {
+                "WZStats": 18,
+                "CODFrance": 26
+              },
+              "verifiedInGame": false,
+              "name": "Crosse légère XRK",
+              "unlockWeapon": "CSG-35",
+              "level": 26,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "39",
+              "sourceSpecificLevels": {
+                "WZStats": 39,
+                "CODFrance": 40
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Oden": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/oden-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-oden/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Slimline Elite",
+              "sourceName": "SLIMLINE ELITE",
+              "sourceLevel": "12",
+              "sourceSpecificLevels": {
+                "WZStats": 12,
+                "CODFrance": 13
+              },
+              "verifiedInGame": false,
+              "name": "Slimline Elite",
+              "unlockWeapon": "M4",
+              "level": 13,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Bryson Bullhide 90",
+              "sourceName": "BRYSON BULLHIDE 90",
+              "sourceLevel": "36",
+              "sourceSpecificLevels": {
+                "WZStats": 36,
+                "CODFrance": 37
+              },
+              "verifiedInGame": false,
+              "name": "Bryson Bullhide 90",
+              "unlockWeapon": "Oden",
+              "level": 37,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "37",
+              "sourceSpecificLevels": {
+                "WZStats": 37,
+                "CODFrance": 38
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Haebang Stal-W5",
+              "sourceName": "HAEBANG STAL-W5",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "Haebang Stal-W5",
+              "unlockWeapon": "Oden",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": 6
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "PPSh-41": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/ppsh-41-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-ppsh-41/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Hanbit Chimmuk-INTR",
+              "sourceName": "HANBIT CHIMMUK-INTR",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": 5
+              },
+              "verifiedInGame": false,
+              "name": "Hanbit Chimmuk-INTR",
+              "unlockWeapon": "PPSh-41",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "1",
+              "sourceSpecificLevels": {
+                "WZStats": 1,
+                "CODFrance": 2
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 53 cartouches",
+              "sourceName": "53 ROUND MAG",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "Chargeur de 53 cartouches",
+              "unlockWeapon": "PPSh-41",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "MT-L5 Jinhwa",
+              "sourceName": "MT-L5 JINHWA",
+              "sourceLevel": "40",
+              "sourceSpecificLevels": {
+                "WZStats": 40,
+                "CODFrance": 41
+              },
+              "verifiedInGame": false,
+              "name": "MT-L5 Jinhwa",
+              "unlockWeapon": "PPSh-41",
+              "level": 41,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "3",
+              "sourceSpecificLevels": {
+                "WZStats": 3,
+                "CODFrance": 4
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "X-58 Nyx": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/x-58-nyx-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-x-58-nyx/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Doksa 4F 305 mm",
+              "sourceName": "DOKSA 4F 305MM",
+              "sourceLevel": "36",
+              "sourceSpecificLevels": {
+                "WZStats": 36,
+                "CODFrance": 37
+              },
+              "verifiedInGame": false,
+              "name": "Doksa 4F 305 mm",
+              "unlockWeapon": "X-58 Nyx",
+              "level": 37,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "38",
+              "sourceSpecificLevels": {
+                "WZStats": 38,
+                "CODFrance": 39
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "BOK-980",
+              "sourceName": "BOK-980",
+              "sourceLevel": "19",
+              "sourceSpecificLevels": {
+                "WZStats": 19,
+                "CODFrance": 20
+              },
+              "verifiedInGame": false,
+              "name": "BOK-980",
+              "unlockWeapon": "X-58 Nyx",
+              "level": 20,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Mugi HUL-73.M",
+              "sourceName": "MUGI HUL-73.M STOCK",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "Crosse Mugi HUL-73.M",
+              "unlockWeapon": "X-58 Nyx",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "XRK Clutch-LS",
+              "sourceName": "XRK CLUTCH-LS",
+              "sourceLevel": "37",
+              "sourceSpecificLevels": {
+                "WZStats": 37,
+                "CODFrance": 38
+              },
+              "verifiedInGame": false,
+              "name": "XRK Clutch-LS",
+              "unlockWeapon": "Han 86",
+              "level": 3,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Wz.55 Striga": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/wz55-striga-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-wz55-striga/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "sourceName": "SZ PRIMA-4 DOT",
+              "sourceLevel": "58",
+              "sourceSpecificLevels": {
+                "WZStats": 58,
+                "CODFrance": 59
+              },
+              "verifiedInGame": false,
+              "name": "SZ Prima-4 point rouge",
+              "unlockWeapon": "M4",
+              "level": 33,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FTAC Silent Recon",
+              "sourceName": "FTAC SILENT RECON",
+              "sourceLevel": "12",
+              "sourceSpecificLevels": {
+                "WZStats": 12,
+                "CODFrance": 13
+              },
+              "verifiedInGame": false,
+              "name": "FTAC Silent Recon",
+              "unlockWeapon": "WZ.55 Striga",
+              "level": 13,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "DS 9x18 Pro",
+              "sourceName": "DS 9X18 PRO",
+              "sourceLevel": "43",
+              "sourceSpecificLevels": {
+                "WZStats": 43,
+                "CODFrance": 44
+              },
+              "verifiedInGame": false,
+              "name": "DS 9x18 Pro",
+              "unlockWeapon": "WZ.55 Striga",
+              "level": 44,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 35 cartouches",
+              "sourceName": "35 ROUND MAG",
+              "sourceLevel": "9",
+              "sourceSpecificLevels": {
+                "WZStats": 9,
+                "CODFrance": 10
+              },
+              "verifiedInGame": false,
+              "name": "Chargeur de 35 cartouches",
+              "unlockWeapon": "Patriot XMR",
+              "level": 44,
+              "match": "homonyme de chargeur, arme différente",
+              "note": "Ne pas attribuer automatiquement le niveau du chargeur d’une autre arme."
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Wire",
+              "sourceName": "WIRE STOCK",
+              "sourceLevel": "51",
+              "sourceSpecificLevels": {
+                "WZStats": 51,
+                "CODFrance": 52
+              },
+              "verifiedInGame": false,
+              "name": "Crosse Wire",
+              "unlockWeapon": "WZ.55 Striga",
+              "level": 52,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Han 86": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/han-86-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-han-86/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "sourceName": "SZ PRIMA-4 DOT",
+              "sourceLevel": "37",
+              "sourceSpecificLevels": {
+                "WZStats": 37,
+                "CODFrance": 38
+              },
+              "verifiedInGame": false,
+              "name": "SZ Prima-4 point rouge",
+              "unlockWeapon": "M4",
+              "level": 33,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Han 86 Silenced 412.75mm",
+              "sourceName": "HAN 86 SILENCED 413MM",
+              "sourceLevel": "56",
+              "sourceSpecificLevels": {
+                "WZStats": 56,
+                "CODFrance": 55
+              },
+              "verifiedInGame": false,
+              "name": "Han 86 Silenced 412.75mm",
+              "unlockWeapon": "Han 86",
+              "level": 54,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "55",
+              "sourceSpecificLevels": {
+                "WZStats": 55,
+                "CODFrance": 54
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Meiko L9P-Fold",
+              "sourceName": "MEIKO L9P-FOLD",
+              "sourceLevel": "45",
+              "sourceSpecificLevels": {
+                "WZStats": 45,
+                "CODFrance": 45
+              },
+              "verifiedInGame": false,
+              "name": "Meiko L9P-Fold",
+              "unlockWeapon": "Han 86",
+              "level": 45,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "46",
+              "sourceSpecificLevels": {
+                "WZStats": 46,
+                "CODFrance": 46
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Oris 8.6": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://www.cod-france.com/classes/mw4-oris-86/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration MW4 multijoueur publiée par COD-France."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Oris 8.6 Rasoir",
+              "sourceName": "Oris 8.6 Razor",
+              "sourceLevel": 70,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 70
+              },
+              "verifiedInGame": false,
+              "name": "Oris 8.6 Rasoir",
+              "unlockWeapon": "Oris 8.6",
+              "level": 70,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Micro D-3",
+              "sourceName": "SZ Micro D-3",
+              "sourceLevel": 31,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 31
+              },
+              "verifiedInGame": false,
+              "name": "SZ Micro D-3",
+              "unlockWeapon": "M4",
+              "level": 43,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "EXP Undertow Gen. 2",
+              "sourceName": "EXP Undertow Gen. 2",
+              "sourceLevel": 56,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 56
+              },
+              "verifiedInGame": false,
+              "name": "EXP Undertow Gen. 2",
+              "unlockWeapon": "Patriot XMR",
+              "level": 25,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "BR7 Invader",
+              "sourceName": "BR7 Invader",
+              "sourceLevel": 23,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 23
+              },
+              "verifiedInGame": false,
+              "name": "BR7 Invader",
+              "unlockWeapon": "Oris 8.6",
+              "level": 23,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "Schlager Visiv-5",
+              "sourceLevel": 8,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 8
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou rapide Lightfire-5",
+              "sourceName": "Lightfire-5 Quick Bolt",
+              "sourceLevel": 45,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 45
+              },
+              "verifiedInGame": false,
+              "name": "Verrou rapide Lightfire-5",
+              "unlockWeapon": "Oris 8.6",
+              "level": 45,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Finn LMG": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/finn-lmg-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-finn-lmg/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Silencieux XRK Mil-Tac",
+              "sourceName": "XRK MIL-TAC SUPPRESSOR",
+              "sourceLevel": "39",
+              "sourceSpecificLevels": {
+                "WZStats": 39,
+                "CODFrance": 40
+              },
+              "verifiedInGame": false,
+              "name": "Silencieux XRK Mil-Tac",
+              "unlockWeapon": "M4",
+              "level": 65,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée Bruen Renegade",
+              "sourceName": "BRUEN RENEGADE GRIP",
+              "sourceLevel": "50",
+              "sourceSpecificLevels": {
+                "WZStats": 50,
+                "CODFrance": 51
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Bruen Renegade",
+              "unlockWeapon": "FiNN LMG",
+              "level": 51,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur boîte de 75 cartouches",
+              "sourceName": "75 ROUND BOX MAG",
+              "sourceLevel": "37",
+              "sourceSpecificLevels": {
+                "WZStats": 37,
+                "CODFrance": 38
+              },
+              "verifiedInGame": false,
+              "name": "Chargeur boîte de 75 cartouches",
+              "unlockWeapon": "FiNN LMG",
+              "level": 38,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "EXP Bulldog-9",
+              "sourceName": "EXP BULLDOG-9",
+              "sourceLevel": "54",
+              "sourceSpecificLevels": {
+                "WZStats": 54,
+                "CODFrance": 55
+              },
+              "verifiedInGame": false,
+              "name": "EXP Bulldog-9",
+              "unlockWeapon": "FiNN LMG",
+              "level": 55,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SZ Gen.6 PEQ",
+              "sourceName": "SZ GEN.6 PEQ",
+              "sourceLevel": "49",
+              "sourceSpecificLevels": {
+                "WZStats": 49,
+                "CODFrance": 50
+              },
+              "verifiedInGame": false,
+              "name": "SZ Gen.6 PEQ",
+              "unlockWeapon": "M4",
+              "level": 2,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Astaroth .57": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/astaroth-57-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-astaroth-57/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen R808",
+              "sourceName": "CRONEN R808",
+              "sourceLevel": "1",
+              "sourceSpecificLevels": {
+                "WZStats": 1,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Cronen R808",
+              "unlockWeapon": "M4",
+              "level": 70,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS Moodkiller",
+              "sourceName": "FSS MOODKILLER",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": 5
+              },
+              "verifiedInGame": false,
+              "name": "FSS Moodkiller",
+              "unlockWeapon": "Astaroth .57",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "FTAC Crosswind 30\"",
+              "sourceName": "FTAC CROSSWIND 30\"",
+              "sourceLevel": "3",
+              "sourceSpecificLevels": {
+                "WZStats": 3,
+                "CODFrance": 4
+              },
+              "verifiedInGame": false,
+              "name": "FTAC Crosswind 30\"",
+              "unlockWeapon": "Astaroth .57",
+              "level": 4,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Usenko V8-LKR",
+              "sourceName": "USENKO V8-LKR",
+              "sourceLevel": "2",
+              "sourceSpecificLevels": {
+                "WZStats": 2,
+                "CODFrance": 3
+              },
+              "verifiedInGame": false,
+              "name": "Usenko V8-LKR",
+              "unlockWeapon": "Astaroth .57",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "APOC-338": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/apoc-338-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "sourceName": "SZ PRIMA-4 DOT",
+              "sourceLevel": "45",
+              "sourceSpecificLevels": {
+                "WZStats": 45,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "SZ Prima-4 point rouge",
+              "unlockWeapon": "M4",
+              "level": 33,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "EXP 450 RTL",
+              "sourceName": "EXP 450 RTL",
+              "sourceLevel": "18",
+              "sourceSpecificLevels": {
+                "WZStats": 18,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "EXP 450 RTL",
+              "unlockWeapon": "APOC-338",
+              "level": 19,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée Bruen Renegade",
+              "sourceName": "BRUEN RENEGADE GRIP",
+              "sourceLevel": "7",
+              "sourceSpecificLevels": {
+                "WZStats": 7,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Bruen Renegade",
+              "unlockWeapon": "FiNN LMG",
+              "level": 51,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse EXP Exodus-338",
+              "sourceName": "EXP EXODUS-338 STOCK",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Crosse EXP Exodus-338",
+              "unlockWeapon": "APOC-338",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SZ Gen.6 PEQ",
+              "sourceName": "SZ GEN.6 PEQ",
+              "sourceLevel": "9",
+              "sourceSpecificLevels": {
+                "WZStats": 9,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "SZ Gen.6 PEQ",
+              "unlockWeapon": "M4",
+              "level": 2,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Type 73": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/type-73-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-type-73/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "sourceName": "SZ PRIMA-4 DOT",
+              "sourceLevel": "62",
+              "sourceSpecificLevels": {
+                "WZStats": 62,
+                "CODFrance": 62
+              },
+              "verifiedInGame": false,
+              "name": "SZ Prima-4 point rouge",
+              "unlockWeapon": "M4",
+              "level": 33,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Calibre 12 Mono",
+              "sourceName": "GAUGE-12 MONO",
+              "sourceLevel": "43",
+              "sourceSpecificLevels": {
+                "WZStats": 43,
+                "CODFrance": 43
+              },
+              "verifiedInGame": false,
+              "name": "Calibre 12 Mono",
+              "unlockWeapon": "Kastov 762",
+              "level": 34,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée Bruen Renegade",
+              "sourceName": "BRUEN RENEGADE GRIP",
+              "sourceLevel": "50",
+              "sourceSpecificLevels": {
+                "WZStats": 50,
+                "CODFrance": 50
+              },
+              "verifiedInGame": false,
+              "name": "Poignée Bruen Renegade",
+              "unlockWeapon": "FiNN LMG",
+              "level": 51,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse FTAC RZR0",
+              "sourceName": "FTAC RZRO STOCK",
+              "sourceLevel": "22",
+              "sourceSpecificLevels": {
+                "WZStats": 22,
+                "CODFrance": 22
+              },
+              "verifiedInGame": false,
+              "name": "Crosse FTAC RZR0",
+              "unlockWeapon": "Type 73",
+              "level": 22,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "sourceName": "SCHLAGER VISIV-5",
+              "sourceLevel": "27",
+              "sourceSpecificLevels": {
+                "WZStats": 27,
+                "CODFrance": 27
+              },
+              "verifiedInGame": false,
+              "name": "Schlager Visiv-5",
+              "unlockWeapon": "Han 86",
+              "level": 46,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "MAR-9": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://www.cod-france.com/classes/mw4-mar-9/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration MW4 multijoueur publiée par COD-France."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "FJX 708 PRO",
+              "sourceName": "FJX 708 Pro",
+              "sourceLevel": 54,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 54
+              },
+              "verifiedInGame": false,
+              "name": "FJX 708 PRO",
+              "unlockWeapon": "M4",
+              "level": 58,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Bruen Reaper-X",
+              "sourceName": "Bruen Reaper-X",
+              "sourceLevel": 22,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 22
+              },
+              "verifiedInGame": false,
+              "name": "Bruen Reaper-X",
+              "unlockWeapon": "Mar-9",
+              "level": 22,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 Grip",
+              "sourceLevel": 4,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 4
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Hanbit Wrap 76",
+              "sourceName": "Hanbit Wrap 76",
+              "sourceLevel": 38,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 38
+              },
+              "verifiedInGame": false,
+              "name": "Hanbit Wrap 76",
+              "unlockWeapon": "Mar-9",
+              "level": 38,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": 35,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": 35
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Cronen Squall": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/cronen-squall-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "EXP Undertow Gen. 2",
+              "sourceName": "EXP UNDERTOW GEN. 2",
+              "sourceLevel": "22",
+              "sourceSpecificLevels": {
+                "WZStats": 22,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "EXP Undertow Gen. 2",
+              "unlockWeapon": "Patriot XMR",
+              "level": 25,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Bryson Longhorn 20\"",
+              "sourceName": "BRYSON LONGHORN 20\"",
+              "sourceLevel": "34",
+              "sourceSpecificLevels": {
+                "WZStats": 34,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Bryson Longhorn 20\"",
+              "unlockWeapon": "Cronen Squall",
+              "level": 35,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "sourceName": "FSS TAC90 GRIP",
+              "sourceLevel": "51",
+              "sourceSpecificLevels": {
+                "WZStats": 51,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée FSS Tac90",
+              "unlockWeapon": "M4",
+              "level": 17,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Appui-joue",
+              "accessory": "EXP FCO-44",
+              "sourceName": "EXP FCO-44",
+              "sourceLevel": "30",
+              "sourceSpecificLevels": {
+                "WZStats": 30,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "EXP FCO-44",
+              "unlockWeapon": "Cronen Squall",
+              "level": 30,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "sourceName": "SA LAZ-500",
+              "sourceLevel": "18",
+              "sourceSpecificLevels": {
+                "WZStats": 18,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "SA Laz-500",
+              "unlockWeapon": "M4",
+              "level": 24,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Signal 50": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": true,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/signal-50-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-signal-50/",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration concordante : mêmes accessoires. Les niveaux propres à l’arme peuvent différer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Signal Inferno",
+              "sourceName": "SIGNAL INFERNO",
+              "sourceLevel": "73",
+              "sourceSpecificLevels": {
+                "WZStats": 73,
+                "CODFrance": 73
+              },
+              "verifiedInGame": false,
+              "name": "Signal Inferno",
+              "unlockWeapon": "Signal 50",
+              "level": 74,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS Moodkiller",
+              "sourceName": "FSS MOODKILLER",
+              "sourceLevel": "32",
+              "sourceSpecificLevels": {
+                "WZStats": 32,
+                "CODFrance": 33
+              },
+              "verifiedInGame": false,
+              "name": "FSS Moodkiller",
+              "unlockWeapon": "Astaroth .57",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "TV Icarus 50 24,5\"",
+              "sourceName": "TV ICARUS 50 24.5\"",
+              "sourceLevel": "56",
+              "sourceSpecificLevels": {
+                "WZStats": 56,
+                "CODFrance": 61
+              },
+              "verifiedInGame": false,
+              "name": "TV Icarus 50 24,5\"",
+              "unlockWeapon": "Signal 50",
+              "level": 57,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "GL Zero Drop 6",
+              "sourceName": "GL ZERO DROP 6",
+              "sourceLevel": "62",
+              "sourceSpecificLevels": {
+                "WZStats": 62,
+                "CODFrance": 66
+              },
+              "verifiedInGame": false,
+              "name": "GL Zero Drop 6",
+              "unlockWeapon": "Signal 50",
+              "level": 63,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Cronen SN-Pad50",
+              "sourceName": "CRONEN SN-PAD50",
+              "sourceLevel": "27",
+              "sourceSpecificLevels": {
+                "WZStats": 27,
+                "CODFrance": 26
+              },
+              "verifiedInGame": false,
+              "name": "Cronen SN-Pad50",
+              "unlockWeapon": "Signal 50",
+              "level": 27,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "XRK Clutch-LS",
+              "sourceName": "XRK CLUTCH-LS",
+              "sourceLevel": "40",
+              "sourceSpecificLevels": {
+                "WZStats": 40,
+                "CODFrance": 40
+              },
+              "verifiedInGame": false,
+              "name": "XRK Clutch-LS",
+              "unlockWeapon": "Han 86",
+              "level": 3,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Krait P68": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/krait-p68-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Krait P68 Commando",
+              "sourceName": "Krait P68 Commando",
+              "sourceLevel": "37",
+              "sourceSpecificLevels": {
+                "WZStats": 37,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Krait P68 Commando",
+              "unlockWeapon": "Krait P68",
+              "level": 38,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "SFO Proto-33",
+              "sourceName": "SFO Proto-33",
+              "sourceLevel": "28",
+              "sourceSpecificLevels": {
+                "WZStats": 28,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "SFO Proto-33",
+              "unlockWeapon": "SANG 9mm",
+              "level": 36,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "XRK Doc-40 6\"",
+              "sourceName": "XRK DOC-40 6\"",
+              "sourceLevel": "23",
+              "sourceSpecificLevels": {
+                "WZStats": 23,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "XRK Doc-40 6\"",
+              "unlockWeapon": "Krait P68",
+              "level": 23,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "MAGTAC .45",
+              "sourceName": "Magtac .45",
+              "sourceLevel": "4",
+              "sourceSpecificLevels": {
+                "WZStats": 4,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "MAGTAC .45",
+              "unlockWeapon": "Krait P68",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "GW 700-V",
+              "sourceName": "GW 700-V",
+              "sourceLevel": "20",
+              "sourceSpecificLevels": {
+                "WZStats": 20,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "GW 700-V",
+              "unlockWeapon": "Krait P68",
+              "level": 20,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "P68 Tapper 9",
+              "sourceName": "P68 Tapper 9",
+              "sourceLevel": "32",
+              "sourceSpecificLevels": {
+                "WZStats": 32,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "P68 Tapper 9",
+              "unlockWeapon": "Krait P68",
+              "level": 33,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      ".50 GS": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/50-gs-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "TA SVG-50K",
+              "sourceName": "TA SVG-50K",
+              "sourceLevel": "1",
+              "sourceSpecificLevels": {
+                "WZStats": 1,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "TA SVG-50K",
+              "unlockWeapon": ".50 GS",
+              "level": 2,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 14 cartouches",
+              "sourceName": "14 Round Mag",
+              "sourceLevel": "9",
+              "sourceSpecificLevels": {
+                "WZStats": 9,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Chargeur de 14 cartouches",
+              "unlockWeapon": ".50 GS",
+              "level": 9,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée TT Bulkkot",
+              "sourceName": "TT Bulkkot Grip",
+              "sourceLevel": "30",
+              "sourceSpecificLevels": {
+                "WZStats": 30,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée TT Bulkkot",
+              "unlockWeapon": ".50 GS",
+              "level": 39,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "GW 700-V",
+              "sourceName": "GW 700-V",
+              "sourceLevel": "33",
+              "sourceSpecificLevels": {
+                "WZStats": 33,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "GW 700-V",
+              "unlockWeapon": "Krait P68",
+              "level": 20,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "Schlager GS Match",
+              "sourceName": "Schlager GS Match",
+              "sourceLevel": "5",
+              "sourceSpecificLevels": {
+                "WZStats": 5,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Schlager GS Match",
+              "unlockWeapon": ".50 GS",
+              "level": 6,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Sang 9mm": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/sang-9mm",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration MW4 multijoueur publiée par Warzone Loadout."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Expedite Drill L4",
+              "sourceName": "Expedite Drill L4",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Expedite Drill L4",
+              "unlockWeapon": "SANG 9mm",
+              "level": 23,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Lunette",
+              "accessory": "Z-Dot 9",
+              "sourceName": "Z-Dot 9",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Z-Dot 9",
+              "unlockWeapon": "Kastov 762",
+              "level": 12,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 17 cartouches",
+              "sourceName": "Chargeur de 17 cartouches",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Chargeur de 17 cartouches",
+              "unlockWeapon": "SANG 9mm",
+              "level": 5,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée en bois SANG",
+              "sourceName": "Poignée en bois SANG",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Poignée en bois SANG",
+              "unlockWeapon": "SANG 9mm",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Apex",
+              "accessory": "Sang Brèche",
+              "sourceName": "Sang Brèche",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Sang Brèche",
+              "unlockWeapon": "SANG 9mm",
+              "level": 38,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
+      },
+      "Mojave .357": {
+        "mode": "multiplayer",
+        "checkedDate": "2026-12-20",
+        "verifiedAttachments": false,
+        "verifiedUnlockLevels": false,
+        "sources": [
+          {
+            "url": "https://warzoneloadout.games/fr/mw4?page=2",
+            "checkedDate": "2026-12-20",
+            "notes": "Configuration MW4 multijoueur publiée par Warzone Loadout."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-20",
+            "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          }
+        ],
+        "catalogUnlocks": {
+          "source": "https://warzoneloadout.games/fr/mw4/attachments",
+          "checkedDate": "2026-12-20",
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Compensateur Matuzek H357-M",
+              "sourceName": "Compensateur Matuzek H357-M",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Compensateur Matuzek H357-M",
+              "unlockWeapon": "Mojave .357",
+              "level": 2,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Canon",
+              "accessory": "XRK Greywolf 7,5\"",
+              "sourceName": "XRK Greywolf 7,5\"",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "XRK Greywolf 7,5\"",
+              "unlockWeapon": "Mojave .357",
+              "level": 7,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Laser",
+              "accessory": "GW MDL-2",
+              "sourceName": "GW MDL-2",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "GW MDL-2",
+              "unlockWeapon": "Krait P68",
+              "level": 3,
+              "match": "libellé correspondant"
+            },
+            {
+              "slot": "Apex",
+              "accessory": "Mojave Hors-la-loi",
+              "sourceName": "Mojave Hors-la-loi",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Mojave Hors-la-loi",
+              "unlockWeapon": "Mojave .357",
+              "level": 44,
+              "match": "libellé correspondant"
+            }
+          ]
+        }
       }
     },
     "rankingSources": [
       {
         "url": "https://ssr.wzstats.gg/mw4/meta",
+        "date": "2026-12-20",
+        "note": "Classement principal par catégorie, relevé du 20/12 ; le récapitulatif de pied de page peut différer. Catégories et niveaux joueur conservés."
+      },
+      {
+        "url": "https://www.cod-france.com/meta/mw4/",
         "date": "2026-12-19",
-        "note": "Classement principal par catégorie, une seule source ; le récapitulatif de pied de page diffère. Indication non recoupée."
+        "checkedDate": "2026-12-20",
+        "note": "Classement concordant pour les principales armes S/A et les armes B publiées ; ne couvre pas toutes les secondaires."
+      },
+      {
+        "url": "https://warzoneloadout.games/fr/mw4",
+        "date": "2026-12-16",
+        "checkedDate": "2026-12-20",
+        "note": "Autre classement, place VEL 46 et Hyeon Burst parmi les premières armes ; divergence documentée, pas de fusion arbitraire."
       }
     ],
     "unlockSources": [
