@@ -147,7 +147,7 @@
         [
           "Chargeur",
           "Chargeur à tambour de 60 cartouches",
-          "10 · HAN 86 (9 selon d'autres sources, à confirmer)"
+          "10 · HAN 86 (niveau à confirmer ; autre source : 9)"
         ],
         [
           "Munitions",
@@ -398,7 +398,7 @@
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-          "VEL 46 · Obtenez 17 arme(s) supplémentaire(s)"
+          "Progression avec le VEL 46 (niveau à confirmer)"
         ],
         [
           "Crosse",
@@ -586,7 +586,7 @@
                 "level": 39
               }
             ],
-            "note": "Les fiches propres au HAN 86 indiquent des niveaux 9 ou 10. Les entrées homonymes M4 et Hyeon Burst du catalogue général ne sont pas retenues pour cette classe.",
+            "note": "Arme de déblocage confirmée en jeu : HAN 86. Les sources spécifiques indiquent 9 ou 10 ; aucun niveau total n'est visible sur la capture.",
             "weaponSpecificUnlock": {
               "checkedDate": "2026-12-20",
               "unlockWeapon": "HAN 86",
@@ -618,6 +618,15 @@
                   "level": 9
                 }
               ]
+            },
+            "inGame": {
+              "checkedDate": "2026-12-20",
+              "source": "Capture de l'armurerie MW4 fournie par Rémi",
+              "unlockWeapon": "HAN 86",
+              "displayedCondition": "Obtenez 4 arme(s) supplémentaire(s) en utilisant : HAN 86",
+              "numericUnlockLevel": null,
+              "verifiedCondition": true,
+              "notes": "L'arme de déblocage est confirmée. Le chiffre affiché peut dépendre de la progression du joueur ; aucun niveau total n'est indiqué."
             }
           },
           {
@@ -1313,7 +1322,7 @@
               "displayedCondition": "Obtenez 17 arme(s) supplémentaire(s) en utilisant : VEL 46",
               "numericUnlockLevel": null,
               "verifiedCondition": true,
-              "notes": "Libellé affiché en jeu, à ne pas interpréter comme un niveau d'arme ou un nombre d'éliminations."
+              "notes": "L'arme de déblocage est confirmée. Le chiffre affiché peut dépendre de la progression du joueur ; aucun niveau total n'est indiqué."
             }
           },
           {
@@ -1975,7 +1984,7 @@
           [
             "Chargeur",
             "Chargeur à tambour de 60 cartouches",
-            "10 · HAN 86 (9 selon d'autres sources, à confirmer)"
+            "10 · HAN 86 (niveau à confirmer ; autre source : 9)"
           ],
           [
             "Munitions",
@@ -2226,7 +2235,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-            "VEL 46 · Obtenez 17 arme(s) supplémentaire(s)"
+            "Progression avec le VEL 46 (niveau à confirmer)"
           ],
           [
             "Crosse",
@@ -2504,7 +2513,7 @@
                   "level": 39
                 }
               ],
-              "note": "Les fiches propres au HAN 86 indiquent des niveaux 9 ou 10. Les entrées homonymes M4 et Hyeon Burst du catalogue général ne sont pas retenues pour cette classe.",
+              "note": "Arme de déblocage confirmée en jeu : HAN 86. Les sources spécifiques indiquent 9 ou 10 ; aucun niveau total n'est visible sur la capture.",
               "weaponSpecificUnlock": {
                 "checkedDate": "2026-12-20",
                 "unlockWeapon": "HAN 86",
@@ -2536,6 +2545,15 @@
                     "level": 9
                   }
                 ]
+              },
+              "inGame": {
+                "checkedDate": "2026-12-20",
+                "source": "Capture de l'armurerie MW4 fournie par Rémi",
+                "unlockWeapon": "HAN 86",
+                "displayedCondition": "Obtenez 4 arme(s) supplémentaire(s) en utilisant : HAN 86",
+                "numericUnlockLevel": null,
+                "verifiedCondition": true,
+                "notes": "L'arme de déblocage est confirmée. Le chiffre affiché peut dépendre de la progression du joueur ; aucun niveau total n'est indiqué."
               }
             },
             {
@@ -3181,7 +3199,7 @@
                 "displayedCondition": "Obtenez 17 arme(s) supplémentaire(s) en utilisant : VEL 46",
                 "numericUnlockLevel": null,
                 "verifiedCondition": true,
-                "notes": "Libellé affiché en jeu, à ne pas interpréter comme un niveau d'arme ou un nombre d'éliminations."
+                "notes": "L'arme de déblocage est confirmée. Le chiffre affiché peut dépendre de la progression du joueur ; aucun niveau total n'est indiqué."
               }
             },
             {
