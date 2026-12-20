@@ -2569,22 +2569,27 @@
         }
       },
       "Cronen Osprey": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
           {
             "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/cronen-osprey?slice=resurgence",
             "checkedDate": "2026-12-19",
-            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; configuration recoupée à l’identique par une autre source Warzone."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/creators/meta/warzone/cronen-osprey",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement exact des cinq accessoires dans les classes Warzone de Diaz Biffle, Aydan et Hisoka ; pas de filtre Résurgence sur cette source."
           }
         ],
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "observedBuild": true,
         "sameAsBR": false,
@@ -2724,7 +2729,7 @@
         }
       },
       "M4": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
@@ -2737,6 +2742,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/creators/meta/warzone/m4",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement partiel seulement : variantes de Nixstah et BennyCentral avec FSS IS300, Highmark 16 et tambour 60 ; autres lunettes et cinquièmes accessoires. Aucun recoupement exact de la variante retenue."
           }
         ],
         "verifiedAttachments": false,
@@ -2977,22 +2987,32 @@
         }
       },
       "WZ.55 Striga": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
           {
             "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/wz55-striga?slice=resurgence",
             "checkedDate": "2026-12-19",
-            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; configuration recoupée à l’identique par une autre source Warzone."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/loadout/hisoka-wz55-striga-warzone-2-close-range",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement exact des cinq accessoires dans la classe Warzone de Hisoka (13/11)."
+          },
+          {
+            "url": "https://fpsmeta.gg/warzone-meta/wz55-striga-loadout",
+            "checkedDate": "2026-12-20",
+            "notes": "Même configuration complète attribuée à plusieurs créateurs ; pas de filtre Résurgence."
           }
         ],
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "observedBuild": true,
         "sameAsBR": false,
@@ -3133,22 +3153,27 @@
         }
       },
       "VEL 46": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
           {
             "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/vel-46?slice=resurgence",
             "checkedDate": "2026-12-19",
-            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; recoupement indépendant de cette variante en attente."
+            "notes": "Configuration #1 dans les statistiques de classes de cette arme, filtrées en Résurgence. Diffère de la recommandation BR actuellement retenue ; configuration recoupée à l’identique par une autre source Warzone."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/creators/meta/warzone/vel-46",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement exact des cinq accessoires dans les classes Warzone de Hisoka et Shifty (04/12) ; pas de filtre Résurgence."
           }
         ],
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "observedBuild": true,
         "sameAsBR": false,
@@ -3315,7 +3340,7 @@
         }
       },
       "KG-7 Vulcan": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
@@ -3328,6 +3353,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/loadout/asmo-kg-7-vulcan-warzone-2-sniper",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement partiel : quatre accessoires sur cinq dans la classe d’asmo ; munitions haute vitesse à la place du busc TT Type 40."
           }
         ],
         "verifiedAttachments": false,
@@ -3388,7 +3418,7 @@
         }
       },
       "Astaroth .57": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "mode": "Warzone Résurgence",
         "season": "Saison 1 Rechargée",
         "sources": [
@@ -3401,6 +3431,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://codmunity.gg/creators/meta/warzone/astaroth-57",
+            "checkedDate": "2026-12-20",
+            "notes": "Recoupement partiel : les classes de CODMunity et JGOD reprennent le canon et la crosse, mais divergent sur trois accessoires."
           }
         ],
         "verifiedAttachments": false,
