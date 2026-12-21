@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="395 1 505 272" role="img" aria-label="SAKAPOUAL, THEJOCKILER, MIKAZABCD, ANTOINELOTHBROK et CARLITOS37400 sur le capot d’un 4x4 militaire décapotable">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="395 1 505 272" role="img" aria-label="Escouade fictive à bord d’un 4x4 militaire décapotable">
 <defs>
  <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#0e1922"/><stop offset="1" stop-color="#111f2a"/></linearGradient>
  <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a36b52" stop-opacity=".2"/><stop offset="1" stop-color="#ba7853" stop-opacity=".9"/></linearGradient>
@@ -77,7 +77,7 @@
  <g fill="#a5a18e"><circle cx="584" cy="224" r="7"/><circle cx="810" cy="224" r="7"/></g>
  <circle cx="874" cy="181" r="20" fill="#15222d" stroke="#536573" stroke-width="3"/><circle cx="874" cy="181" r="9" fill="#344754"/>
 </g>
-<!-- CARLITOS37400 assis sur le capot, jambes repliées et bottes devant la calandre -->
+<!-- Personnage assis sur le capot, jambes repliées et bottes devant la calandre -->
 <g transform="translate(495 91)" stroke-linejoin="round">
  <ellipse cx="9" cy="84" rx="33" ry="7" fill="#16252e" opacity=".8"/>
  <!-- bent far leg and boot -->
@@ -96,26 +96,6 @@
  <path d="M-14 26l35-5 6 7-10 10-26-4Z" fill="#0d1b25"/>
  <path d="M-12 26l32-5 2 3-33 5Z" fill="#c6a366"/>
  <path d="M-6 35l23 3-8 8-11-3Z" fill="#2f414f"/>
-</g>
-
-<!-- Pseudos colorés, inspirés des repères d'escouade BR. -->
-<g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
- <path d="M530 28v26l26 14" stroke="#64bdff"/>
- <path d="M712 28v23l5 8" stroke="#c49aff"/>
- <path d="M817 54v15l-29 12" stroke="#79e58b"/>
- <path d="M622 54v25" stroke="#ffac46"/><path d="M477 74v9l18 6" stroke="#f4dc79"/>
-</g>
-<g fill="#0b1720" fill-opacity=".92">
- <rect x="447" y="5" width="157" height="24" rx="4" stroke="#64bdff" stroke-opacity=".46"/>
- <rect x="613" y="5" width="195" height="24" rx="4" stroke="#c49aff" stroke-opacity=".46"/>
- <rect x="547" y="31" width="145" height="24" rx="4" stroke="#ffac46" stroke-opacity=".46"/>
- <rect x="737" y="31" width="154" height="24" rx="4" stroke="#79e58b" stroke-opacity=".46"/><rect x="399" y="51" width="148" height="24" rx="4" stroke="#f4dc79" stroke-opacity=".55"/>
-</g>
-<g font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="550" text-anchor="middle" paint-order="stroke fill" stroke="#0e1922" stroke-width=".6" stroke-linejoin="round">
- <text x="525.5" y="23" textLength="145" lengthAdjust="spacingAndGlyphs" fill="#64bdff">THEJOCKILER</text>
- <text x="710.5" y="23" textLength="183" lengthAdjust="spacingAndGlyphs" fill="#c49aff">ANTOINELOTHBROK</text>
- <text x="619.5" y="49" textLength="133" lengthAdjust="spacingAndGlyphs" fill="#ffac46">SAKAPOUAL</text>
- <text x="814" y="49" textLength="142" lengthAdjust="spacingAndGlyphs" fill="#79e58b">MIKAZABCD</text><text x="473" y="69" textLength="136" lengthAdjust="spacingAndGlyphs" fill="#f4dc79">CARLITOS37400</text>
 </g>
 
 </svg>
