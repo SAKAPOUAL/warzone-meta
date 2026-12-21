@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="418 0 479 276" role="img" aria-label="SAKAPOUAL, THEJOCKILER, MIKAZABCD, ANTOINELOTHBROK et CARLITOS37400 debout, escouade fictive avec accessoires de jeu stylisés">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="418 0 479 276" role="img" aria-label="Cinq personnages d’une escouade fictive debout">
 <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#0e1922"/><stop offset="1" stop-color="#182a37"/></linearGradient><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a36b52" stop-opacity=".1"/><stop offset="1" stop-color="#c78058" stop-opacity=".7"/></linearGradient></defs>
-<g transform="translate(482 90) scale(0.72)" aria-label="THEJOCKILER">
+<g transform="translate(482 90) scale(0.72)">
 
 <g transform="scale(1 1)" stroke-linejoin="round">
 <!-- Boots and standing legs -->
@@ -39,7 +39,7 @@
 
 </g>
 </g>
-<g transform="translate(566 81) scale(0.76)" aria-label="ANTOINELOTHBROK">
+<g transform="translate(566 81) scale(0.76)">
 
 <g transform="scale(-1 1)" stroke-linejoin="round">
 <!-- Boots and standing legs -->
@@ -78,7 +78,7 @@
 
 </g>
 </g>
-<g transform="translate(660 74) scale(0.80)" aria-label="SAKAPOUAL">
+<g transform="translate(660 74) scale(0.80)">
 
 <g transform="scale(1 1)" stroke-linejoin="round">
 <!-- Boots and standing legs -->
@@ -117,7 +117,7 @@
 <g transform="translate(-2 -11) rotate(25)"><rect x="-25" y="-10" width="13" height="25" rx="5" fill="#384e60"/><rect x="-10" y="-13" width="13" height="26" rx="5" fill="#485d70"/><rect x="5" y="-15" width="13" height="26" rx="5" fill="#354a5c"/><path d="M-25 3h13v6h-13ZM-10 0H3v6h-13ZM5-2h13v6H5Z" fill="#bb9a60"/></g>
 </g>
 </g>
-<g transform="translate(751 81) scale(0.76)" aria-label="MIKAZABCD">
+<g transform="translate(751 81) scale(0.76)">
 
 <g transform="scale(-1 1)" stroke-linejoin="round">
 <!-- Boots and standing legs -->
@@ -156,7 +156,7 @@
 
 </g>
 </g>
-<g transform="translate(839 90) scale(0.72)" aria-label="CARLITOS37400">
+<g transform="translate(839 90) scale(0.72)">
 
 <g transform="scale(1 1)" stroke-linejoin="round">
 <!-- Boots and standing legs -->
@@ -195,7 +195,4 @@
 
 </g>
 </g>
-<!-- Pseudos de l’escouade : deux rangées pour préserver la lisibilité. -->
-<g stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".8"><path d="M482 57L482 78" stroke="#64bdff"/><path d="M567 27L566 70" stroke="#c49aff"/><path d="M660 57L660 59" stroke="#ffac46"/><path d="M751 27L751 70" stroke="#79e58b"/><path d="M824 57L839 78" stroke="#f4dc79"/></g>
-<g font-family="system-ui,Arial,sans-serif" font-size="19" font-weight="550" text-anchor="middle" paint-order="stroke fill" stroke-linejoin="round"><rect x="422" y="34" width="120" height="23" rx="4" fill="#0b1720" fill-opacity=".92" stroke="#64bdff" stroke-opacity=".5"/><text x="482" y="51" textLength="108" lengthAdjust="spacingAndGlyphs" stroke="#0e1922" stroke-width=".6" fill="#64bdff">THEJOCKILER</text><rect x="485" y="4" width="164" height="23" rx="4" fill="#0b1720" fill-opacity=".92" stroke="#c49aff" stroke-opacity=".5"/><text x="567" y="21" textLength="152" lengthAdjust="spacingAndGlyphs" stroke="#0e1922" stroke-width=".6" fill="#c49aff">ANTOINELOTHBROK</text><rect x="602.5" y="34" width="115" height="23" rx="4" fill="#0b1720" fill-opacity=".92" stroke="#ffac46" stroke-opacity=".5"/><text x="660" y="51" textLength="103" lengthAdjust="spacingAndGlyphs" stroke="#0e1922" stroke-width=".6" fill="#ffac46">SAKAPOUAL</text><rect x="691" y="4" width="120" height="23" rx="4" fill="#0b1720" fill-opacity=".92" stroke="#79e58b" stroke-opacity=".5"/><text x="751" y="21" textLength="108" lengthAdjust="spacingAndGlyphs" stroke="#0e1922" stroke-width=".6" fill="#79e58b">MIKAZABCD</text><rect x="755" y="34" width="138" height="23" rx="4" fill="#0b1720" fill-opacity=".92" stroke="#f4dc79" stroke-opacity=".5"/><text x="824" y="51" textLength="126" lengthAdjust="spacingAndGlyphs" stroke="#0e1922" stroke-width=".6" fill="#f4dc79">CARLITOS37400</text></g>
 </svg>
