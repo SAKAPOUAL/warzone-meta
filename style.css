@@ -337,3 +337,16 @@ body[data-page="patch"] .site-header .mode-art{display:none}
  body[data-page="patch"] .site-header .mode-art{display:block;grid-column:1;grid-row:1;justify-self:end;width:26%;height:44px;background-size:contain}
 }
 @media(max-width:360px){.fc-streaks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Bandeau PC compact : priorité aux classes et aux classements. */
+@media(min-width:980px){
+ body[data-page="meta"] .site-header{grid-template-rows:56px 90px;row-gap:10px;margin-bottom:14px}
+ body[data-page="meta"] .site-header .mode-heading{padding:9px 42% 9px 24px}
+ body[data-page="meta"] .mode-heading h1{font-size:clamp(28px,2.8vw,38px)}
+ body[data-page="meta"] .mode-heading .mode-date{font-size:12px;margin:3px 0 0 26px}
+ body[data-page="meta"] .site-header .mode-art{height:86px;margin-right:20px}
+}
+@media(min-width:1300px){
+ body[data-page="meta"] .site-header{grid-template-rows:64px 96px}
+ body[data-page="meta"] .site-header .mode-art{height:92px}
+}
