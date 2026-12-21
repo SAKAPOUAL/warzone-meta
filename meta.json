@@ -48,12 +48,12 @@
         ],
         [
           "PPSh-41",
-          "30*",
+          "30",
           "S"
         ],
         [
           "WZ.55 Striga",
-          "18*",
+          "18",
           "S"
         ],
         [
@@ -63,7 +63,7 @@
         ],
         [
           "VEL 46",
-          "5*",
+          "5",
           "A"
         ]
       ]
@@ -85,7 +85,7 @@
         ],
         [
           "Astaroth .57",
-          "25*",
+          "25",
           "A"
         ]
       ]
@@ -100,12 +100,12 @@
         [
           "Lunette",
           "LOCUS PX3 INCLINÉ",
-          "46 · M4"
+          "20"
         ],
         [
           "Bouche",
           "FSS IS300",
-          "4 · M4"
+          "27 ou 28 · à confirmer"
         ],
         [
           "Canon",
@@ -115,12 +115,12 @@
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-          "38"
+          "37 ou 38 · à confirmer"
         ],
         [
           "Crosse",
           "CROSSE TA HARROW",
-          "2"
+          "1 ou 2 · à confirmer"
         ]
       ]
     ],
@@ -132,12 +132,12 @@
         [
           "Lunette",
           "Locus PX3 incliné",
-          "46 · M4"
+          "20"
         ],
         [
           "Bouche",
           "FSS IS300",
-          "4 · M4"
+          "6"
         ],
         [
           "Canon",
@@ -147,12 +147,12 @@
         [
           "Chargeur",
           "Chargeur à tambour de 60 cartouches",
-          "10 · HAN 86 (niveau à confirmer ; autre source : 9)"
+          "10"
         ],
         [
           "Munitions",
           "MUNITIONS HAUTE VITESSE 5,56 OTAN",
-          "57 · M4"
+          "70"
         ]
       ]
     ],
@@ -164,12 +164,12 @@
         [
           "Lunette",
           "LOCUS PX3 INCLINÉ",
-          "46 · M4"
+          "32"
         ],
         [
           "Bouche",
           "FSS IS300",
-          "4 · M4"
+          "21"
         ],
         [
           "Canon",
@@ -179,7 +179,7 @@
         [
           "Chargeur",
           "CHARGEUR DE 60 CARTOUCHES",
-          "9 · X-58 Nyx (à confirmer)"
+          "42"
         ],
         [
           "Crosse",
@@ -196,7 +196,7 @@
         [
           "Lunette",
           "LOCUS PX3 INCLINÉ",
-          "46 · M4"
+          "20"
         ],
         [
           "Bouche",
@@ -260,39 +260,39 @@
         [
           "Bouche",
           "EXP FORAGE-HVY",
-          "35"
+          "32 ou 35 · à confirmer"
         ],
         [
           "Chargeur",
           "CHARGEUR DE 40 CARTOUCHES",
-          "10 · Hyeon Burst (à confirmer)"
+          "6 ou 17 · à confirmer"
         ],
         [
           "Poignée arrière",
           "MATUZEK FIRE-PRO",
-          "39"
+          "38 ou 39 · à confirmer"
         ],
         [
           "Crosse",
           "CROSSE LÉGÈRE XRK",
-          "26"
+          "18 ou 26 · à confirmer"
         ],
         [
           "Laser",
           "SA LAZ-500",
-          "24 · M4"
+          "39 ou 40 · à confirmer"
         ]
       ]
     ],
     [
       "PPSh-41",
       "short",
-      "Niveau joueur 30 (table officielle ; à confirmer en jeu)",
+      "Niveau joueur 30",
       [
         [
           "Lunette",
           "SZ PRIMA-4 POINT ROUGE",
-          "33 · M4"
+          "40"
         ],
         [
           "Canon",
@@ -302,7 +302,7 @@
         [
           "Accessoire canon",
           "POIGNÉE FSS TAC90",
-          "17 · M4"
+          "2"
         ],
         [
           "Crosse",
@@ -312,14 +312,14 @@
         [
           "Laser",
           "SCHLAGER VISIV-5",
-          "46 · Han 86"
+          "4"
         ]
       ]
     ],
     [
       "WZ.55 Striga",
       "short",
-      "Niveau joueur 18 (table officielle ; à confirmer en jeu)",
+      "Niveau joueur 18",
       [
         [
           "Bouche",
@@ -334,7 +334,7 @@
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
-          "10 · Patriot XMR (à confirmer)"
+          "49"
         ],
         [
           "Crosse",
@@ -344,7 +344,7 @@
         [
           "Laser",
           "SCHLAGER VISIV-5",
-          "46 · Han 86"
+          "32"
         ]
       ]
     ],
@@ -366,39 +366,39 @@
         [
           "Accessoire canon",
           "POIGNÉE FSS TAC90",
-          "17 · M4"
+          "55"
         ],
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
-          "10 · Patriot XMR (à confirmer)"
+          "53"
         ],
         [
           "Laser",
           "SCHLAGER VISIV-5",
-          "46 · Han 86"
+          "43"
         ]
       ]
     ],
     [
       "VEL 46",
       "short",
-      "Niveau joueur 5 (table officielle ; à confirmer en jeu)",
+      "Niveau joueur 5",
       [
         [
           "Bouche",
           "TA LIGHTNING R3M",
-          "11 · ISO Nightshade"
+          "35"
         ],
         [
           "Accessoire canon",
           "POIGNÉE FSS TAC90",
-          "17 · M4"
+          "46"
         ],
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-          "Progression avec le VEL 46 (niveau à confirmer)"
+          "33"
         ],
         [
           "Crosse",
@@ -408,7 +408,7 @@
         [
           "Laser",
           "XRK CLUTCH-LS",
-          "3 · Han 86"
+          "39"
         ]
       ]
     ],
@@ -420,12 +420,12 @@
         [
           "Lunette",
           "SCHLAGER X7",
-          "23 · M4"
+          "33"
         ],
         [
           "Bouche",
           "FTAC SILENT RECON",
-          "13 · WZ.55 Striga"
+          "34"
         ],
         [
           "Canon",
@@ -435,12 +435,12 @@
         [
           "Laser",
           "XRK CLUTCH-LS",
-          "3 · Han 86"
+          "20"
         ],
         [
           "Munitions",
           "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
-          "46 · Type 73"
+          "18"
         ]
       ]
     ],
@@ -452,7 +452,7 @@
         [
           "Bouche",
           "CALIBRE 12 MONO",
-          "34 · Kastov 762"
+          "32"
         ],
         [
           "Canon",
@@ -467,19 +467,19 @@
         [
           "Laser",
           "XRK CLUTCH-LS",
-          "3 · Han 86"
+          "59"
         ],
         [
           "Munitions",
           "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
-          "46 · Type 73"
+          "71"
         ]
       ]
     ],
     [
       "Astaroth .57",
       "sniper",
-      "Niveau joueur 25 (table officielle ; à confirmer en jeu)",
+      "Niveau joueur 25",
       [
         [
           "Bouche",
@@ -499,7 +499,7 @@
         [
           "Laser",
           "XRK CLUTCH-LS",
-          "3 · Han 86"
+          "27"
         ],
         [
           "Munitions",
@@ -639,6 +639,73 @@
             "match": "libellé équivalent"
           }
         ]
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "Locus PX3 incliné",
+            "level": 20,
+            "unlockWeapon": "HAN 86",
+            "previousLevel": "46 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-han-86/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "FSS IS300",
+            "level": 6,
+            "unlockWeapon": "HAN 86",
+            "previousLevel": "4 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-han-86/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "Hanbit Lightning-7 465 mm",
+            "level": 18,
+            "unlockWeapon": "HAN 86",
+            "previousLevel": "18",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-han-86/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "Chargeur à tambour de 60 cartouches",
+            "level": 10,
+            "unlockWeapon": "HAN 86",
+            "previousLevel": "10 · HAN 86 (niveau à confirmer ; autre source : 9)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-han-86/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Munitions",
+            "accessory": "MUNITIONS HAUTE VITESSE 5,56 OTAN",
+            "level": 70,
+            "unlockWeapon": "HAN 86",
+            "previousLevel": "57 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-han-86/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "Axion": {
@@ -658,6 +725,11 @@
           "url": "https://warzoneloadout.games/fr/mw4/attachments",
           "checkedDate": "2026-12-19",
           "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+        },
+        {
+          "url": "https://www.cod-france.com/classes/mw4-axion/",
+          "checkedDate": "2026-12-21",
+          "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
         }
       ],
       "verifiedAttachments": true,
@@ -715,6 +787,79 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu. Les niveaux contradictoires de l'ancienne fiche provisoire sont aussi indiqués lorsqu'il s'agit du même accessoire."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "LOCUS PX3 INCLINÉ",
+            "level": 20,
+            "unlockWeapon": "Axion",
+            "previousLevel": "46 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-axion/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "FSS IS300",
+            "level": "27 ou 28",
+            "unlockWeapon": "Axion",
+            "previousLevel": "4 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-axion/",
+              "https://www.cod-france.com/classes/mw4-axion/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Canon",
+            "accessory": "CRONEN DC-FORGE 40",
+            "level": 40,
+            "unlockWeapon": "Axion",
+            "previousLevel": "40",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-axion/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
+            "level": "37 ou 38",
+            "unlockWeapon": "Axion",
+            "previousLevel": "38",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-axion/",
+              "https://www.cod-france.com/classes/mw4-axion/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "CROSSE TA HARROW",
+            "level": "1 ou 2",
+            "unlockWeapon": "Axion",
+            "previousLevel": "2",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-axion/",
+              "https://www.cod-france.com/classes/mw4-axion/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          }
+        ]
       }
     },
     "Cronen Osprey": {
@@ -792,6 +937,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "LOCUS PX3 INCLINÉ",
+            "level": 32,
+            "unlockWeapon": "Cronen Osprey",
+            "previousLevel": "46 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "FSS IS300",
+            "level": 21,
+            "unlockWeapon": "Cronen Osprey",
+            "previousLevel": "4 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "IO-556 TAC 18\"",
+            "level": 54,
+            "unlockWeapon": "Cronen Osprey",
+            "previousLevel": "54",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR DE 60 CARTOUCHES",
+            "level": 42,
+            "unlockWeapon": "Cronen Osprey",
+            "previousLevel": "9 · X-58 Nyx (à confirmer)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "FT STALWART MK2",
+            "level": 50,
+            "unlockWeapon": "Cronen Osprey",
+            "previousLevel": "50",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "Kastov 762": {
@@ -868,6 +1080,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "LOCUS PX3 INCLINÉ",
+            "level": 20,
+            "unlockWeapon": "Kastov 762",
+            "previousLevel": "46 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kastov-762/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "CALIBRE 12 MONO",
+            "level": 34,
+            "unlockWeapon": "Kastov 762",
+            "previousLevel": "34",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kastov-762/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "HAEBANG MT-414 MM",
+            "level": 14,
+            "unlockWeapon": "Kastov 762",
+            "previousLevel": "14",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kastov-762/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR DE 45 CARTOUCHES DE 7,62",
+            "level": 10,
+            "unlockWeapon": "Kastov 762",
+            "previousLevel": "10",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kastov-762/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "HANBIT BLITZ V.9",
+            "level": 67,
+            "unlockWeapon": "Kastov 762",
+            "previousLevel": "67",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kastov-762/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "M4": {
@@ -944,6 +1223,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "LOCUS PX3 INCLINÉ",
+            "level": 46,
+            "unlockWeapon": "M4",
+            "previousLevel": "46",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-m4/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "FSS IS300",
+            "level": 4,
+            "unlockWeapon": "M4",
+            "previousLevel": "4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-m4/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "CANON HIGHMARK 16\"",
+            "level": 18,
+            "unlockWeapon": "M4",
+            "previousLevel": "18",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-m4/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+            "level": 39,
+            "unlockWeapon": "M4",
+            "previousLevel": "39",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-m4/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "CROSSE DEMO HVR2",
+            "level": 6,
+            "unlockWeapon": "M4",
+            "previousLevel": "6",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-m4/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "CSG-35": {
@@ -963,6 +1309,11 @@
           "url": "https://warzoneloadout.games/fr/mw4/attachments",
           "checkedDate": "2026-12-19",
           "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+        },
+        {
+          "url": "https://www.cod-france.com/classes/mw4-csg-35/",
+          "checkedDate": "2026-12-21",
+          "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
         }
       ],
       "verifiedAttachments": true,
@@ -1021,6 +1372,83 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu. Les niveaux contradictoires de l'ancienne fiche provisoire sont aussi indiqués lorsqu'il s'agit du même accessoire."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "EXP FORAGE-HVY",
+            "level": "32 ou 35",
+            "unlockWeapon": "CSG-35",
+            "previousLevel": "35",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-csg-35/",
+              "https://www.cod-france.com/classes/mw4-csg-35/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR DE 40 CARTOUCHES",
+            "level": "6 ou 17",
+            "unlockWeapon": "CSG-35",
+            "previousLevel": "10 · Hyeon Burst (à confirmer)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-csg-35/",
+              "https://www.cod-france.com/classes/mw4-csg-35/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Poignée arrière",
+            "accessory": "MATUZEK FIRE-PRO",
+            "level": "38 ou 39",
+            "unlockWeapon": "CSG-35",
+            "previousLevel": "39",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-csg-35/",
+              "https://www.cod-france.com/classes/mw4-csg-35/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "CROSSE LÉGÈRE XRK",
+            "level": "18 ou 26",
+            "unlockWeapon": "CSG-35",
+            "previousLevel": "26",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-csg-35/",
+              "https://www.cod-france.com/classes/mw4-csg-35/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          },
+          {
+            "slot": "Laser",
+            "accessory": "SA LAZ-500",
+            "level": "39 ou 40",
+            "unlockWeapon": "CSG-35",
+            "previousLevel": "24 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-csg-35/",
+              "https://www.cod-france.com/classes/mw4-csg-35/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false,
+            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+          }
+        ]
       }
     },
     "PPSh-41": {
@@ -1097,6 +1525,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "SZ PRIMA-4 POINT ROUGE",
+            "level": 40,
+            "unlockWeapon": "PPSh-41",
+            "previousLevel": "33 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-ppsh-41/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "HANBIT CHIMMUK-INTR",
+            "level": 5,
+            "unlockWeapon": "PPSh-41",
+            "previousLevel": "5",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-ppsh-41/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Accessoire canon",
+            "accessory": "POIGNÉE FSS TAC90",
+            "level": 2,
+            "unlockWeapon": "PPSh-41",
+            "previousLevel": "17 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-ppsh-41/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "MT-L5 JINHWA",
+            "level": 41,
+            "unlockWeapon": "PPSh-41",
+            "previousLevel": "41",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-ppsh-41/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "SCHLAGER VISIV-5",
+            "level": 4,
+            "unlockWeapon": "PPSh-41",
+            "previousLevel": "46 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-ppsh-41/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "WZ.55 Striga": {
@@ -1174,6 +1669,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "RX-5 OVERSTRIKE",
+            "level": 40,
+            "unlockWeapon": "WZ.55 Striga",
+            "previousLevel": "40",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-wz55-striga/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "GW SENDER 500",
+            "level": 5,
+            "unlockWeapon": "WZ.55 Striga",
+            "previousLevel": "5",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-wz55-striga/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+            "level": 49,
+            "unlockWeapon": "WZ.55 Striga",
+            "previousLevel": "10 · Patriot XMR (à confirmer)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-wz55-striga/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "EXP NARROW-LITE",
+            "level": 2,
+            "unlockWeapon": "WZ.55 Striga",
+            "previousLevel": "2",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-wz55-striga/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "SCHLAGER VISIV-5",
+            "level": 32,
+            "unlockWeapon": "WZ.55 Striga",
+            "previousLevel": "46 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-wz55-striga/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "ISO Nightshade": {
@@ -1251,6 +1813,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "XRK HERDER 40",
+            "level": 17,
+            "unlockWeapon": "ISO Nightshade",
+            "previousLevel": "17",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "RT OUTRIDE-X 8\"",
+            "level": 22,
+            "unlockWeapon": "ISO Nightshade",
+            "previousLevel": "22",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Accessoire canon",
+            "accessory": "POIGNÉE FSS TAC90",
+            "level": 55,
+            "unlockWeapon": "ISO Nightshade",
+            "previousLevel": "17 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+            "level": 53,
+            "unlockWeapon": "ISO Nightshade",
+            "previousLevel": "10 · Patriot XMR (à confirmer)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "SCHLAGER VISIV-5",
+            "level": 43,
+            "unlockWeapon": "ISO Nightshade",
+            "previousLevel": "46 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "VEL 46": {
@@ -1345,6 +1974,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "TA LIGHTNING R3M",
+            "level": 35,
+            "unlockWeapon": "VEL 46",
+            "previousLevel": "11 · ISO Nightshade",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-vel-46/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Accessoire canon",
+            "accessory": "POIGNÉE FSS TAC90",
+            "level": 46,
+            "unlockWeapon": "VEL 46",
+            "previousLevel": "17 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-vel-46/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Chargeur",
+            "accessory": "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+            "level": 33,
+            "unlockWeapon": "VEL 46",
+            "previousLevel": "Progression avec le VEL 46 (niveau à confirmer)",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-vel-46/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "CROSSE EXP U-TURN",
+            "level": 37,
+            "unlockWeapon": "VEL 46",
+            "previousLevel": "37",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-vel-46/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "XRK CLUTCH-LS",
+            "level": 39,
+            "unlockWeapon": "VEL 46",
+            "previousLevel": "3 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-vel-46/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "Mosin-Nagant": {
@@ -1421,6 +2117,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Lunette",
+            "accessory": "SCHLAGER X7",
+            "level": 33,
+            "unlockWeapon": "Mosin-Nagant",
+            "previousLevel": "23 · M4",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Bouche",
+            "accessory": "FTAC SILENT RECON",
+            "level": 34,
+            "unlockWeapon": "Mosin-Nagant",
+            "previousLevel": "13 · WZ.55 Striga",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "CANON MOSIN K025",
+            "level": 3,
+            "unlockWeapon": "Mosin-Nagant",
+            "previousLevel": "3",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "XRK CLUTCH-LS",
+            "level": 20,
+            "unlockWeapon": "Mosin-Nagant",
+            "previousLevel": "3 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Munitions",
+            "accessory": "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+            "level": 18,
+            "unlockWeapon": "Mosin-Nagant",
+            "previousLevel": "46 · Type 73",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "KG-7 Vulcan": {
@@ -1497,6 +2260,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "CALIBRE 12 MONO",
+            "level": 32,
+            "unlockWeapon": "KG-7 Vulcan",
+            "previousLevel": "34 · Kastov 762",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "HAEBANG RMT762 29\"",
+            "level": 43,
+            "unlockWeapon": "KG-7 Vulcan",
+            "previousLevel": "43",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "BRUEN KG-7 MK. IV",
+            "level": 28,
+            "unlockWeapon": "KG-7 Vulcan",
+            "previousLevel": "28",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "XRK CLUTCH-LS",
+            "level": 59,
+            "unlockWeapon": "KG-7 Vulcan",
+            "previousLevel": "3 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Munitions",
+            "accessory": "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+            "level": 71,
+            "unlockWeapon": "KG-7 Vulcan",
+            "previousLevel": "46 · Type 73",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     },
     "Astaroth .57": {
@@ -1573,6 +2403,73 @@
           }
         ],
         "previousNotes": "Les recommandations des deux sources concordent sur les accessoires. Les niveaux divergents sont affichés séparés par des barres obliques ; à contrôler dans le jeu."
+      },
+      "codFranceUnlocks": {
+        "checkedDate": "2026-12-21",
+        "referencePriority": true,
+        "verifiedInGame": false,
+        "attachments": [
+          {
+            "slot": "Bouche",
+            "accessory": "USENKO 900 BL-X",
+            "level": 33,
+            "unlockWeapon": "Astaroth .57",
+            "previousLevel": "33",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-astaroth-57/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Canon",
+            "accessory": "FTAC Harbinger 45",
+            "level": 22,
+            "unlockWeapon": "Astaroth .57",
+            "previousLevel": "22",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-astaroth-57/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Crosse",
+            "accessory": "USENKO V8-LKR",
+            "level": 3,
+            "unlockWeapon": "Astaroth .57",
+            "previousLevel": "3",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-astaroth-57/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Laser",
+            "accessory": "XRK CLUTCH-LS",
+            "level": 27,
+            "unlockWeapon": "Astaroth .57",
+            "previousLevel": "3 · Han 86",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-astaroth-57/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          },
+          {
+            "slot": "Munitions",
+            "accessory": "MUNITIONS HAUTE VITESSE CAL .57",
+            "level": 50,
+            "unlockWeapon": "Astaroth .57",
+            "previousLevel": "50",
+            "sources": [
+              "https://www.cod-france.com/classes/warzone-astaroth-57/"
+            ],
+            "checkedDate": "2026-12-21",
+            "verifiedInGame": false
+          }
+        ]
       }
     }
   },
@@ -1594,6 +2491,11 @@
     }
   ],
   "unlockSources": [
+    {
+      "url": "https://www.cod-france.com/meta/mw4/deblocages/",
+      "checkedDate": "2026-12-21",
+      "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+    },
     {
       "url": "https://www.callofduty.com/uk/en/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
       "checkedDate": "2026-12-17",
@@ -1868,12 +2770,12 @@
           ],
           [
             "PPSh-41",
-            "30*",
+            "30",
             "S"
           ],
           [
             "WZ.55 Striga",
-            "18*",
+            "18",
             "A"
           ],
           [
@@ -1883,7 +2785,7 @@
           ],
           [
             "VEL 46",
-            "5*",
+            "5",
             "A"
           ]
         ]
@@ -1905,7 +2807,7 @@
           ],
           [
             "Astaroth .57",
-            "25*",
+            "25",
             "A"
           ]
         ]
@@ -1937,12 +2839,12 @@
           [
             "Lunette",
             "LOCUS PX3 INCLINÉ",
-            "46 · M4"
+            "20"
           ],
           [
             "Bouche",
             "FSS IS300",
-            "4 · M4"
+            "27 ou 28 · à confirmer"
           ],
           [
             "Canon",
@@ -1957,7 +2859,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-            "38"
+            "37 ou 38 · à confirmer"
           ]
         ]
       ],
@@ -1969,12 +2871,12 @@
           [
             "Lunette",
             "Locus PX3 incliné",
-            "46 · M4"
+            "20"
           ],
           [
             "Bouche",
             "FSS IS300",
-            "4 · M4"
+            "6"
           ],
           [
             "Canon",
@@ -1984,12 +2886,12 @@
           [
             "Chargeur",
             "Chargeur à tambour de 60 cartouches",
-            "10 · HAN 86 (niveau à confirmer ; autre source : 9)"
+            "10"
           ],
           [
             "Munitions",
             "MUNITIONS HAUTE VITESSE 5,56 OTAN",
-            "57 · M4"
+            "70"
           ]
         ]
       ],
@@ -2001,12 +2903,12 @@
           [
             "Lunette",
             "LOCUS PX3 INCLINÉ",
-            "46 · M4"
+            "32"
           ],
           [
             "Bouche",
             "FSS IS300",
-            "4 · M4"
+            "21"
           ],
           [
             "Canon",
@@ -2016,7 +2918,7 @@
           [
             "Chargeur",
             "CHARGEUR DE 60 CARTOUCHES",
-            "9 · X-58 Nyx (à confirmer)"
+            "42"
           ],
           [
             "Munitions",
@@ -2033,7 +2935,7 @@
           [
             "Lunette",
             "LOCUS PX3 INCLINÉ",
-            "46 · M4"
+            "20"
           ],
           [
             "Bouche",
@@ -2097,39 +2999,39 @@
           [
             "Bouche",
             "EXP FORAGE-HVY",
-            "35"
+            "32 ou 35 · à confirmer"
           ],
           [
             "Chargeur",
             "CHARGEUR DE 40 CARTOUCHES",
-            "10 · Hyeon Burst (à confirmer)"
+            "6 ou 17 · à confirmer"
           ],
           [
             "Poignée arrière",
             "MATUZEK FIRE-PRO",
-            "39"
+            "38 ou 39 · à confirmer"
           ],
           [
             "Crosse",
             "CROSSE LÉGÈRE XRK",
-            "26"
+            "18 ou 26 · à confirmer"
           ],
           [
             "Laser",
             "SA LAZ-500",
-            "24 · M4"
+            "39 ou 40 · à confirmer"
           ]
         ]
       ],
       [
         "PPSh-41",
         "short",
-        "Niveau joueur 30 (table officielle ; à confirmer en jeu)",
+        "Niveau joueur 30",
         [
           [
             "Bouche",
             "FTAC SILENT RECON",
-            "13 · WZ.55 Striga"
+            "12"
           ],
           [
             "Canon",
@@ -2149,14 +3051,14 @@
           [
             "Laser",
             "SCHLAGER VISIV-5",
-            "46 · Han 86"
+            "4"
           ]
         ]
       ],
       [
         "WZ.55 Striga",
         "short",
-        "Niveau joueur 18 (table officielle ; à confirmer en jeu)",
+        "Niveau joueur 18",
         [
           [
             "Lunette",
@@ -2176,7 +3078,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
-            "10 · Patriot XMR (à confirmer)"
+            "49"
           ],
           [
             "Crosse",
@@ -2203,24 +3105,24 @@
           [
             "Accessoire canon",
             "POIGNÉE FSS TAC90",
-            "17 · M4"
+            "55"
           ],
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
-            "10 · Patriot XMR (à confirmer)"
+            "53"
           ],
           [
             "Laser",
             "SCHLAGER VISIV-5",
-            "46 · Han 86"
+            "43"
           ]
         ]
       ],
       [
         "VEL 46",
         "short",
-        "Niveau joueur 5 (table officielle ; à confirmer en jeu)",
+        "Niveau joueur 5",
         [
           [
             "Bouche",
@@ -2235,7 +3137,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
-            "Progression avec le VEL 46 (niveau à confirmer)"
+            "33"
           ],
           [
             "Crosse",
@@ -2245,7 +3147,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "23"
           ]
         ]
       ],
@@ -2257,12 +3159,12 @@
           [
             "Lunette",
             "SCHLAGER X7",
-            "23 · M4"
+            "33"
           ],
           [
             "Bouche",
             "FTAC SILENT RECON",
-            "13 · WZ.55 Striga"
+            "34"
           ],
           [
             "Canon",
@@ -2272,12 +3174,12 @@
           [
             "Laser",
             "XRK CLUTCH-LS",
-            "3 · Han 86"
+            "20"
           ],
           [
             "Munitions",
             "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
-            "46 · Type 73"
+            "18"
           ]
         ]
       ],
@@ -2316,7 +3218,7 @@
       [
         "Astaroth .57",
         "sniper",
-        "Niveau joueur 25 (table officielle ; à confirmer en jeu)",
+        "Niveau joueur 25",
         [
           [
             "Lunette",
@@ -2371,6 +3273,16 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-axion/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-axion/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -2426,6 +3338,53 @@
               "unlockWeapon": "Axion",
               "level": 38,
               "match": "libellé équivalent"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "LOCUS PX3 INCLINÉ",
+              "level": 20,
+              "unlockWeapon": "Axion",
+              "previousLevel": "46 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": "27 ou 28",
+              "unlockWeapon": "Axion",
+              "previousLevel": "4 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-axion/",
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
+              "level": "37 ou 38",
+              "unlockWeapon": "Axion",
+              "previousLevel": "38",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-axion/",
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
             }
           ]
         }
@@ -2566,6 +3525,73 @@
               "match": "libellé équivalent"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Locus PX3 incliné",
+              "level": 20,
+              "unlockWeapon": "HAN 86",
+              "previousLevel": "46 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": 6,
+              "unlockWeapon": "HAN 86",
+              "previousLevel": "4 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Hanbit Lightning-7 465 mm",
+              "level": 18,
+              "unlockWeapon": "HAN 86",
+              "previousLevel": "18",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur à tambour de 60 cartouches",
+              "level": 10,
+              "unlockWeapon": "HAN 86",
+              "previousLevel": "10 · HAN 86 (niveau à confirmer ; autre source : 9)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Munitions",
+              "accessory": "MUNITIONS HAUTE VITESSE 5,56 OTAN",
+              "level": 70,
+              "unlockWeapon": "HAN 86",
+              "previousLevel": "57 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Cronen Osprey": {
@@ -2587,6 +3613,11 @@
             "url": "https://codmunity.gg/creators/meta/warzone/cronen-osprey",
             "checkedDate": "2026-12-20",
             "notes": "Recoupement exact des cinq accessoires dans les classes Warzone de Diaz Biffle, Aydan et Hisoka ; pas de filtre Résurgence sur cette source."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-cronen-osprey/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -2643,6 +3674,61 @@
               "unlockWeapon": "M4",
               "level": 57,
               "match": "libellé équivalent"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "LOCUS PX3 INCLINÉ",
+              "level": 32,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "46 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": 21,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "4 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "IO-556 TAC 18\"",
+              "level": 54,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "54",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR DE 60 CARTOUCHES",
+              "level": 42,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "9 · X-58 Nyx (à confirmer)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -2726,6 +3812,73 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "LOCUS PX3 INCLINÉ",
+              "level": 20,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "46 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "CALIBRE 12 MONO",
+              "level": 34,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "34",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "HAEBANG MT-414 MM",
+              "level": 14,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "14",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR DE 45 CARTOUCHES DE 7,62",
+              "level": 10,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "10",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "HANBIT BLITZ V.9",
+              "level": 67,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "67",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "M4": {
@@ -2747,6 +3900,16 @@
             "url": "https://codmunity.gg/creators/meta/warzone/m4",
             "checkedDate": "2026-12-20",
             "notes": "Recoupement partiel seulement : variantes de Nixstah et BennyCentral avec FSS IS300, Highmark 16 et tambour 60 ; autres lunettes et cinquièmes accessoires. Aucun recoupement exact de la variante retenue."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-m4/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-m4/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": false,
@@ -2804,6 +3967,61 @@
               "match": "libellé équivalent"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": 4,
+              "unlockWeapon": "M4",
+              "previousLevel": "4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "CANON HIGHMARK 16\"",
+              "level": 18,
+              "unlockWeapon": "M4",
+              "previousLevel": "18",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+              "level": 39,
+              "unlockWeapon": "M4",
+              "previousLevel": "39",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "CROSSE FIXE PF1",
+              "level": 14,
+              "unlockWeapon": "M4",
+              "previousLevel": "14",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "CSG-35": {
@@ -2838,6 +4056,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-csg-35/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -2896,6 +4119,83 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "EXP FORAGE-HVY",
+              "level": "32 ou 35",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "35",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-csg-35/",
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR DE 40 CARTOUCHES",
+              "level": "6 ou 17",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "10 · Hyeon Burst (à confirmer)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-csg-35/",
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "MATUZEK FIRE-PRO",
+              "level": "38 ou 39",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "39",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-csg-35/",
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "CROSSE LÉGÈRE XRK",
+              "level": "18 ou 26",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "26",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-csg-35/",
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA LAZ-500",
+              "level": "39 ou 40",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-csg-35/",
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            }
+          ]
         }
       },
       "PPSh-41": {
@@ -2927,6 +4227,16 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-ppsh-41/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-ppsh-41/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -2984,6 +4294,73 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FTAC SILENT RECON",
+              "level": 12,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "13 · WZ.55 Striga",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "HANBIT RDR-TIGER 50-XL",
+              "level": 15,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "15",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR DE 53 CARTOUCHES",
+              "level": 3,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "MT-L5 JINHWA",
+              "level": 41,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "41",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SCHLAGER VISIV-5",
+              "level": 4,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "WZ.55 Striga": {
@@ -3010,6 +4387,16 @@
             "url": "https://fpsmeta.gg/warzone-meta/wz55-striga-loadout",
             "checkedDate": "2026-12-20",
             "notes": "Même configuration complète attribuée à plusieurs créateurs ; pas de filtre Résurgence."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-wz55-striga/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-wz55-striga/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -3066,6 +4453,61 @@
               "unlockWeapon": "WZ.55 Striga",
               "level": 52,
               "match": "libellé équivalent"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FTAC Silent Recon",
+              "level": 13,
+              "unlockWeapon": "WZ.55 Striga",
+              "previousLevel": "13",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "GW SENDER 500",
+              "level": 5,
+              "unlockWeapon": "WZ.55 Striga",
+              "previousLevel": "5",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+              "level": 49,
+              "unlockWeapon": "WZ.55 Striga",
+              "previousLevel": "10 · Patriot XMR (à confirmer)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "CROSSE WIRE",
+              "level": 52,
+              "unlockWeapon": "WZ.55 Striga",
+              "previousLevel": "52",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -3150,6 +4592,73 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "XRK HERDER 40",
+              "level": 17,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "17",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "RT OUTRIDE-X 8\"",
+              "level": 22,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "POIGNÉE FSS TAC90",
+              "level": 55,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+              "level": 53,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "10 · Patriot XMR (à confirmer)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SCHLAGER VISIV-5",
+              "level": 43,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "VEL 46": {
@@ -3171,6 +4680,16 @@
             "url": "https://codmunity.gg/creators/meta/warzone/vel-46",
             "checkedDate": "2026-12-20",
             "notes": "Recoupement exact des cinq accessoires dans les classes Warzone de Hisoka et Shifty (04/12) ; pas de filtre Résurgence."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-vel-46/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-vel-46/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": true,
@@ -3244,6 +4763,61 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "nom correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "VB-46 Series 11",
+              "level": 3,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "CHARGEUR À TAMBOUR DE 60 CARTOUCHES",
+              "level": 33,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "Progression avec le VEL 46 (niveau à confirmer)",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "CROSSE EXP U-TURN",
+              "level": 37,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "37",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 23,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -3337,6 +4911,73 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SCHLAGER X7",
+              "level": 33,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "23 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FTAC SILENT RECON",
+              "level": 34,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "13 · WZ.55 Striga",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "CANON MOSIN K025",
+              "level": 3,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "XRK CLUTCH-LS",
+              "level": 20,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "3 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Munitions",
+              "accessory": "MUNITIONS HAUTE VITESSE 7,62 X 54 MM R",
+              "level": 18,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "46 · Type 73",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "KG-7 Vulcan": {
@@ -3358,6 +4999,16 @@
             "url": "https://codmunity.gg/loadout/asmo-kg-7-vulcan-warzone-2-sniper",
             "checkedDate": "2026-12-20",
             "notes": "Recoupement partiel : quatre accessoires sur cinq dans la classe d’asmo ; munitions haute vitesse à la place du busc TT Type 40."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-kg-7-vulcan/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-kg-7-vulcan/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": false,
@@ -3415,6 +5066,61 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "HAEBANG RMT762 29\"",
+              "level": 43,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "43",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Appui-joue",
+              "accessory": "BUSC TT TYPE 40",
+              "level": 6,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "6",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "VERROU LÉGER KT76",
+              "level": 63,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "63",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "BRUEN KG-7 MK. IV",
+              "level": 28,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "28",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Astaroth .57": {
@@ -3436,6 +5142,11 @@
             "url": "https://codmunity.gg/creators/meta/warzone/astaroth-57",
             "checkedDate": "2026-12-20",
             "notes": "Recoupement partiel : les classes de CODMunity et JGOD reprennent le canon et la crosse, mais divergent sur trois accessoires."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-astaroth-57/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "verifiedAttachments": false,
@@ -3493,6 +5204,37 @@
               "match": "nom correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "FTAC Harbinger 45",
+              "level": 22,
+              "unlockWeapon": "Astaroth .57",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-astaroth-57/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "USENKO V8-LKR",
+              "level": 3,
+              "unlockWeapon": "Astaroth .57",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/warzone-astaroth-57/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       }
     },
@@ -3546,6 +5288,11 @@
       }
     },
     "unlockSources": [
+      {
+        "url": "https://www.cod-france.com/meta/mw4/deblocages/",
+        "checkedDate": "2026-12-21",
+        "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+      },
       {
         "url": "https://warzoneloadout.games/fr/mw4/attachments",
         "checkedDate": "2026-12-19",
@@ -3644,7 +5391,7 @@
           ],
           [
             "VEL 46",
-            "Niv. 5 ou 13 · à confirmer",
+            5,
             "A"
           ],
           [
@@ -3654,17 +5401,17 @@
           ],
           [
             "PPSh-41",
-            "Niv. 27 ou 30 · à confirmer",
+            30,
             "A"
           ],
           [
             "X-58 Nyx",
-            "Niv. 34 ou 46 · à confirmer",
+            46,
             "A"
           ],
           [
             "Wz.55 Striga",
-            "Niv. 18 ou 21 · à confirmer",
+            18,
             "A"
           ]
         ]
@@ -3747,12 +5494,12 @@
           ],
           [
             "Astaroth .57",
-            "Niv. 10 ou 25 · à confirmer",
+            25,
             "A"
           ],
           [
             "Signal 50",
-            "Niv. 35 ou 50 · à confirmer",
+            50,
             "B"
           ]
         ]
@@ -3848,7 +5595,7 @@
           [
             "Laser",
             "QFL-S4.5",
-            "15 · Han 86"
+            "18"
           ],
           [
             "Chargeur",
@@ -3858,7 +5605,7 @@
           [
             "Accessoire canon",
             "Poignée tactique Mire-50",
-            "5 · M4"
+            "20"
           ]
         ]
       ],
@@ -3944,7 +5691,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "31"
           ],
           [
             "Poignée arrière",
@@ -3954,12 +5701,12 @@
           [
             "Crosse",
             "Crosse TA Harrow",
-            "2"
+            "1 ou 2 · à confirmer"
           ],
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "9"
           ]
         ]
       ],
@@ -3981,7 +5728,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "55"
           ],
           [
             "Poignée arrière",
@@ -3991,7 +5738,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "43"
           ]
         ]
       ],
@@ -4003,12 +5750,12 @@
           [
             "Bouche",
             "FSS IS300",
-            "4 · M4"
+            "21"
           ],
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "6"
           ],
           [
             "Poignée arrière",
@@ -4023,7 +5770,7 @@
           [
             "Laser",
             "SA Laz-500",
-            "24 · M4"
+            "52"
           ]
         ]
       ],
@@ -4067,12 +5814,12 @@
           [
             "Lunette",
             "Cronen R808",
-            "70 · M4"
+            "9"
           ],
           [
             "Bouche",
             "DS RKT-90",
-            "49 · Kastov 762"
+            "22"
           ],
           [
             "Canon",
@@ -4099,12 +5846,12 @@
           [
             "Lunette",
             "Cronen R808",
-            "70 · M4"
+            "3"
           ],
           [
             "Bouche",
             "Ivanov QR600",
-            "65 · Kastov 762"
+            "64"
           ],
           [
             "Canon",
@@ -4126,12 +5873,12 @@
       [
         "VEL 46",
         "smg",
-        "Niv. 5 ou 13 · à confirmer",
+        "Niveau joueur 5",
         [
           [
             "Bouche",
             "XRK Herder 40",
-            "17 · ISO Nightshade"
+            "51"
           ],
           [
             "Canon",
@@ -4141,7 +5888,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Fireline",
-            "38 · M4"
+            "10"
           ],
           [
             "Crosse",
@@ -4151,7 +5898,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "23"
           ]
         ]
       ],
@@ -4173,7 +5920,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "41"
           ],
           [
             "Poignée arrière",
@@ -4188,7 +5935,7 @@
           [
             "Laser",
             "SA Laz-500",
-            "24 · M4"
+            "51"
           ]
         ]
       ],
@@ -4210,7 +5957,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "47"
           ],
           [
             "Crosse",
@@ -4220,7 +5967,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "30"
           ]
         ]
       ],
@@ -4242,7 +5989,7 @@
           [
             "Poignée arrière",
             "Poignée Schlager Attack-7",
-            "30"
+            "28"
           ],
           [
             "Crosse",
@@ -4252,7 +5999,7 @@
           [
             "Laser",
             "SA Laz-500",
-            "24 · M4"
+            "12"
           ]
         ]
       ],
@@ -4264,7 +6011,7 @@
           [
             "Bouche",
             "EXP Forage-HVY",
-            "35"
+            "32 ou 35 · à confirmer"
           ],
           [
             "Accessoire canon",
@@ -4274,17 +6021,17 @@
           [
             "Chargeur",
             "Chargeurs de 40 Cartouches",
-            "6/17 · à confirmer"
+            "6 ou 17 · à confirmer"
           ],
           [
             "Crosse",
             "Crosse légère XRK",
-            "26"
+            "18 ou 26 · à confirmer"
           ],
           [
             "Laser",
             "SA Laz-500",
-            "24 · M4"
+            "39 ou 40 · à confirmer"
           ]
         ]
       ],
@@ -4296,7 +6043,7 @@
           [
             "Lunette",
             "Slimline Elite",
-            "13 · M4"
+            "13"
           ],
           [
             "Bouche",
@@ -4306,7 +6053,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "38"
           ],
           [
             "Crosse",
@@ -4316,14 +6063,14 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "6"
           ]
         ]
       ],
       [
         "PPSh-41",
         "smg",
-        "Niv. 27 ou 30 · à confirmer",
+        "Niveau joueur 30",
         [
           [
             "Canon",
@@ -4333,7 +6080,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "2"
           ],
           [
             "Chargeur",
@@ -4348,14 +6095,14 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "4"
           ]
         ]
       ],
       [
         "X-58 Nyx",
         "smg",
-        "Niv. 34 ou 46 · à confirmer",
+        "Niveau joueur 46",
         [
           [
             "Canon",
@@ -4365,7 +6112,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "39"
           ],
           [
             "Poignée arrière",
@@ -4380,19 +6127,19 @@
           [
             "Laser",
             "XRK Clutch-LS",
-            "3 · Han 86"
+            "38"
           ]
         ]
       ],
       [
         "Wz.55 Striga",
         "smg",
-        "Niv. 18 ou 21 · à confirmer",
+        "Niveau joueur 18",
         [
           [
             "Lunette",
             "SZ Prima-4 point rouge",
-            "33 · M4"
+            "59"
           ],
           [
             "Bouche",
@@ -4407,7 +6154,7 @@
           [
             "Chargeur",
             "Chargeur de 35 cartouches",
-            "9/10 · à confirmer"
+            "10"
           ],
           [
             "Crosse",
@@ -4424,17 +6171,17 @@
           [
             "Lunette",
             "SZ Prima-4 point rouge",
-            "33 · M4"
+            "38"
           ],
           [
             "Canon",
             "Han 86 Silenced 412.75mm",
-            "54"
+            "55"
           ],
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "54"
           ],
           [
             "Crosse",
@@ -4461,12 +6208,12 @@
           [
             "Lunette",
             "SZ Micro D-3",
-            "43 · M4"
+            "31"
           ],
           [
             "Bouche",
             "EXP Undertow Gen. 2",
-            "25 · Patriot XMR"
+            "56"
           ],
           [
             "Crosse",
@@ -4476,7 +6223,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "8"
           ],
           [
             "Culasse",
@@ -4493,7 +6240,7 @@
           [
             "Bouche",
             "Silencieux XRK Mil-Tac",
-            "65 · M4"
+            "40"
           ],
           [
             "Accessoire canon",
@@ -4513,14 +6260,14 @@
           [
             "Laser",
             "SZ Gen.6 PEQ",
-            "2 · M4"
+            "50"
           ]
         ]
       ],
       [
         "Astaroth .57",
         "sniper",
-        "Niv. 10 ou 25 · à confirmer",
+        "Niveau joueur 25",
         [
           [
             "Lunette",
@@ -4589,17 +6336,17 @@
           [
             "Lunette",
             "SZ Prima-4 point rouge",
-            "33 · M4"
+            "62"
           ],
           [
             "Bouche",
             "Calibre 12 Mono",
-            "34 · Kastov 762"
+            "43"
           ],
           [
             "Accessoire canon",
             "Poignée Bruen Renegade",
-            "51 · FiNN LMG"
+            "50"
           ],
           [
             "Crosse",
@@ -4609,7 +6356,7 @@
           [
             "Laser",
             "Schlager Visiv-5",
-            "46 · Han 86"
+            "27"
           ]
         ]
       ],
@@ -4621,7 +6368,7 @@
           [
             "Lunette",
             "FJX 708 PRO",
-            "58 · M4"
+            "54"
           ],
           [
             "Canon",
@@ -4631,7 +6378,7 @@
           [
             "Accessoire canon",
             "Poignée FSS Tac90",
-            "17 · M4"
+            "4"
           ],
           [
             "Poignée arrière",
@@ -4641,7 +6388,7 @@
           [
             "Laser",
             "SA Laz-500",
-            "24 · M4"
+            "35"
           ]
         ]
       ],
@@ -4680,37 +6427,37 @@
       [
         "Signal 50",
         "sniper",
-        "Niv. 35 ou 50 · à confirmer",
+        "Niveau joueur 50",
         [
           [
             "Apex",
             "Signal Inferno",
-            "74"
+            "73"
           ],
           [
             "Bouche",
             "FSS Moodkiller",
-            "5 · Astaroth .57"
+            "33"
           ],
           [
             "Canon",
             "TV Icarus 50 24,5\"",
-            "57"
+            "61"
           ],
           [
             "Poignée arrière",
             "GL Zero Drop 6",
-            "63"
+            "66"
           ],
           [
             "Crosse",
             "Cronen SN-Pad50",
-            "27"
+            "26"
           ],
           [
             "Laser",
             "XRK Clutch-LS",
-            "3 · Han 86"
+            "40"
           ]
         ]
       ],
@@ -4857,6 +6604,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-jak-12/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "catalogUnlocks": {
@@ -4911,7 +6663,50 @@
             }
           ]
         },
-        "verifiedUnlockLevels": false
+        "verifiedUnlockLevels": false,
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "XRK Rev-1200",
+              "level": 14,
+              "unlockWeapon": "JAK 12",
+              "previousLevel": "14",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-jak-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "QFL-S4.5",
+              "level": 18,
+              "unlockWeapon": "JAK 12",
+              "previousLevel": "15 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-jak-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée tactique Mire-50",
+              "level": 20,
+              "unlockWeapon": "JAK 12",
+              "previousLevel": "5 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-jak-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
+        }
       },
       "Rezi 12": {
         "mode": "multiplayer",
@@ -4926,6 +6721,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "catalogUnlocks": {
@@ -4980,7 +6780,26 @@
             }
           ]
         },
-        "verifiedUnlockLevels": false
+        "verifiedUnlockLevels": false,
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Culasse",
+              "accessory": "U12G Match 9",
+              "level": 8,
+              "unlockWeapon": "Rezi 12",
+              "previousLevel": "8",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-rezi-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
+        }
       },
       "Warlord": {
         "mode": "multiplayer",
@@ -5080,6 +6899,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-20",
             "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-axion/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "catalogUnlocks": {
@@ -5161,6 +6985,75 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Matuzek S5-Brace",
+              "level": 29,
+              "unlockWeapon": "Axion",
+              "previousLevel": "29",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 31,
+              "unlockWeapon": "Axion",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée de verrouillage Matuzek",
+              "level": 23,
+              "unlockWeapon": "Axion",
+              "previousLevel": "23",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse TA Harrow",
+              "level": "1 ou 2",
+              "unlockWeapon": "Axion",
+              "previousLevel": "2",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-axion/",
+                "https://www.cod-france.com/classes/warzone-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 9,
+              "unlockWeapon": "Axion",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-axion/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -5268,6 +7161,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "XRK Herder 40",
+              "level": 17,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "17",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "ZLR Carbon-900",
+              "level": 41,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "41",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 55,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Demo STP-1",
+              "level": 6,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "6",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 43,
+              "unlockWeapon": "ISO Nightshade",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-iso-nightshade/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Cronen Osprey": {
@@ -5371,6 +7331,73 @@
               "unlockWeapon": "M4",
               "level": 24,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": 21,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "4 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 6,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée robuste A56",
+              "level": 46,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "46",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "FT Stalwart MK2",
+              "level": 50,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "50",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": 52,
+              "unlockWeapon": "Cronen Osprey",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-cronen-osprey/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -5478,6 +7505,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS IS300",
+              "level": 4,
+              "unlockWeapon": "M4",
+              "previousLevel": "4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 17,
+              "unlockWeapon": "M4",
+              "previousLevel": "17",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée Schlager STB",
+              "level": 22,
+              "unlockWeapon": "M4",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Demo HVR2",
+              "level": 6,
+              "unlockWeapon": "M4",
+              "previousLevel": "6",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": 24,
+              "unlockWeapon": "M4",
+              "previousLevel": "24",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-m4/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Mosin-Nagant": {
@@ -5581,6 +7675,73 @@
               "unlockWeapon": "Mosin-Nagant",
               "level": 57,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen R808",
+              "level": 9,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "70 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "DS RKT-90",
+              "level": 22,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "49 · Kastov 762",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Canon 762 Dozor",
+              "level": 41,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "41",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Lockwood Eagle",
+              "level": 27,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "27",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou TV-Light 7",
+              "level": 57,
+              "unlockWeapon": "Mosin-Nagant",
+              "previousLevel": "57",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mosin-nagant/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -5688,6 +7849,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen R808",
+              "level": 3,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "70 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Ivanov QR600",
+              "level": 64,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "65 · Kastov 762",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "TT Baem 12\"",
+              "level": 5,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "5",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Appui-joue",
+              "accessory": "Busc TT Type 40",
+              "level": 6,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "6",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou léger KT76",
+              "level": 63,
+              "unlockWeapon": "KG-7 Vulcan",
+              "previousLevel": "63",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kg-7-vulcan/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "VEL 46": {
@@ -5791,6 +8019,73 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "XRK Herder 40",
+              "level": 51,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "17 · ISO Nightshade",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "VB-46 Series 11",
+              "level": 3,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Fireline",
+              "level": 10,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "38 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "VEL 46 Étendue",
+              "level": 20,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "20",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 23,
+              "unlockWeapon": "VEL 46",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-vel-46/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -5913,6 +8208,37 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 41,
+              "unlockWeapon": "Hyeon Burst",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-hyeon-burst/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": 51,
+              "unlockWeapon": "Hyeon Burst",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-hyeon-burst/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Kastov 762": {
@@ -6016,6 +8342,73 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Cronen Zero-K",
+              "level": 35,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "35",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FT Hyperport 408",
+              "level": 16,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "16",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 47,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Kastov Ridgewood 7",
+              "level": 5,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "5",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 30,
+              "unlockWeapon": "Kastov 762",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-kastov-762/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -6123,6 +8516,61 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Meiko 30CAL-SP",
+              "level": 62,
+              "unlockWeapon": "Patriot XMR",
+              "previousLevel": "62",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-patriot-xmr/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée Schlager Attack-7",
+              "level": 28,
+              "unlockWeapon": "Patriot XMR",
+              "previousLevel": "30",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-patriot-xmr/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Hanbit B56T-L9",
+              "level": 22,
+              "unlockWeapon": "Patriot XMR",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-patriot-xmr/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": 12,
+              "unlockWeapon": "Patriot XMR",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-patriot-xmr/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "CSG-35": {
@@ -6145,6 +8593,11 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-20",
             "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/warzone-csg-35/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           }
         ],
         "catalogUnlocks": {
@@ -6227,6 +8680,81 @@
               "unlockWeapon": "M4",
               "level": 24,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "EXP Forage-HVY",
+              "level": "32 ou 35",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "35",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-csg-35/",
+                "https://www.cod-france.com/classes/warzone-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Butée de combat rapproché",
+              "level": 28,
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "28",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeurs de 40 Cartouches",
+              "level": "6 ou 17",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "6/17 · à confirmer",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-csg-35/",
+                "https://www.cod-france.com/classes/warzone-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse légère XRK",
+              "level": "18 ou 26",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "26",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-csg-35/",
+                "https://www.cod-france.com/classes/warzone-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": "39 ou 40",
+              "unlockWeapon": "CSG-35",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-csg-35/",
+                "https://www.cod-france.com/classes/warzone-csg-35/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false,
+              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
             }
           ]
         }
@@ -6334,6 +8862,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "Slimline Elite",
+              "level": 13,
+              "unlockWeapon": "Oden",
+              "previousLevel": "13 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oden/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Bryson Bullhide 90",
+              "level": 37,
+              "unlockWeapon": "Oden",
+              "previousLevel": "37",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oden/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 38,
+              "unlockWeapon": "Oden",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oden/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Haebang Stal-W5",
+              "level": 3,
+              "unlockWeapon": "Oden",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oden/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 6,
+              "unlockWeapon": "Oden",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oden/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "PPSh-41": {
@@ -6439,6 +9034,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Hanbit Chimmuk-INTR",
+              "level": 5,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "5",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 2,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 53 cartouches",
+              "level": 3,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "MT-L5 Jinhwa",
+              "level": 41,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "41",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 4,
+              "unlockWeapon": "PPSh-41",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-ppsh-41/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "X-58 Nyx": {
@@ -6542,6 +9204,73 @@
               "unlockWeapon": "Han 86",
               "level": 3,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Canon",
+              "accessory": "Doksa 4F 305 mm",
+              "level": 37,
+              "unlockWeapon": "X-58 Nyx",
+              "previousLevel": "37",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-x-58-nyx/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 39,
+              "unlockWeapon": "X-58 Nyx",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-x-58-nyx/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "BOK-980",
+              "level": 20,
+              "unlockWeapon": "X-58 Nyx",
+              "previousLevel": "20",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-x-58-nyx/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Mugi HUL-73.M",
+              "level": 3,
+              "unlockWeapon": "X-58 Nyx",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-x-58-nyx/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "XRK Clutch-LS",
+              "level": 38,
+              "unlockWeapon": "X-58 Nyx",
+              "previousLevel": "3 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-x-58-nyx/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -6650,6 +9379,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "level": 59,
+              "unlockWeapon": "Wz.55 Striga",
+              "previousLevel": "33 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FTAC Silent Recon",
+              "level": 13,
+              "unlockWeapon": "Wz.55 Striga",
+              "previousLevel": "13",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "DS 9x18 Pro",
+              "level": 44,
+              "unlockWeapon": "Wz.55 Striga",
+              "previousLevel": "44",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur de 35 cartouches",
+              "level": 10,
+              "unlockWeapon": "Wz.55 Striga",
+              "previousLevel": "9/10 · à confirmer",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Wire",
+              "level": 52,
+              "unlockWeapon": "Wz.55 Striga",
+              "previousLevel": "52",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-wz55-striga/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Han 86": {
@@ -6753,6 +9549,73 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "level": 38,
+              "unlockWeapon": "Han 86",
+              "previousLevel": "33 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Han 86 Silenced 412.75mm",
+              "level": 55,
+              "unlockWeapon": "Han 86",
+              "previousLevel": "54",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 54,
+              "unlockWeapon": "Han 86",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Meiko L9P-Fold",
+              "level": 45,
+              "unlockWeapon": "Han 86",
+              "previousLevel": "45",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 46,
+              "unlockWeapon": "Han 86",
+              "previousLevel": "46",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -6870,6 +9733,85 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Oris 8.6 Rasoir",
+              "level": 70,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "70",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Micro D-3",
+              "level": 31,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "43 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "EXP Undertow Gen. 2",
+              "level": 56,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "25 · Patriot XMR",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "BR7 Invader",
+              "level": 23,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "23",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 8,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "Verrou rapide Lightfire-5",
+              "level": 45,
+              "unlockWeapon": "Oris 8.6",
+              "previousLevel": "45",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-oris-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Finn LMG": {
@@ -6975,6 +9917,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "Silencieux XRK Mil-Tac",
+              "level": 40,
+              "unlockWeapon": "Finn LMG",
+              "previousLevel": "65 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-finn-lmg/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée Bruen Renegade",
+              "level": 51,
+              "unlockWeapon": "Finn LMG",
+              "previousLevel": "51",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-finn-lmg/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Chargeur",
+              "accessory": "Chargeur boîte de 75 cartouches",
+              "level": 38,
+              "unlockWeapon": "Finn LMG",
+              "previousLevel": "38",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-finn-lmg/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "EXP Bulldog-9",
+              "level": 55,
+              "unlockWeapon": "Finn LMG",
+              "previousLevel": "55",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-finn-lmg/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SZ Gen.6 PEQ",
+              "level": 50,
+              "unlockWeapon": "Finn LMG",
+              "previousLevel": "2 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-finn-lmg/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "Astaroth .57": {
@@ -7078,6 +10087,49 @@
               "unlockWeapon": "Han 86",
               "level": 46,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Bouche",
+              "accessory": "FSS Moodkiller",
+              "level": 5,
+              "unlockWeapon": "Astaroth .57",
+              "previousLevel": "5",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-astaroth-57/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "FTAC Crosswind 30\"",
+              "level": 4,
+              "unlockWeapon": "Astaroth .57",
+              "previousLevel": "4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-astaroth-57/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Usenko V8-LKR",
+              "level": 3,
+              "unlockWeapon": "Astaroth .57",
+              "previousLevel": "3",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-astaroth-57/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -7285,6 +10337,73 @@
               "match": "libellé correspondant"
             }
           ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "level": 62,
+              "unlockWeapon": "Type 73",
+              "previousLevel": "33 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-type-73/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "Calibre 12 Mono",
+              "level": 43,
+              "unlockWeapon": "Type 73",
+              "previousLevel": "34 · Kastov 762",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-type-73/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée Bruen Renegade",
+              "level": 50,
+              "unlockWeapon": "Type 73",
+              "previousLevel": "51 · FiNN LMG",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-type-73/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse FTAC RZR0",
+              "level": 22,
+              "unlockWeapon": "Type 73",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-type-73/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "Schlager Visiv-5",
+              "level": 27,
+              "unlockWeapon": "Type 73",
+              "previousLevel": "46 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-type-73/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            }
+          ]
         }
       },
       "MAR-9": {
@@ -7383,6 +10502,73 @@
               "unlockWeapon": "M4",
               "level": 24,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Lunette",
+              "accessory": "FJX 708 PRO",
+              "level": 54,
+              "unlockWeapon": "MAR-9",
+              "previousLevel": "58 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mar-9/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "Bruen Reaper-X",
+              "level": 22,
+              "unlockWeapon": "MAR-9",
+              "previousLevel": "22",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mar-9/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Accessoire canon",
+              "accessory": "Poignée FSS Tac90",
+              "level": 4,
+              "unlockWeapon": "MAR-9",
+              "previousLevel": "17 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mar-9/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Hanbit Wrap 76",
+              "level": 38,
+              "unlockWeapon": "MAR-9",
+              "previousLevel": "38",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mar-9/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "SA Laz-500",
+              "level": 35,
+              "unlockWeapon": "MAR-9",
+              "previousLevel": "24 · M4",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-mar-9/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -7603,6 +10789,85 @@
               "unlockWeapon": "Han 86",
               "level": 3,
               "match": "libellé correspondant"
+            }
+          ]
+        },
+        "codFranceUnlocks": {
+          "checkedDate": "2026-12-21",
+          "referencePriority": true,
+          "verifiedInGame": false,
+          "attachments": [
+            {
+              "slot": "Apex",
+              "accessory": "Signal Inferno",
+              "level": 73,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "74",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Bouche",
+              "accessory": "FSS Moodkiller",
+              "level": 33,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "5 · Astaroth .57",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Canon",
+              "accessory": "TV Icarus 50 24,5\"",
+              "level": 61,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "57",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "GL Zero Drop 6",
+              "level": 66,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "63",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Cronen SN-Pad50",
+              "level": 26,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "27",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Laser",
+              "accessory": "XRK Clutch-LS",
+              "level": 40,
+              "unlockWeapon": "Signal 50",
+              "previousLevel": "3 · Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-signal-50/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         }
@@ -8029,6 +11294,11 @@
     ],
     "unlockSources": [
       {
+        "url": "https://www.cod-france.com/meta/mw4/deblocages/",
+        "checkedDate": "2026-12-21",
+        "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+      },
+      {
         "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
         "checkedDate": "2026-12-19",
         "note": "Les divergences entre tableaux et fiches individuelles officielles sont signalées."
@@ -8049,5 +11319,12 @@
     ],
     "rankingHistory": [],
     "alternatives": []
+  },
+  "unlockReference": {
+    "name": "COD-France",
+    "url": "https://www.cod-france.com/meta/mw4/deblocages/",
+    "checkedDate": "2026-12-21",
+    "scope": "Niveaux de joueur MW4 et niveaux d’accessoires correspondant aux fiches de classe du même site. Ne modifie pas les recommandations de configuration.",
+    "verifiedInGame": false
   }
 }
