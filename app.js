@@ -9,7 +9,8 @@ window.addEventListener('pageshow',()=>{
  requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,0)));
 });
 $('refresh-page')?.addEventListener('click',()=>window.location.reload());
-function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(k==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);window.scrollTo(0,0)}
+let onPatchOpened=()=>{};
+function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(k==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);if(k==='patch')onPatchOpened();window.scrollTo(0,0)}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 try{
 const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
@@ -18,7 +19,18 @@ const colors={long:'#82bdd9',short:'#ef956d',sniper:'#c3b6ea'};
 const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):d||'Non daté';
 const tier=x=>'<span class="tier '+(x==='S+'?'top':x==='S'?'good':'other')+'">'+esc(x)+'</span>';
 const level=l=>/^\d/.test(String(l))?'Niv. '+l:l||'À confirmer';
-const entries=patch.entries.filter(e=>['buff','nerf','balance','weapon','meta'].includes(String(e.type||'').toLowerCase())||e.affectsMeta===true).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+const patchFeed=patch.entries.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+const entries=patchFeed.filter(e=>['buff','nerf','balance','weapon','meta'].includes(String(e.type||'').toLowerCase())||e.affectsMeta===true);
+// Memorise only the published content, not crawl dates or source metadata.
+const seenPatchKey='wz-patch-seen-v1';
+const patchKeys=[...new Set(patchFeed.map(e=>JSON.stringify([e.date||'',e.title||'',e.weapon||'',e.type||'',e.mode||'',e.summary||''])))];
+let readPatchKeys=new Set(patchKeys);
+try{const stored=JSON.parse(localStorage.getItem(seenPatchKey)||'null');if(Array.isArray(stored))readPatchKeys=new Set(stored);else localStorage.setItem(seenPatchKey,JSON.stringify(patchKeys))}catch{}
+const patchButton=document.querySelector('[data-go="patch"]');
+function updatePatchBadge(){const unread=patchKeys.some(k=>!readPatchKeys.has(k));if(!patchButton)return;patchButton.toggleAttribute('data-unread',unread);const label=unread?'Consulter les Patch notes — nouvelles notes non lues':'Consulter les Patch notes';patchButton.setAttribute('aria-label',label);patchButton.title=label}
+onPatchOpened=()=>{readPatchKeys=new Set([...readPatchKeys,...patchKeys]);try{localStorage.setItem(seenPatchKey,JSON.stringify([...readPatchKeys]))}catch{}updatePatchBadge()};
+if(document.body.dataset.page==='patch')onPatchOpened();else updatePatchBadge();
+window.addEventListener('storage',e=>{if(e.key!==seenPatchKey)return;try{const keys=JSON.parse(e.newValue||'null');if(Array.isArray(keys)){readPatchKeys=new Set(keys);updatePatchBadge()}}catch{}});
 const source=typeof patch.source==='string'&&patch.source.startsWith('https://www.callofduty.com/')?patch.source:'https://www.callofduty.com/patchnotes';
 const safeUrl=url=>typeof url==='string'&&/^https:\/\//.test(url)?esc(url):'';
 const norm=v=>String(v??'').trim().toLowerCase();
@@ -497,8 +509,8 @@ let patchFilter='all';
 function renderPatch(){
  $('patchfilters').innerHTML=[['all','Tous'],['buff','Buffs'],['nerf','Nerfs']].map(([k,l])=>'<button data-patch="'+k+'" aria-pressed="'+(k===patchFilter)+'">'+l+'</button>').join('');
  $('patchfilters').querySelectorAll('button').forEach(b=>b.onclick=()=>{patchFilter=b.dataset.patch;renderPatch()});
- const shown=entries.filter(e=>patchFilter==='all'||e.type===patchFilter);
- $('patchlist').innerHTML=(shown.length?shown.map(e=>'<article class="patchitem"><div class="patchtype '+(e.type==='buff'?'buff':e.type==='nerf'?'nerf':'')+'">'+esc(({buff:'Buff',nerf:'Nerf',balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||'Impact méta')+' · '+esc(date(e.date))+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.summary)+'</p>'+ (safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>').join(''):'<article class="patchitem"><p>Aucun changement d’équilibrage documenté dans cette catégorie.</p></article>')+'<p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
+ const shown=patchFeed.filter(e=>patchFilter==='all'||e.type===patchFilter);
+ $('patchlist').innerHTML=(shown.length?shown.map(e=>'<article class="patchitem"><div class="patchtype '+(e.type==='buff'?'buff':e.type==='nerf'?'nerf':'')+'">'+esc(({buff:'Buff',nerf:'Nerf',balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||(e.affectsMeta?'Impact méta':'Information'))+' · '+esc(date(e.date))+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.summary)+'</p>'+ (safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>').join(''):'<article class="patchitem"><p>Aucun changement d’équilibrage documenté dans cette catégorie.</p></article>')+'<p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
 }
 renderPatch();
 let gameMode='br';
