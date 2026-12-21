@@ -25,7 +25,7 @@ const norm=v=>String(v??'').trim().toLowerCase();
 const tuning=x=>entries.find(e=>norm(e.weapon)===norm(x.name)&&['buff','nerf'].includes(e.type));
 const chip=x=>{const e=tuning(x);return e?'<span class="chip '+e.type+'" title="Warzone · '+esc(date(e.date))+'">'+(e.type==='buff'?'BUFF':'NERF')+'</span>':''};
 // Garder le style de duo et la catégorie d’arme sélectionnée lors du changement de mode.
-let preferredDuoMode=0, preferredDuoKey=null;
+let preferredDuoMode=0;try{const saved=Number(localStorage.getItem('wz-playstyle'));if([0,1,2].includes(saved))preferredDuoMode=saved}catch{}
 
 const fullClassPresets={
   "br": [
@@ -409,12 +409,20 @@ const snapshots=(Array.isArray(meta.rankingHistory)?meta.rankingHistory:[]).filt
 const latest=snapshots.at(-1),previous=snapshots.at(-2);
 const comparable=latest&&previous&&latest.scope===previous.scope&&latest.source&&previous.source&&latest.date!==previous.date&&meta.groups.every(([k,_,c,items])=>JSON.stringify(latest.groups[k]?.map(norm))===JSON.stringify(items.map(x=>norm(x[0]))));
 function trend(x){if(!comparable)return '<span class="trend" title="Historique insuffisant">—</span>';let old=previous.groups[x.key]?.map(norm).indexOf(norm(x.name));if(old===undefined)return '<span class="trend">—</span>';if(old<0)return '<span class="trend up" title="Nouvelle entrée">•</span>';let delta=old+1-x.rank;return '<span class="trend '+(delta>0?'up':delta<0?'down':'')+'" title="'+(delta>0?'Monte de '+delta+' place(s)':delta<0?'Descend de '+(-delta)+' place(s)':'Stable')+'">'+(delta>0?'↑'+delta:delta<0?'↓'+(-delta):'＝')+'</span>'}
-$('ranktitle').textContent=isMP?'Armurerie MW4 · '+catalog.length+' armes':'Classement méta';
-$('duoarea').hidden=false;$('duoarea').querySelector('.sectiontitle').textContent=isMP?'Les classes méta MULTI':'Les duos méta';$('mpsearch').hidden=!isMP;$('ranklegend').hidden=isMP;
+$('ranktitle').textContent='Classement méta'+(isMP?' · '+catalog.length+' armes':'');
+$('duoarea').hidden=false;$('duoarea').querySelector('.sectiontitle').textContent='Choisis ton style de jeu';$('mpsearch').hidden=!isMP;$('ranklegend').hidden=isMP;
 if(isMP){const ready=catalog.filter(x=>x.build?.[3]?.length).length;const checked=catalog.filter(x=>meta.buildSources?.[x.name]?.verifiedAttachments).length;$('rankdate').innerHTML=ready+' classes · '+checked+' concordantes · '+catalog.length+' armes. Classement indicatif (S+ = Méta) : <a href="https://ssr.wzstats.gg/mw4/meta" target="_blank" rel="noopener">WZStats</a> / <a href="https://www.cod-france.com/meta/mw4/" target="_blank" rel="noopener">COD-France</a> · '+esc(date(meta.rankingCheckedDate))+'.'}else $('rankdate').textContent=(comparable?'Comparaison du '+date(previous.date)+' au '+date(latest.date)+' · ':'Historique en cours · ')+'Courte distance : mitraillettes. Tiers selon WZStats.'+(meta.modeStats?.checkedDate?' · Part des éliminations : GG Ranked, 24 h, '+date(meta.modeStats.checkedDate)+'.':'');
-const modes=isMP?[{label:'Polyvalent',sub:'Assaut',names:['Axion','Cronen Osprey'],note:'Deux classes d’assaut à choisir selon ta préférence.'},{label:'Agressif',sub:'Mitraillettes',names:['ISO Nightshade','VEL 46'],note:'Deux classes multijoueur pour les cartes rapprochées.'},{label:'Précision',sub:'Fusils de précision',names:['KG-7 Vulcan','Mosin-Nagant'],note:'Deux classes de précision, à jouer séparément.'}]:[{label:'Polyvalent',sub:'Longue + courte',keys:['long','short'],note:'Le duo recommandé pour couvrir les deux distances.'},{label:'Distance',sub:'Sniper + longue',keys:['sniper','long'],note:'Deux armes de distance ; moins adapté au combat rapproché.'},{label:'Agressif',sub:'Sniper + courte',keys:['sniper','short'],note:'Une arme de précision et une mitraillette pour la proximité.'}];
-let activeMode=isMP?0:preferredDuoMode,duo=[],selectedHome=null,selectedMeta=null,filter='all';
-function chooseDuo(){if(isMP){duo=modes[activeMode].names.map(n=>catalog.find(x=>norm(x.name)===norm(n)&&x.build?.[3]?.length)).filter(Boolean);selectedHome=duo[0]||null;return}duo=modes[activeMode].keys.map(k=>catalog.find(x=>x.key===k&&x.rank===1)).filter(Boolean);selectedHome=duo.find(x=>x.key===preferredDuoKey)||duo[0]||null;preferredDuoKey=selectedHome?.key||null}
+const modes=isMP?[
+ {label:'Polyvalent',sub:'Assaut',names:['Axion','Cronen Osprey'],preset:0,note:'Une classe équilibrée pour la plupart des cartes.'},
+ {label:'Agressif',sub:'Rapproché',names:['ISO Nightshade','VEL 46'],preset:1,note:'Favorise la mobilité et les combats rapprochés.'},
+ {label:'En retrait',sub:'Distance',names:['KG-7 Vulcan','Mosin-Nagant'],preset:2,note:'Privilégie la précision et la discrétion.'}
+]:[
+ {label:'Polyvalent',sub:'Longue + courte',keys:['long','short'],preset:0,note:'Couvre les combats à longue et courte distance.'},
+ {label:'Agressif',sub:'Courte + sniper',keys:['short','sniper'],preset:2,note:'La mitraillette en priorité, avec une arme de précision en complément.'},
+ {label:'En retrait',sub:'Sniper + longue',keys:['sniper','long'],preset:1,note:'Privilégie les combats à distance et la survie.'}
+];
+let activeMode=preferredDuoMode,duo=[],selectedHome=null,selectedMeta=null,filter='all';
+function chooseDuo(){if(isMP){duo=modes[activeMode].names.map(n=>catalog.find(x=>norm(x.name)===norm(n)&&x.build?.[3]?.length)).filter(Boolean);selectedHome=duo[0]||null;return}duo=modes[activeMode].keys.map(k=>catalog.find(x=>x.key===k&&x.rank===1)).filter(Boolean);selectedHome=duo[0]||null}
 chooseDuo();
 function renderBuild(target,x){
  const el=$(target);if(!x){el.innerHTML='';return}
@@ -436,21 +444,31 @@ function renderBuild(target,x){
 }
 
 function renderFullClass(){
- const el=$('fullclass'),p=fullClassPresets[gameMode]?.[activeMode];
+ const el=$('fullclass'),p=fullClassPresets[gameMode]?.[modes[activeMode].preset];
  if(!el)return;
  if(!p||!duo.length){el.innerHTML='';return}
  const secondary=isMP?catalog.find(x=>x.name==='Sang 9mm'&&x.build?.[3]?.length):duo[1];
- const guns=isMP?[selectedHome,secondary]:duo;
+ const guns=isMP?[selectedHome,secondary]:[duo[0],duo[1]];
  const label=isMP?'MULTI':gameMode==='resurgence'?'RÉSU':'BR';
  const tile=(title,item,cls='')=>'<div class="fc-slot '+cls+'"><span class="fc-label">'+esc(title)+'</span><strong>'+esc(item?.[0]||'À confirmer')+'</strong>'+(item?.[1]?'<small>'+esc(item[1])+'</small>':'')+'</div>';
- const weapon=(x,i)=>tile(i===0?'Arme principale':'Arme secondaire',[x?.name,x?.build?.[3]?.length?x.build[3].length+' accessoires · '+x.tier:'Configuration à confirmer'],'fc-weapon');
+ const weapon=(x,i)=>{
+ const parts=x?.build?.[3]||[], provenance=meta.buildSources?.[x?.name];
+ const title=i===0?'Arme principale':'Arme secondaire';
+ const check=provenance?.verifiedAttachments?'Accessoires recoupés':'Configuration indicative';
+ return '<section class="fc-weapon-detail" style="--weapon-accent:'+esc(x?.color||'#b4c4cf')+'"><div class="fc-weapon-header"><div><span class="fc-label">'+title+(x?' · '+esc(x.label):'')+'</span><h3>'+esc(x?.name||'À confirmer')+'</h3></div>'+(x?tier(x.tier):'')+'</div>'+
+ (x?'<p class="fc-unlock">'+esc(x.build?.[2]||level(x.level))+' · '+esc(check)+'</p>':'')+
+ (parts.length?'<div class="fc-parts">'+parts.map(([slot,name,lvl])=>'<div class="fc-part"><span class="fc-part-slot">'+esc(slot)+'</span><div><strong>'+esc(name)+'</strong><small>'+esc(level(lvl))+'</small></div></div>').join('')+'</div>':'<p class="fc-note">Accessoires non documentés pour ce mode.</p>')+
+ '</section>';
+ };
  const src=isMP?mpGearSource:wzGearSource,patchSrc=isMP?mpGearPatch:wzGearPatch;
  el.innerHTML='<article class="fullclass-card"><div class="fc-heading"><div><h2>Classe complète</h2><p>'+esc(label)+' · '+esc(modes[activeMode].label)+'</p></div><span class="fc-tag">Conseillée</span></div>'+
- '<div class="fc-grid fc-weapons">'+guns.map(weapon).join('')+'</div>'+
+ (isMP&&duo.length>1?'<label class="fc-select-label" for="fc-primary">Arme principale</label><select id="fc-primary" class="fc-select">'+duo.map((x,i)=>'<option value="'+i+'"'+(x===selectedHome?' selected':'')+'>'+esc(x.name)+'</option>').join('')+'</select>':'')+
+ '<div class="fc-weapons-detail">'+guns.map(weapon).join('')+'</div>'+
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
  '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div><p class="fc-note">Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.</p>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div><p class="fc-note">Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.</p></div>')+
- '<button type="button" class="copy fc-copy">▢ Copier la classe complète</button><p class="copy-status" role="status">Recommandation WZ META FR · Vérifiée le 21/12/2026 · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></article>';
+ '<button type="button" class="copy fc-copy">▢ Copier la classe complète</button><p class="copy-status" role="status">Recommandation WZ META FR · Niveaux indicatifs à confirmer en jeu · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></article>';
+ const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass()};
  el.querySelector('.fc-copy').onclick=async()=>{
  const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
  guns.forEach((g,i)=>{lines.push('',(i===0?'Arme principale : ':'Arme secondaire : ')+(g?.name||'À confirmer'));if(g?.build?.[3]?.length)g.build[3].forEach(([s,n,l])=>lines.push(s+' : '+n+' ('+level(l)+')'));else lines.push('Accessoires à confirmer')});
@@ -464,13 +482,13 @@ function renderFullClass(){
 
 function renderHome(){
  $('duotypes').innerHTML=modes.map((m,i)=>'<button data-mode="'+i+'" aria-pressed="'+(i===activeMode)+'">'+esc(m.label)+'<span>'+esc(m.sub)+'</span></button>').join('');
- $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);if(!isMP){preferredDuoMode=activeMode;preferredDuoKey=null}chooseDuo();renderHome()});
+ $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);preferredDuoMode=activeMode;try{localStorage.setItem('wz-playstyle',String(activeMode))}catch{}chooseDuo();renderHome()});
  $('duonote').textContent=modes[activeMode].note;
- $('featured').innerHTML=duo.map((x,i)=>'<button class="duocard" style="--accent:'+x.color+'" data-duo="'+i+'" aria-pressed="'+(x===selectedHome)+'"><div class="cat">'+esc(x.label)+'</div><div class="name">'+esc(x.name)+'</div>'+tier(x.tier)+chip(x)+modeStat(x)+'<span class="choice">'+(x===selectedHome?'Classe affichée':'Voir la classe →')+'</span></button>').join('');
- $('featured').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedHome=duo[Number(b.dataset.duo)];if(!isMP)preferredDuoKey=selectedHome?.key||null;renderHome()});renderBuild('homebuild',selectedHome);renderFullClass()
+ for(const id of ['featured','homebuild']){const el=$(id);if(el){el.hidden=true;el.innerHTML=''}}
+ renderFullClass();
 }
 $('filters').innerHTML=(isMP?[['all','Toutes'],...meta.groups.map(([k,l])=>[k,({ar:'Assaut',smg:'Mitraillettes',shotgun:'Pompes',lmg:'Mitrailleuses',marksman:'Fusils tactiques',sniper:'Snipers',pistol:'Pistolets',launcher:'Lanceurs',melee:'Corps à corps'})[k]||l])]:[['all','Toutes'],['long','Longue'],['short','Courte'],['sniper','Snipers']]).map(([k,l])=>'<button data-filter="'+k+'" aria-pressed="'+(k==='all')+'">'+l+'</button>').join('');
-function renderRank(){const keys=filter==='all'?meta.groups.map(g=>g[0]):[filter];$('ranking').classList.toggle('single',keys.length===1);$('ranking').innerHTML=keys.map(key=>{const all=catalog.filter(x=>x.key===key&&(!isMP||norm(x.name).includes(norm($('weapon-search').value))));const items=isMP?all:all.slice(0,key==='sniper'?3:5);if(!items.length)return '';return '<article class="rankgroup" style="--accent:'+items[0].color+'"><h2>'+(isMP?esc(items[0].label)+' · '+items.length:'Top '+items.length+' · '+esc(items[0].label))+'</h2>'+items.map(x=>'<button class="rankrow" data-rank="'+catalog.indexOf(x)+'" aria-pressed="'+(x===selectedMeta)+'"><span class="rank">#'+x.rank+'</span><span class="name">'+esc(x.name) +modeStat(x)+(isMP?'<small class="unlock-small">'+esc(level(x.level))+(x.build?(meta.buildSources?.[x.name]?.verifiedAttachments?' · Classe concordante':' · Classe disponible'):'')+'</small>':tune(x)?'<small class="'+tune(x).type+'">'+tune(x).type.toUpperCase()+' · '+esc(date(tune(x).date).slice(0,5))+'</small>':'')+'</span>'+(isMP?'':trend(x))+tier(x.tier)+'</button>').join('')+'</article>'}).join('');$('ranking').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedMeta=catalog[Number(b.dataset.rank)];renderRank();$('metabuild').scrollIntoView({block:'nearest',behavior:'smooth'})});$('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));renderBuild('metabuild',selectedMeta)}
+function renderRank(){const keys=filter==='all'?meta.groups.map(g=>g[0]):[filter];$('ranking').classList.toggle('single',keys.length===1);$('ranking').innerHTML=keys.map(key=>{const all=catalog.filter(x=>x.key===key&&(!isMP||norm(x.name).includes(norm($('weapon-search').value))));const items=isMP?all:all.slice(0,key==='sniper'?3:5);if(!items.length)return '';return '<article class="rankgroup" style="--accent:'+items[0].color+'"><h2>'+(isMP?esc(items[0].label)+' · '+items.length:'Top '+items.length+' · '+esc(items[0].label))+'</h2>'+items.map(x=>'<button class="rankrow" data-rank="'+catalog.indexOf(x)+'" aria-expanded="'+(x===selectedMeta)+'" aria-pressed="'+(x===selectedMeta)+'"><span class="rank">#'+x.rank+'</span><span class="name">'+esc(x.name) +modeStat(x)+(isMP?'<small class="unlock-small">'+esc(level(x.level))+(x.build?(meta.buildSources?.[x.name]?.verifiedAttachments?' · Classe concordante':' · Classe disponible'):'')+'</small>':tune(x)?'<small class="'+tune(x).type+'">'+tune(x).type.toUpperCase()+' · '+esc(date(tune(x).date).slice(0,5))+'</small>':'')+'</span>'+(isMP?'':trend(x))+tier(x.tier)+'</button>'+(x===selectedMeta?'<div id="rank-detail" class="rank-detail buildwrap"></div>':'')).join('')+'</article>'}).join('');$('ranking').querySelectorAll('button[data-rank]').forEach(b=>b.onclick=()=>{const x=catalog[Number(b.dataset.rank)];selectedMeta=selectedMeta===x?null:x;renderRank();const row=$('ranking').querySelector('[data-rank="'+catalog.indexOf(x)+'"]');row?.focus({preventScroll:true});if(selectedMeta)row?.scrollIntoView({block:'nearest',behavior:'smooth'})});$('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));if(selectedMeta&&$('rank-detail'))renderBuild('rank-detail',selectedMeta)}
 $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;selectedMeta=null;renderRank()});
 $('weapon-search').value='';$('weapon-search').oninput=isMP?()=>{selectedMeta=null;renderRank();if(!$('ranking').innerHTML)$('ranking').innerHTML='<p class="note">Aucune arme trouvée.</p>'}:null;
 renderHome();renderRank();
