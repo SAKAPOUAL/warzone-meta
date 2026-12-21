@@ -400,7 +400,7 @@ const mpGearSource='https://www.callofduty.com/fr/blog/2026/10/call-of-duty-mode
 const wzGearPatch='https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes';
 const mpGearPatch='https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes';
 
-function renderMeta(meta, gameMode){
+function renderMeta(meta, gameMode, modeInfo=''){
 const isMP=gameMode==='multiplayer';
 const tune=x=>isMP?null:tuning(x);
 const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:isMP?_:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
@@ -467,7 +467,7 @@ function renderFullClass(){
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
  '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div></div>')+
- ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p><ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · Niveaux indicatifs à confirmer en jeu · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
+ ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · Niveaux indicatifs à confirmer en jeu · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
  const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass();const first=el.querySelector('.fc-weapon-detail');if(first)first.open=true};
  el.querySelector('.fc-copy').onclick=async()=>{
  const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
@@ -513,10 +513,11 @@ function selectGame(mode){
  const checked=d?.rankingCheckedDate||d?.reportedDate||'';
  const newerPatch=mode==='multiplayer'?null:entries.find(e=>e.affectsMeta===true&&String(e.date)>checked);
  const pending=d?.pendingMetaPatch?.date||newerPatch?.date;
- $('modestatus').hidden=mode==='br'&&!pending;
- $('modestatus').textContent=mode==='multiplayer'?(available?'Multijoueur · Saison 1 Rechargée · classes distinctes du BR et de la Résurgence.':'Armurerie MW4 en cours de vérification.'):pending?'Patch du '+date(pending)+' publié · méta post-patch en cours de vérification. Les classes restent indicatives.':mode==='resurgence'?(available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes observées dans ce mode ; les variantes non recoupées sont signalées.':'Classement Résurgence en cours de vérification.'):'';
+ const modeInfo=mode==='multiplayer'?(available?'Multijoueur · Saison 1 Rechargée · classes distinctes du BR et de la Résurgence.':'Armurerie MW4 en cours de vérification.'):pending?'Patch du '+date(pending)+' publié · méta post-patch en cours de vérification. Les classes restent indicatives.':mode==='resurgence'?(available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes observées dans ce mode ; les variantes non recoupées sont signalées.':'Classement Résurgence en cours de vérification.'):'';
 
- if(available){const data=mode==='br'?br:{...d,builds:d.builds||[],buildSources:d.buildSources||{},alternatives:d.alternatives||[]};renderMeta(data,mode)}
+ $('modestatus').hidden=!pending;
+ $('modestatus').textContent=pending?'Méta post-patch à confirmer · '+date(pending):'';
+ if(available){const data=mode==='br'?br:{...d,builds:d.builds||[],buildSources:d.buildSources||{},alternatives:d.alternatives||[]};renderMeta(data,mode,modeInfo)}
 }
 $('game-switch').querySelectorAll('button').forEach(b=>b.onclick=()=>{show('meta');if(gameMode!==b.dataset.game)selectGame(b.dataset.game)});selectGame(gameMode);
 }catch(e){console.error(e);const msg=document.createElement('p');msg.className='error';msg.setAttribute('role','alert');msg.textContent='Impossible de charger les données. Actualise la page.';document.querySelector('header').after(msg)}
