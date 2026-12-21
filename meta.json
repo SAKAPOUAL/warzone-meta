@@ -105,7 +105,7 @@
         [
           "Bouche",
           "FSS IS300",
-          "27 ou 28 · à confirmer"
+          "28"
         ],
         [
           "Canon",
@@ -115,12 +115,12 @@
         [
           "Chargeur",
           "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-          "37 ou 38 · à confirmer"
+          "38"
         ],
         [
           "Crosse",
           "CROSSE TA HARROW",
-          "1 ou 2 · à confirmer"
+          "2"
         ]
       ]
     ],
@@ -260,27 +260,27 @@
         [
           "Bouche",
           "EXP FORAGE-HVY",
-          "32 ou 35 · à confirmer"
+          "35"
         ],
         [
           "Chargeur",
           "CHARGEUR DE 40 CARTOUCHES",
-          "6 ou 17 · à confirmer"
+          "17"
         ],
         [
           "Poignée arrière",
           "MATUZEK FIRE-PRO",
-          "38 ou 39 · à confirmer"
+          "39"
         ],
         [
           "Crosse",
           "CROSSE LÉGÈRE XRK",
-          "18 ou 26 · à confirmer"
+          "26"
         ],
         [
           "Laser",
           "SA LAZ-500",
-          "39 ou 40 · à confirmer"
+          "40"
         ]
       ]
     ],
@@ -808,7 +808,7 @@
           {
             "slot": "Bouche",
             "accessory": "FSS IS300",
-            "level": "27 ou 28",
+            "level": 28,
             "unlockWeapon": "Axion",
             "previousLevel": "4 · M4",
             "sources": [
@@ -817,7 +817,12 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              27,
+              28
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
           },
           {
             "slot": "Canon",
@@ -834,7 +839,7 @@
           {
             "slot": "Chargeur",
             "accessory": "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-            "level": "37 ou 38",
+            "level": 38,
             "unlockWeapon": "Axion",
             "previousLevel": "38",
             "sources": [
@@ -843,12 +848,17 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              37,
+              38
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
           },
           {
             "slot": "Crosse",
             "accessory": "CROSSE TA HARROW",
-            "level": "1 ou 2",
+            "level": 2,
             "unlockWeapon": "Axion",
             "previousLevel": "2",
             "sources": [
@@ -857,7 +867,12 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              1,
+              2
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
           }
         ]
       }
@@ -1381,7 +1396,7 @@
           {
             "slot": "Bouche",
             "accessory": "EXP FORAGE-HVY",
-            "level": "32 ou 35",
+            "level": 35,
             "unlockWeapon": "CSG-35",
             "previousLevel": "35",
             "sources": [
@@ -1390,12 +1405,17 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              32,
+              35
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
           },
           {
             "slot": "Chargeur",
             "accessory": "CHARGEUR DE 40 CARTOUCHES",
-            "level": "6 ou 17",
+            "level": 17,
             "unlockWeapon": "CSG-35",
             "previousLevel": "10 · Hyeon Burst (à confirmer)",
             "sources": [
@@ -1404,12 +1424,17 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              6,
+              17
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
           },
           {
             "slot": "Poignée arrière",
             "accessory": "MATUZEK FIRE-PRO",
-            "level": "38 ou 39",
+            "level": 39,
             "unlockWeapon": "CSG-35",
             "previousLevel": "39",
             "sources": [
@@ -1418,12 +1443,17 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              38,
+              39
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
           },
           {
             "slot": "Crosse",
             "accessory": "CROSSE LÉGÈRE XRK",
-            "level": "18 ou 26",
+            "level": 26,
             "unlockWeapon": "CSG-35",
             "previousLevel": "26",
             "sources": [
@@ -1432,12 +1462,17 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              18,
+              26
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
           },
           {
             "slot": "Laser",
             "accessory": "SA LAZ-500",
-            "level": "39 ou 40",
+            "level": 40,
             "unlockWeapon": "CSG-35",
             "previousLevel": "24 · M4",
             "sources": [
@@ -1446,7 +1481,12 @@
             ],
             "checkedDate": "2026-12-21",
             "verifiedInGame": false,
-            "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+            "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+            "reportedLevels": [
+              39,
+              40
+            ],
+            "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
           }
         ]
       }
@@ -2494,7 +2534,7 @@
     {
       "url": "https://www.cod-france.com/meta/mw4/deblocages/",
       "checkedDate": "2026-12-21",
-      "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+      "notes": "Source de référence prioritaire : niveaux de joueur MW4 et fiches individuelles COD-France pour les accessoires. En cas de divergence interne Warzone/MW4, retenir la valeur de la fiche MW4 et afficher un seul niveau. Conserver les anciens relevés en provenance, sans les afficher comme niveaux concurrents."
     },
     {
       "url": "https://www.callofduty.com/uk/en/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
@@ -2844,7 +2884,7 @@
           [
             "Bouche",
             "FSS IS300",
-            "27 ou 28 · à confirmer"
+            "28"
           ],
           [
             "Canon",
@@ -2859,7 +2899,7 @@
           [
             "Chargeur",
             "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-            "37 ou 38 · à confirmer"
+            "38"
           ]
         ]
       ],
@@ -2999,27 +3039,27 @@
           [
             "Bouche",
             "EXP FORAGE-HVY",
-            "32 ou 35 · à confirmer"
+            "35"
           ],
           [
             "Chargeur",
             "CHARGEUR DE 40 CARTOUCHES",
-            "6 ou 17 · à confirmer"
+            "17"
           ],
           [
             "Poignée arrière",
             "MATUZEK FIRE-PRO",
-            "38 ou 39 · à confirmer"
+            "39"
           ],
           [
             "Crosse",
             "CROSSE LÉGÈRE XRK",
-            "18 ou 26 · à confirmer"
+            "26"
           ],
           [
             "Laser",
             "SA LAZ-500",
-            "39 ou 40 · à confirmer"
+            "40"
           ]
         ]
       ],
@@ -3361,7 +3401,7 @@
             {
               "slot": "Bouche",
               "accessory": "FSS IS300",
-              "level": "27 ou 28",
+              "level": 28,
               "unlockWeapon": "Axion",
               "previousLevel": "4 · M4",
               "sources": [
@@ -3370,12 +3410,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                27,
+                28
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
             },
             {
               "slot": "Chargeur",
               "accessory": "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-              "level": "37 ou 38",
+              "level": 38,
               "unlockWeapon": "Axion",
               "previousLevel": "38",
               "sources": [
@@ -3384,7 +3429,12 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                37,
+                38
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
             }
           ]
         }
@@ -4128,7 +4178,7 @@
             {
               "slot": "Bouche",
               "accessory": "EXP FORAGE-HVY",
-              "level": "32 ou 35",
+              "level": 35,
               "unlockWeapon": "CSG-35",
               "previousLevel": "35",
               "sources": [
@@ -4137,12 +4187,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                32,
+                35
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Chargeur",
               "accessory": "CHARGEUR DE 40 CARTOUCHES",
-              "level": "6 ou 17",
+              "level": 17,
               "unlockWeapon": "CSG-35",
               "previousLevel": "10 · Hyeon Burst (à confirmer)",
               "sources": [
@@ -4151,12 +4206,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                6,
+                17
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Poignée arrière",
               "accessory": "MATUZEK FIRE-PRO",
-              "level": "38 ou 39",
+              "level": 39,
               "unlockWeapon": "CSG-35",
               "previousLevel": "39",
               "sources": [
@@ -4165,12 +4225,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                38,
+                39
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Crosse",
               "accessory": "CROSSE LÉGÈRE XRK",
-              "level": "18 ou 26",
+              "level": 26,
               "unlockWeapon": "CSG-35",
               "previousLevel": "26",
               "sources": [
@@ -4179,12 +4244,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                18,
+                26
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Laser",
               "accessory": "SA LAZ-500",
-              "level": "39 ou 40",
+              "level": 40,
               "unlockWeapon": "CSG-35",
               "previousLevel": "24 · M4",
               "sources": [
@@ -4193,7 +4263,12 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                39,
+                40
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             }
           ]
         }
@@ -5291,7 +5366,7 @@
       {
         "url": "https://www.cod-france.com/meta/mw4/deblocages/",
         "checkedDate": "2026-12-21",
-        "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+        "notes": "Source de référence prioritaire : niveaux de joueur MW4 et fiches individuelles COD-France pour les accessoires. En cas de divergence interne Warzone/MW4, retenir la valeur de la fiche MW4 et afficher un seul niveau. Conserver les anciens relevés en provenance, sans les afficher comme niveaux concurrents."
       },
       {
         "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -5701,7 +5776,7 @@
           [
             "Crosse",
             "Crosse TA Harrow",
-            "1 ou 2 · à confirmer"
+            "2"
           ],
           [
             "Laser",
@@ -6011,7 +6086,7 @@
           [
             "Bouche",
             "EXP Forage-HVY",
-            "32 ou 35 · à confirmer"
+            "35"
           ],
           [
             "Accessoire canon",
@@ -6021,17 +6096,17 @@
           [
             "Chargeur",
             "Chargeurs de 40 Cartouches",
-            "6 ou 17 · à confirmer"
+            "17"
           ],
           [
             "Crosse",
             "Crosse légère XRK",
-            "18 ou 26 · à confirmer"
+            "26"
           ],
           [
             "Laser",
             "SA Laz-500",
-            "39 ou 40 · à confirmer"
+            "40"
           ]
         ]
       ],
@@ -7032,7 +7107,7 @@
             {
               "slot": "Crosse",
               "accessory": "Crosse TA Harrow",
-              "level": "1 ou 2",
+              "level": 2,
               "unlockWeapon": "Axion",
               "previousLevel": "2",
               "sources": [
@@ -7041,7 +7116,12 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                1,
+                2
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-axion/"
             },
             {
               "slot": "Laser",
@@ -8691,7 +8771,7 @@
             {
               "slot": "Bouche",
               "accessory": "EXP Forage-HVY",
-              "level": "32 ou 35",
+              "level": 35,
               "unlockWeapon": "CSG-35",
               "previousLevel": "35",
               "sources": [
@@ -8700,7 +8780,12 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                32,
+                35
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Accessoire canon",
@@ -8717,7 +8802,7 @@
             {
               "slot": "Chargeur",
               "accessory": "Chargeurs de 40 Cartouches",
-              "level": "6 ou 17",
+              "level": 17,
               "unlockWeapon": "CSG-35",
               "previousLevel": "6/17 · à confirmer",
               "sources": [
@@ -8726,12 +8811,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                6,
+                17
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Crosse",
               "accessory": "Crosse légère XRK",
-              "level": "18 ou 26",
+              "level": 26,
               "unlockWeapon": "CSG-35",
               "previousLevel": "26",
               "sources": [
@@ -8740,12 +8830,17 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                18,
+                26
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             },
             {
               "slot": "Laser",
               "accessory": "SA Laz-500",
-              "level": "39 ou 40",
+              "level": 40,
               "unlockWeapon": "CSG-35",
               "previousLevel": "24 · M4",
               "sources": [
@@ -8754,7 +8849,12 @@
               ],
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
-              "note": "Niveaux divergents entre fiches Warzone et MW4 du même site ; pas de validation en jeu."
+              "note": "Niveau de la fiche MW4 de COD-France retenu par convention utilisateur ; divergence historique conservée dans reportedLevels. Pas de validation en jeu.",
+              "reportedLevels": [
+                39,
+                40
+              ],
+              "referenceSource": "https://www.cod-france.com/classes/mw4-csg-35/"
             }
           ]
         }
@@ -11296,7 +11396,7 @@
       {
         "url": "https://www.cod-france.com/meta/mw4/deblocages/",
         "checkedDate": "2026-12-21",
-        "notes": "Référence prioritaire choisie par le propriétaire pour les niveaux de joueur MW4. Les fiches de classe COD-France documentent les niveaux d’arme ; les divergences internes restent explicites. Les chemins inter-armes précédemment documentés restent dans catalogUnlocks."
+        "notes": "Source de référence prioritaire : niveaux de joueur MW4 et fiches individuelles COD-France pour les accessoires. En cas de divergence interne Warzone/MW4, retenir la valeur de la fiche MW4 et afficher un seul niveau. Conserver les anciens relevés en provenance, sans les afficher comme niveaux concurrents."
       },
       {
         "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
@@ -11324,7 +11424,8 @@
     "name": "COD-France",
     "url": "https://www.cod-france.com/meta/mw4/deblocages/",
     "checkedDate": "2026-12-21",
-    "scope": "Niveaux de joueur MW4 et niveaux d’accessoires correspondant aux fiches de classe du même site. Ne modifie pas les recommandations de configuration.",
-    "verifiedInGame": false
+    "scope": "Niveaux de joueur MW4 et accessoires des fiches de classe COD-France. En cas de divergence interne, la fiche MW4 est prioritaire pour BR, Résurgence et Multijoueur. Un seul niveau affiché par accessoire. Ne modifie pas les recommandations de configuration.",
+    "verifiedInGame": false,
+    "conflictPolicy": "COD-France MW4 prioritaire sur COD-France Warzone ; valeurs divergentes conservées uniquement en provenance."
   }
 }
