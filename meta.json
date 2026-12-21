@@ -5985,28 +5985,23 @@
         [
           [
             "Bouche",
-            "Mugi-X VIR0",
-            "20"
+            "EXP Firelite 12",
+            "24"
           ],
           [
             "Crosse",
-            "Pas de crosse",
-            "64 · M4"
-          ],
-          [
-            "Canon",
-            "ZLR L48 Siege 13",
-            "42"
+            "TV XR-14 Kilo",
+            "58"
           ],
           [
             "Laser",
-            "QFL-S4.5",
-            "18 · JAK 12"
+            "Schlager Visiv-5",
+            "5"
           ],
           [
             "Culasse",
-            "U12G Match 9",
-            "8"
+            "ZLR Competition-B6",
+            "47"
           ]
         ]
       ],
@@ -6767,9 +6762,14 @@
         "Niveau joueur 55",
         [
           [
+            "Lunette",
+            "SZ Prima-4 point rouge",
+            "38 · Han 86"
+          ],
+          [
             "Bouche",
-            "EXP Undertow Gen. 2",
-            "25 · Patriot XMR"
+            "Compensateur Octa-63",
+            "12"
           ],
           [
             "Canon",
@@ -6777,19 +6777,14 @@
             "35"
           ],
           [
-            "Accessoire canon",
-            "Poignée FSS Tac90",
-            "17 · M4"
-          ],
-          [
-            "Appui-joue",
-            "EXP FCO-44",
-            "30"
+            "Chargeur",
+            "Chargeurs de 30 Cartouches",
+            "10"
           ],
           [
             "Laser",
-            "SA Laz-500",
-            "24 · M4"
+            "SZ Gen.6 PEQ",
+            "2 · M4"
           ]
         ]
       ],
@@ -6987,7 +6982,7 @@
           {
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
             "checkedDate": "2026-12-21",
-            "notes": "Configuration partiellement concordante, chargeur différent."
+            "notes": "Variante du 19 décembre : chargeur 20 cartouches différent de la configuration majoritaire retenue."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -7136,28 +7131,30 @@
         "checkedDate": "2026-12-21",
         "sourceReview": {
           "checkedDate": "2026-12-21",
-          "result": "indicative",
-          "note": "Recoupement publié mais indépendance non suffisamment établie ; configuration conservée."
-        }
+          "result": "retenue",
+          "note": "Configuration majoritaire retenue selon l’arbitrage validé ; COD-France recommande un chargeur différent depuis le 19 décembre. Les cinq niveaux de la configuration retenue sont documentés via COD-France."
+        },
+        "selectedByPolicy": true
       },
       "Rezi 12": {
         "mode": "multiplayer",
         "verifiedAttachments": false,
         "sources": [
           {
-            "url": "https://codmunity.gg/fr/loadout/knt-rezi-12-mw4-versatile",
-            "date": "2026-11-03",
-            "checkedDate": "2026-12-19"
-          },
-          {
             "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
             "checkedDate": "2026-12-21",
-            "notes": "Variante différente ; niveaux COD-France conservés pour les accessoires correspondants."
+            "notes": "Configuration principale à quatre accessoires et niveaux publiés. Cinquième emplacement laissé libre."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-21",
+            "notes": "Catalogue d’accessoires ; les niveaux COD-France restent prioritaires."
+          },
+          {
+            "url": "https://codmunity.gg/fr/loadout/knt-rezi-12-mw4-versatile",
+            "date": "2026-11-03",
             "checkedDate": "2026-12-19",
-            "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+            "notes": "Ancienne configuration, conservée pour traçabilité."
           },
           {
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
@@ -7166,54 +7163,49 @@
           }
         ],
         "catalogUnlocks": {
+          "checkedDate": "2026-12-21",
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-19",
           "verifiedInGame": false,
           "attachments": [
             {
               "slot": "Bouche",
-              "accessory": "Mugi-X VIR0",
-              "previousLevel": "À confirmer",
-              "name": "Mugi-X VIR0",
+              "accessory": "EXP Firelite 12",
+              "name": "EXP Firelite 12",
+              "level": 24,
               "unlockWeapon": "Rezi 12",
-              "level": 20,
-              "match": "nom correspondant"
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             },
             {
               "slot": "Crosse",
-              "accessory": "Pas de crosse",
-              "previousLevel": "À confirmer",
-              "name": "Pas de crosse",
-              "unlockWeapon": "M4",
-              "level": 64,
-              "match": "nom correspondant"
-            },
-            {
-              "slot": "Canon",
-              "accessory": "ZLR L48 Siege 13",
-              "previousLevel": "À confirmer",
-              "name": "ZLR L48 Siege 13\"",
+              "accessory": "TV XR-14 Kilo",
+              "name": "TV XR-14 Kilo",
+              "level": 58,
               "unlockWeapon": "Rezi 12",
-              "level": 42,
-              "match": "nom correspondant"
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             },
             {
               "slot": "Laser",
-              "accessory": "QFL-S4.5",
-              "previousLevel": "À confirmer",
-              "name": "QFL-S4.5",
+              "accessory": "Schlager Visiv-5",
+              "name": "Schlager Visiv-5",
+              "level": 46,
               "unlockWeapon": "Han 86",
-              "level": 15,
-              "match": "nom correspondant"
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             },
             {
               "slot": "Culasse",
-              "accessory": "U12G Match 9",
-              "previousLevel": "À confirmer",
-              "name": "U12G Match 9",
+              "accessory": "ZLR Competition-B6",
+              "name": "ZLR Competition-B6",
+              "level": 47,
               "unlockWeapon": "Rezi 12",
-              "level": 8,
-              "match": "nom correspondant"
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             }
           ]
         },
@@ -7224,11 +7216,21 @@
           "verifiedInGame": false,
           "attachments": [
             {
-              "slot": "Culasse",
-              "accessory": "U12G Match 9",
-              "level": 8,
+              "slot": "Bouche",
+              "accessory": "EXP Firelite 12",
+              "level": 24,
               "unlockWeapon": "Rezi 12",
-              "previousLevel": "8",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-rezi-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "TV XR-14 Kilo",
+              "level": 58,
+              "unlockWeapon": "Rezi 12",
               "sources": [
                 "https://www.cod-france.com/classes/mw4-rezi-12/"
               ],
@@ -7237,59 +7239,73 @@
             },
             {
               "slot": "Laser",
-              "accessory": "QFL-S4.5",
-              "level": 18,
-              "unlockWeapon": "JAK 12",
-              "previousLevel": "15 · Han 86",
+              "accessory": "Schlager Visiv-5",
+              "level": 5,
+              "unlockWeapon": "Rezi 12",
               "sources": [
-                "https://www.cod-france.com/classes/mw4-jak-12/"
+                "https://www.cod-france.com/classes/mw4-rezi-12/"
               ],
               "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
+              "verifiedInGame": false
+            },
+            {
+              "slot": "Culasse",
+              "accessory": "ZLR Competition-B6",
+              "level": 47,
+              "unlockWeapon": "Rezi 12",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-rezi-12/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         },
         "unlockCoverage": {
-          "codFrance": 2,
-          "total": 5,
-          "fallback": [
-            {
-              "slot": "Bouche",
-              "accessory": "Mugi-X VIR0",
-              "level": "20",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
-              "verifiedInGame": false,
-              "match": "nom correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            },
-            {
-              "slot": "Crosse",
-              "accessory": "Pas de crosse",
-              "level": "64 · M4",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
-              "verifiedInGame": false,
-              "match": "nom correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            },
-            {
-              "slot": "Canon",
-              "accessory": "ZLR L48 Siege 13",
-              "level": "42",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
-              "verifiedInGame": false,
-              "match": "nom correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            }
-          ],
+          "codFrance": 4,
+          "total": 4,
+          "fallback": [],
           "checkedDate": "2026-12-21"
         },
         "checkedDate": "2026-12-21",
         "sourceReview": {
           "checkedDate": "2026-12-21",
-          "result": "indicative",
-          "note": "Aucun recoupement complet de la configuration sélectionnée."
-        }
+          "result": "retenue",
+          "note": "Classe COD-France retenue intégralement, avec quatre accessoires (cinquième emplacement libre)."
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Bouche",
+              "Mugi-X VIR0",
+              "20"
+            ],
+            [
+              "Crosse",
+              "Pas de crosse",
+              "64 · M4"
+            ],
+            [
+              "Canon",
+              "ZLR L48 Siege 13",
+              "42"
+            ],
+            [
+              "Laser",
+              "QFL-S4.5",
+              "18 · JAK 12"
+            ],
+            [
+              "Culasse",
+              "U12G Match 9",
+              "8"
+            ]
+          ],
+          "source": "https://codmunity.gg/fr/loadout/knt-rezi-12-mw4-versatile",
+          "reason": "Arbitrage selon les sources de référence validées."
+        },
+        "selectedByPolicy": true
       },
       "Warlord": {
         "mode": "multiplayer",
@@ -11595,23 +11611,43 @@
       "Cronen Squall": {
         "mode": "multiplayer",
         "checkedDate": "2026-12-21",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
-            "url": "https://ssr.wzstats.gg/best-loadouts/cronen-squall-mw4",
-            "checkedDate": "2026-12-20",
-            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+            "url": "https://wzlab.org/loadouts?game=MW4",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration à cinq accessoires concordante."
           },
           {
             "url": "https://neuralboost.gg/blog/guides/mw4/loadouts/cronen-squall",
             "checkedDate": "2026-12-21",
-            "notes": "Autre variante ; ne confirme pas la configuration actuellement affichée."
+            "notes": "Même combinaison de cinq accessoires ; niveaux propres à l’arme recoupés."
           },
           {
-            "url": "https://wzlab.org/loadouts?game=MW4",
+            "url": "https://codmunity.gg/weapon/mw4/cronen-squall",
             "checkedDate": "2026-12-21",
-            "notes": "Autre variante publiée ; niveaux de déblocage de cette alternative à compléter."
+            "notes": "Fiche de l’arme partenaire Warzone Loadout : niveau exact de la bouche et du chargeur, plutôt que les entrées homonymes d’autres armes dans le catalogue général."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/cronen-squall",
+            "checkedDate": "2026-12-21",
+            "notes": "Confirme le canon et son niveau."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-han-86/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveau de la lunette sur Han 86."
+          },
+          {
+            "url": "https://www.cod-france.com/classes/mw4-m4/",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveau du laser sur M4."
+          },
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/cronen-squall-mw4",
+            "checkedDate": "2026-12-20",
+            "notes": "Ancienne configuration, conservée pour traçabilité."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -11622,92 +11658,42 @@
             "url": "https://www.cod-france.com/classes/warzone-patriot-xmr/",
             "checkedDate": "2026-12-21",
             "notes": "Référence de déblocage pour l’accessoire nommé ; ne remplace pas la configuration sélectionnée."
-          },
-          {
-            "url": "https://www.cod-france.com/classes/mw4-m4/",
-            "checkedDate": "2026-12-21",
-            "notes": "Référence de déblocage pour l’accessoire nommé ; ne remplace pas la configuration sélectionnée."
           }
         ],
         "catalogUnlocks": {
+          "checkedDate": "2026-12-21",
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-20",
           "verifiedInGame": false,
           "attachments": [
             {
               "slot": "Bouche",
-              "accessory": "EXP Undertow Gen. 2",
-              "sourceName": "EXP UNDERTOW GEN. 2",
-              "sourceLevel": "22",
-              "sourceSpecificLevels": {
-                "WZStats": 22,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "EXP Undertow Gen. 2",
-              "unlockWeapon": "Patriot XMR",
-              "level": 25,
-              "match": "libellé correspondant"
+              "accessory": "Compensateur Octa-63",
+              "name": "Compensateur Octa-63",
+              "level": 12,
+              "unlockWeapon": "Cronen Squall",
+              "source": "https://codmunity.gg/weapon/mw4/cronen-squall",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             },
             {
               "slot": "Canon",
               "accessory": "Bryson Longhorn 20\"",
-              "sourceName": "BRYSON LONGHORN 20\"",
-              "sourceLevel": "34",
-              "sourceSpecificLevels": {
-                "WZStats": 34,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
               "name": "Bryson Longhorn 20\"",
-              "unlockWeapon": "Cronen Squall",
               "level": 35,
-              "match": "libellé correspondant"
-            },
-            {
-              "slot": "Accessoire canon",
-              "accessory": "Poignée FSS Tac90",
-              "sourceName": "FSS TAC90 GRIP",
-              "sourceLevel": "51",
-              "sourceSpecificLevels": {
-                "WZStats": 51,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Poignée FSS Tac90",
-              "unlockWeapon": "M4",
-              "level": 17,
-              "match": "libellé correspondant"
-            },
-            {
-              "slot": "Appui-joue",
-              "accessory": "EXP FCO-44",
-              "sourceName": "EXP FCO-44",
-              "sourceLevel": "30",
-              "sourceSpecificLevels": {
-                "WZStats": 30,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "EXP FCO-44",
               "unlockWeapon": "Cronen Squall",
-              "level": 30,
-              "match": "libellé correspondant"
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             },
             {
-              "slot": "Laser",
-              "accessory": "SA Laz-500",
-              "sourceName": "SA LAZ-500",
-              "sourceLevel": "18",
-              "sourceSpecificLevels": {
-                "WZStats": 18,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "SA Laz-500",
-              "unlockWeapon": "M4",
-              "level": 24,
-              "match": "libellé correspondant"
+              "slot": "Chargeur",
+              "accessory": "Chargeurs de 30 Cartouches",
+              "name": "Chargeurs de 30 Cartouches",
+              "level": 10,
+              "unlockWeapon": "Cronen Squall",
+              "source": "https://codmunity.gg/weapon/mw4/cronen-squall",
+              "match": "libellé correspondant",
+              "verifiedInGame": false
             }
           ]
         },
@@ -11717,50 +11703,42 @@
           "verifiedInGame": false,
           "attachments": [
             {
-              "slot": "Bouche",
-              "accessory": "EXP Undertow Gen. 2",
-              "level": 25,
-              "unlockWeapon": "Patriot XMR",
-              "previousLevel": "25 · Patriot XMR",
+              "slot": "Lunette",
+              "accessory": "SZ Prima-4 point rouge",
+              "level": 38,
+              "unlockWeapon": "Han 86",
               "sources": [
-                "https://www.cod-france.com/classes/warzone-patriot-xmr/"
+                "https://www.cod-france.com/classes/mw4-han-86/"
               ],
               "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
-            },
-            {
-              "slot": "Accessoire canon",
-              "accessory": "Poignée FSS Tac90",
-              "level": 17,
-              "unlockWeapon": "M4",
-              "previousLevel": "17 · M4",
-              "sources": [
-                "https://www.cod-france.com/classes/mw4-m4/"
-              ],
-              "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
+              "verifiedInGame": false
             },
             {
               "slot": "Laser",
-              "accessory": "SA Laz-500",
-              "level": 24,
+              "accessory": "SZ Gen.6 PEQ",
+              "level": 2,
               "unlockWeapon": "M4",
-              "previousLevel": "24 · M4",
               "sources": [
                 "https://www.cod-france.com/classes/mw4-m4/"
               ],
               "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
+              "verifiedInGame": false
             }
           ]
         },
         "unlockCoverage": {
-          "codFrance": 3,
+          "codFrance": 2,
           "total": 5,
           "fallback": [
+            {
+              "slot": "Bouche",
+              "accessory": "Compensateur Octa-63",
+              "level": "12",
+              "source": "https://codmunity.gg/weapon/mw4/cronen-squall",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Fiche spécifique Cronen Squall sur CODMunity, partenaire Warzone Loadout ; niveau propre à cette arme."
+            },
             {
               "slot": "Canon",
               "accessory": "Bryson Longhorn 20\"",
@@ -11768,25 +11746,58 @@
               "source": "https://warzoneloadout.games/fr/mw4/attachments",
               "verifiedInGame": false,
               "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+              "note": "Catalogue Warzone Loadout ; niveau non vérifié en jeu."
             },
             {
-              "slot": "Appui-joue",
-              "accessory": "EXP FCO-44",
-              "level": "30",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "slot": "Chargeur",
+              "accessory": "Chargeurs de 30 Cartouches",
+              "level": "10",
+              "source": "https://codmunity.gg/weapon/mw4/cronen-squall",
               "verifiedInGame": false,
               "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+              "note": "Fiche spécifique Cronen Squall sur CODMunity, partenaire Warzone Loadout ; niveau propre à cette arme."
             }
           ],
           "checkedDate": "2026-12-21"
         },
         "sourceReview": {
           "checkedDate": "2026-12-21",
-          "result": "indicative",
-          "note": "Configuration actuelle non recoupée ; l’autre variante n’est pas encore retenue faute de déblocages documentés selon les sources prioritaires."
-        }
+          "result": "concordante",
+          "note": "Cinq accessoires recoupés ; niveaux spécifiques CODMunity pour deux accessoires, faute de valeur COD-France ou Warzone Loadout spécifique à cette arme."
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Bouche",
+              "EXP Undertow Gen. 2",
+              "25 · Patriot XMR"
+            ],
+            [
+              "Canon",
+              "Bryson Longhorn 20\"",
+              "35"
+            ],
+            [
+              "Accessoire canon",
+              "Poignée FSS Tac90",
+              "17 · M4"
+            ],
+            [
+              "Appui-joue",
+              "EXP FCO-44",
+              "30"
+            ],
+            [
+              "Laser",
+              "SA Laz-500",
+              "24 · M4"
+            ]
+          ],
+          "source": "https://ssr.wzstats.gg/best-loadouts/cronen-squall-mw4",
+          "reason": "Arbitrage selon les sources de référence validées."
+        },
+        "selectedByPolicy": true
       },
       "Signal 50": {
         "mode": "multiplayer",
@@ -12864,7 +12875,15 @@
       }
     ],
     "rankingHistory": [],
-    "alternatives": []
+    "alternatives": [],
+    "buildSelectionPolicy": {
+      "checkedDate": "2026-12-21",
+      "ranking": "Warzone Loadout (prioritaire pour les prochains relevés)",
+      "configuration": "Recoupement de sources ; en cas de divergence non résolue, COD-France. Arbitrage JAK 12 : variante majoritaire conservée.",
+      "names": "COD-France, libellé français Warzone Loadout en complément",
+      "unlockLevels": "COD-France, puis Warzone Loadout ; fiche partenaire CODMunity si catalogue générique ambigu. Un seul niveau affiché.",
+      "inGameVerified": false
+    }
   },
   "unlockReference": {
     "name": "COD-France",
