@@ -54,7 +54,7 @@
         [
           "WZ.55 Striga",
           "18",
-          "S"
+          "A"
         ],
         [
           "ISO Nightshade",
@@ -2606,6 +2606,16 @@
       "url": "https://codmunity.gg/fr/assistant/faq/what-is-the-current-warzone-meta-4",
       "checkedDate": "2026-12-19",
       "notes": "Publication 17 décembre ; confirme Axion et CSG-35 ; avis divergent sur le sniper."
+    },
+    {
+      "url": "https://wzstats.gg/",
+      "checkedDate": "2026-12-21",
+      "notes": "Ordre des 13 armes inchangé, WZ.55 Striga désormais tier A (également COD-France), périmètre BR et mitraillettes conservé."
+    },
+    {
+      "url": "https://www.cod-france.com/meta/warzone/",
+      "checkedDate": "2026-12-21",
+      "notes": "Classement vérifié le 21 décembre : concordance du tier A pour WZ.55 Striga et ordre des armes BR affichées, source commune Warzone (non séparée par mode)."
     }
   ],
   "unlockSources": [
@@ -2684,7 +2694,7 @@
       }
     }
   ],
-  "rankingCheckedDate": "2026-12-19",
+  "rankingCheckedDate": "2026-12-21",
   "alternatives": [
     {
       "weapon": "Axion",
@@ -2842,7 +2852,7 @@
   "resurgence": {
     "reportedDate": "2026-12-19",
     "verified": false,
-    "rankingCheckedDate": "2026-12-19",
+    "rankingCheckedDate": "2026-12-21",
     "groups": [
       [
         "long",
@@ -2946,6 +2956,11 @@
         "url": "https://ggranked.com/games/call-of-duty-warzone/modes/resurgence/meta",
         "checkedDate": "2026-12-19",
         "notes": "Les données de jeu confirment les premières places Axion/CSG-35 ; part des éliminations distincte du classement éditorial WZStats. Les rangs suivants divergent, le classement WZStats reste la référence."
+      },
+      {
+        "url": "https://wzstats.gg/warzone/meta/resurgence",
+        "checkedDate": "2026-12-21",
+        "notes": "Ordre et tiers des 13 armes inchangés ; courte distance filtrée aux mitraillettes, JAK 12 exclu."
       }
     ],
     "builds": [
@@ -5637,23 +5652,23 @@
     ],
     "modeStats": {
       "source": "https://ggranked.com/games/call-of-duty-warzone/modes/resurgence/meta",
-      "checkedDate": "2026-12-19",
+      "checkedDate": "2026-12-21",
       "metric": "killShare",
       "period": "24 h",
       "values": {
-        "Axion": 32.4,
-        "CSG-35": 13,
-        "PPSh-41": 7,
-        "M4": 6.8,
+        "Axion": 38.5,
+        "CSG-35": 15.5,
+        "PPSh-41": 7.2,
+        "M4": 6.3,
         "VEL 46": 4.9,
-        "WZ.55 Striga": 3.6,
-        "HAN 86": 3.5,
-        "ISO Nightshade": 2.9,
-        "Mosin-Nagant": 2.6,
-        "Cronen Osprey": 2,
-        "Kastov 762": 1.8,
-        "KG-7 Vulcan": 1.7,
-        "Astaroth .57": 0.3
+        "WZ.55 Striga": 3.4,
+        "HAN 86": 2.6,
+        "ISO Nightshade": 2.5,
+        "Mosin-Nagant": 2.3,
+        "Cronen Osprey": 1.9,
+        "Kastov 762": 1.5,
+        "KG-7 Vulcan": 1.5,
+        "Astaroth .57": 0.2
       }
     },
     "unlockSources": [
@@ -5671,28 +5686,28 @@
   },
   "modeStats": {
     "source": "https://ggranked.com/games/call-of-duty-warzone/modes/battle-royale/meta",
-    "checkedDate": "2026-12-19",
+    "checkedDate": "2026-12-21",
     "metric": "killShare",
     "period": "24 h",
     "values": {
-      "Axion": 32,
-      "CSG-35": 8,
-      "M4": 7.5,
-      "KG-7 Vulcan": 5.5,
-      "HAN 86": 4.7,
-      "PPSh-41": 4.5,
-      "WZ.55 Striga": 4,
-      "Mosin-Nagant": 3.7,
-      "Cronen Osprey": 2.8,
-      "ISO Nightshade": 2.4,
+      "Axion": 44.1,
+      "CSG-35": 13.5,
+      "M4": 5.9,
+      "KG-7 Vulcan": 4.5,
+      "HAN 86": 3,
+      "PPSh-41": 5.5,
+      "WZ.55 Striga": 2.7,
+      "Mosin-Nagant": 3,
+      "Cronen Osprey": 2.3,
+      "ISO Nightshade": 1.7,
       "VEL 46": 2.1,
-      "Kastov 762": 1.7,
-      "Astaroth .57": 0.6
+      "Kastov 762": 1.5,
+      "Astaroth .57": 0.5
     }
   },
   "multiplayer": {
     "reportedDate": "2026-12-20",
-    "rankingCheckedDate": "2026-12-20",
+    "rankingCheckedDate": "2026-12-21",
     "verified": false,
     "scope": "MW4 Multiplayer",
     "groups": [
@@ -12847,6 +12862,18 @@
         "date": "2026-12-16",
         "checkedDate": "2026-12-20",
         "note": "Autre classement, place VEL 46 et Hyeon Burst parmi les premières armes ; divergence documentée, pas de fusion arbitraire."
+      },
+      {
+        "url": "https://ssr.wzstats.gg/mw4/meta",
+        "date": "2026-12-21",
+        "checkedDate": "2026-12-21",
+        "note": "Ordre et tiers des catégories des 37 armes inchangés ; le classement de référence post-patch reste stable."
+      },
+      {
+        "url": "https://www.cod-france.com/meta/mw4/",
+        "date": "2026-12-21",
+        "checkedDate": "2026-12-21",
+        "note": "Confirme le trio Axion / ISO Nightshade / Cronen Osprey ; les autres divergences existantes restent documentées."
       }
     ],
     "unlockSources": [
