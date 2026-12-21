@@ -3,20 +3,35 @@
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sections=['meta','patch'];
-// Le fragment #meta ou #patch ne doit pas masquer l’en-tête au démarrage.
+const base=new URL('.',document.currentScript.src);
+const routeMeta={"home":{"title":"WZ META FR — Méta Warzone & MW4 : classes et classements","description":"Retrouve en français les classements méta et les classes d’armes de Warzone et MW4 : Battle Royale, Résurgence, Multijoueur, accessoires, déblocages et patch notes.","path":"","canonical":""},"br":{"title":"WZ META FR — Méta Warzone Battle Royale : meilleures classes","description":"Classements méta du Battle Royale Warzone en français : classes longue et courte distance, snipers, accessoires et niveaux de déblocage.","path":"br/","canonical":""},"resurgence":{"title":"WZ META FR — Méta Warzone Résurgence : meilleures classes","description":"Classements et classes d’armes méta pour Warzone Résurgence en français : accessoires, déblocages et statistiques du mode.","path":"resurgence/","canonical":"resurgence/"},"multiplayer":{"title":"WZ META FR — Méta MW4 Multijoueur : armurerie et classes","description":"Armurerie et classement méta du multijoueur MW4 en français : configurations, accessoires, niveaux et catégories d’armes.","path":"multijoueur/","canonical":"multijoueur/"},"patch":{"title":"WZ META FR — Patch notes Warzone et MW4 en français","description":"Retrouve les patch notes Warzone et MW4 en français : équilibrages, buffs, nerfs et changements de méta par mode de jeu.","path":"patch-notes/","canonical":"patch-notes/"}};
+const modes=['br','resurgence','multiplayer'];
+let lastGame='br';
+try{const saved=localStorage.getItem('wz-game-mode');if(modes.includes(saved))lastGame=saved}catch{}
+const hrefFor=k=>new URL(routeMeta[k].path,base).href;
+function routeFromLocation(){
+ const rel=location.pathname.startsWith(base.pathname)?location.pathname.slice(base.pathname.length).replace(/index\.html$/,'').replace(/\/$/,''):'';
+ const key=Object.keys(routeMeta).find(k=>routeMeta[k].path.replace(/\/$/,'')===rel)||'home';
+ if(location.hash==='#patch'&&key==='home')return 'patch';
+ if(location.hash==='#meta'&&key==='home')return lastGame;
+ return key;
+}
+function updateHead(k){const m=routeMeta[k];document.title=m.title;document.querySelector('meta[name="description"]').content=m.description;document.querySelector('link[rel="canonical"]').href='https://wzmetafr.fr/'+m.canonical}
 if('scrollRestoration' in history) history.scrollRestoration='manual';
-window.addEventListener('pageshow',()=>{
- requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,0)));
-});
+window.addEventListener('pageshow',()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,0)))});
 $('refresh-page')?.addEventListener('click',()=>window.location.reload());
 let onPatchOpened=()=>{};
 const patchButton=document.querySelector('[data-go="patch"]');
 let patchUnread=false;
-function syncPatchShortcut(){if(!patchButton)return;const back=document.body.dataset.page==='patch';const label=back?'Retour au mode de jeu':patchUnread?'Consulter les Patch notes — nouvelles notes non lues':'Consulter les Patch notes';patchButton.toggleAttribute('data-unread',!back&&patchUnread);patchButton.setAttribute('aria-label',label);patchButton.title=label}
-function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(k==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);if(k==='patch')onPatchOpened();syncPatchShortcut();window.scrollTo(0,0)}
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go==='patch'&&document.body.dataset.page==='patch'?'meta':b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
+function syncPatchShortcut(){if(!patchButton)return;const back=document.body.dataset.page==='patch';const label=back?'Retour au mode de jeu':patchUnread?'Consulter les Patch notes — nouvelles notes non lues':'Consulter les Patch notes';patchButton.href=hrefFor(back?lastGame:'patch');patchButton.toggleAttribute('data-unread',!back&&patchUnread);patchButton.setAttribute('aria-label',label);patchButton.title=label}
+function syncModeLinks(){ $('game-switch').querySelectorAll('[data-game]').forEach(b=>{if(document.body.dataset.page==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}) }
+function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));syncModeLinks();if(k==='patch')onPatchOpened();syncPatchShortcut();window.scrollTo(0,0)}
+let initialRoute=routeFromLocation();
+if(location.hash==='#meta'||location.hash==='#patch')history.replaceState(null,'',hrefFor(initialRoute));
+if(initialRoute!=='patch')lastGame=initialRoute==='home'?'br':initialRoute;
+document.body.dataset.gameMode=lastGame;updateHead(initialRoute);show(initialRoute==='patch'?'patch':'meta');
 try{
-const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
+const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(new URL(p,base),{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
 if(!Array.isArray(br.groups)||!Array.isArray(br.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
 const colors={long:'#82bdd9',short:'#ef956d',sniper:'#c3b6ea'};
 const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):d||'Non daté';
@@ -597,13 +612,12 @@ function renderPatch(){
  $('patchlist').innerHTML=(shown.length?shown.map(e=>'<article class="patchitem"><div class="patchtype '+(e.type==='buff'?'buff':e.type==='nerf'?'nerf':'')+'">'+esc(({buff:'Buff',nerf:'Nerf',balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||(e.affectsMeta?'Impact méta':'Information'))+' · '+esc(date(e.date))+(e.mode?' · '+esc(e.mode):'')+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.summary)+'</p>'+ (safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>').join(''):'<article class="patchitem"><p>Aucun changement d’équilibrage documenté dans cette catégorie.</p></article>')+'<p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
 }
 renderPatch();
-let gameMode='br';
-try{const saved=localStorage.getItem('wz-game-mode');if(['br','resurgence','multiplayer'].includes(saved))gameMode=saved}catch{}
+let gameMode=lastGame;
 function currentMode(){return gameMode==='multiplayer'?br.multiplayer:gameMode==='resurgence'?br.resurgence:br}
 function selectGame(mode){
- gameMode=mode;document.body.dataset.gameMode=mode;
+ gameMode=mode;lastGame=mode;document.body.dataset.gameMode=mode;
  try{localStorage.setItem('wz-game-mode',mode)}catch{}
- $('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(document.body.dataset.page==='meta'&&b.dataset.game===mode)));
+ syncModeLinks();syncPatchShortcut();
  const d=currentMode(),available=Array.isArray(d?.groups)&&d.groups.length>0;
  $('modecontent').hidden=!available;$('modeempty').hidden=available;$('modeempty').textContent='Les données de ce mode seront affichées après vérification.';
  const checked=d?.rankingCheckedDate||d?.reportedDate||'';
@@ -615,6 +629,13 @@ function selectGame(mode){
  $('modestatus').textContent=pending?'Méta post-patch à confirmer · '+date(pending):'';
  if(available){const data=mode==='br'?br:{...d,builds:d.builds||[],buildSources:d.buildSources||{},alternatives:d.alternatives||[]};renderMeta(data,mode,modeInfo)}
 }
-$('game-switch').querySelectorAll('button').forEach(b=>b.onclick=()=>{show('meta');if(gameMode!==b.dataset.game)selectGame(b.dataset.game)});selectGame(gameMode);
+function applyRoute(k){updateHead(k);if(k==='patch'){show('patch');return}const mode=k==='home'?'br':k;if(gameMode!==mode)selectGame(mode);show('meta')}
+function navigate(k){if(location.href!==hrefFor(k))history.pushState(null,'',hrefFor(k));applyRoute(k)}
+function intercept(e,k){if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(k)}
+$('game-switch').querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',e=>intercept(e,b.dataset.game)));
+patchButton?.addEventListener('click',e=>intercept(e,document.body.dataset.page==='patch'?lastGame:'patch'));
+window.addEventListener('popstate',()=>applyRoute(routeFromLocation()));
+window.addEventListener('hashchange',()=>{if(location.hash==='#meta'||location.hash==='#patch'){const k=routeFromLocation();history.replaceState(null,'',hrefFor(k));applyRoute(k)}});
+selectGame(gameMode);
 }catch(e){console.error(e);const msg=document.createElement('p');msg.className='error';msg.setAttribute('role','alert');msg.textContent='Impossible de charger les données. Actualise la page.';document.querySelector('header').after(msg)}
 })();
