@@ -481,7 +481,7 @@ function renderFullClass(){
 }
 
 function renderHome(){
- $('duotypes').innerHTML=modes.map((m,i)=>'<button data-mode="'+i+'" aria-pressed="'+(i===activeMode)+'">'+esc(m.label)+'<span>'+esc(m.sub)+'</span></button>').join('');
+ $('duotypes').innerHTML=[1,0,2].map(i=>{const m=modes[i];return '<button data-mode="'+i+'" aria-pressed="'+(i===activeMode)+'">'+esc(m.label)+'<span>'+esc(m.sub)+'</span></button>'}).join('');
  $('duotypes').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeMode=Number(b.dataset.mode);preferredDuoMode=activeMode;try{localStorage.setItem('wz-playstyle',String(activeMode))}catch{}chooseDuo();renderHome()});
  $('duonote').textContent=modes[activeMode].note;
  for(const id of ['featured','homebuild']){const el=$(id);if(el){el.hidden=true;el.innerHTML=''}}
