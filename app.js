@@ -166,8 +166,8 @@ const fullClassPresets={
     {
       "perks": [
         [
-          "Examinateur",
-          "Repérage après élimination"
+          "Infirmier de terrain",
+          "Réanimation accélérée"
         ],
         [
           "Habileté",
@@ -175,7 +175,7 @@ const fullClassPresets={
         ],
         [
           "Frère d’armes",
-          "Redéploiement et rachat"
+          "Rachat réduit · retour accéléré"
         ]
       ],
       "tac": [
@@ -210,11 +210,11 @@ const fullClassPresets={
         ],
         [
           "Habileté",
-          "Plaques plus rapides"
+          "Plaques et équipement plus rapides"
         ],
         [
           "Survivant",
-          "Résistance et récupération"
+          "Récupération et résistance"
         ]
       ],
       "tac": [
@@ -248,8 +248,8 @@ const fullClassPresets={
           "Repérage après élimination"
         ],
         [
-          "Habileté",
-          "Plaques plus rapides"
+          "Adaptation",
+          "Mobilité selon l’armure"
         ],
         [
           "Berserker",
@@ -482,7 +482,7 @@ function renderFullClass(){
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
  '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div></div>')+
- ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
+ ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
  const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass();const first=el.querySelector('.fc-weapon-detail');if(first)first.open=true};
  el.querySelector('.fc-copy').onclick=async()=>{
  const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
