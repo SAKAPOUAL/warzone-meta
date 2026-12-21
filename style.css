@@ -187,3 +187,14 @@ body[data-page="patch"] .mode-art{display:none}
 @media(min-width:650px){.site-header .mode-art{height:80px;flex-basis:160px}.site-header{padding-bottom:8px}}
 @media(max-width:420px){.site-header .refresh-page,.site-header .patch-shortcut{flex-basis:37px;width:37px}.site-header .mode-art{height:60px}.site-header .brand{font-size:clamp(16px,5vw,20px)}}
 @media(max-width:350px){.site-header{gap:3px}.site-header .refresh-page,.site-header .patch-shortcut{flex-basis:34px;width:34px}.site-header .mode-art{height:48px}.site-header .brand{font-size:16px}.site-header .stripes{gap:2px;margin-right:2px}.site-header .stripes i{width:4px;height:12px}}
+
+/* Notification locale : nouvelles notes publiées depuis la dernière consultation. */
+.site-header .patch-shortcut{position:relative}
+.site-header .patch-shortcut[data-unread]::after{content:"";position:absolute;top:7px;right:6px;width:9px;height:9px;border-radius:50%;background:#ff484f;box-shadow:0 0 0 2px var(--bg);pointer-events:none}
+.site-header .header-tools{display:flex;align-items:center;gap:2px}
+.site-header .header-tools .ey{white-space:nowrap;letter-spacing:.6px}
+.site-header .brandline{margin-top:-2px}
+.site-header .mode-art{height:clamp(65px,22vw,100px);flex:1 1 190px;width:190px;max-width:235px;min-width:0;background-size:contain;background-position:right center;mask-image:none;border-radius:0;background-image:url("patch-squad.svg?v=clean14")}
+body[data-game-mode="resurgence"] .site-header .mode-art{background-image:url("hero-resurgence-heli.svg?v=clean14")}
+body[data-game-mode="multiplayer"] .site-header .mode-art{background-image:url("hero-meta-squad.svg?v=clean14")}
+@media(max-width:350px){.site-header .header-tools .ey{font-size:9px;letter-spacing:0}.site-header .header-tools{gap:0}.site-header .mode-art{height:67px}}
