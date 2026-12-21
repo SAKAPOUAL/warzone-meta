@@ -6925,6 +6925,11 @@
             "3"
           ],
           [
+            "Gâchette",
+            "Gâchette SANG Insta-F",
+            "27"
+          ],
+          [
             "Apex",
             "Sang Brèche",
             "38"
@@ -6950,6 +6955,16 @@
             "Laser",
             "GW MDL-2",
             "3 · Krait P68"
+          ],
+          [
+            "Barillet",
+            "Barillet rapide Mojave",
+            "9"
+          ],
+          [
+            "Munitions",
+            "Munitions haute pression .357 Magnum",
+            "19"
           ],
           [
             "Apex",
@@ -11847,8 +11862,8 @@
       },
       "Krait P68": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
@@ -11865,6 +11880,16 @@
             "url": "https://www.cod-france.com/classes/warzone-krait-p68/",
             "checkedDate": "2026-12-21",
             "notes": "Référence de déblocage pour l’accessoire nommé ; ne remplace pas la configuration sélectionnée."
+          },
+          {
+            "url": "https://www.videogameschronicle.com/guide/cod-mw4-multiplayer-best-meta-weapons/",
+            "checkedDate": "2026-12-21",
+            "notes": "Confirme les cinq accessoires standards de la classe WZStats ; Apex non mentionné."
+          },
+          {
+            "url": "https://wzlab.org/weapons/mw4-karit-p68",
+            "checkedDate": "2026-12-21",
+            "notes": "Confirme les cinq accessoires et l’Apex Commando pour MW4 Multiplayer."
           }
         ],
         "catalogUnlocks": {
@@ -12199,10 +12224,20 @@
       },
       "Sang 9mm": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
+        "checkedDate": "2026-12-21",
         "verifiedAttachments": false,
         "verifiedUnlockLevels": false,
         "sources": [
+          {
+            "url": "https://codmunity.gg/fr/loadout/codmunity-sang-9mm-mw4-versatile",
+            "checkedDate": "2026-12-21",
+            "notes": "La variante CODMunity conserve les cinq éléments déjà publiés (Apex inclus) et complète le cinquième emplacement standard ; concorde avec TrevisxN du 03/12. Recoupement indépendant complet encore en attente."
+          },
+          {
+            "url": "https://codmunity.gg/loadout/trevisxn-sang-9mm-mw4-versatile",
+            "checkedDate": "2026-12-21",
+            "notes": "Confirme la variante complète sélectionnée."
+          },
           {
             "url": "https://warzoneloadout.games/fr/mw4/sang-9mm",
             "checkedDate": "2026-12-20",
@@ -12212,11 +12247,16 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-20",
             "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments/sang-insta-f-trigger",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveau de déblocage de l’accessoire ajouté, non vérifié en jeu."
           }
         ],
         "catalogUnlocks": {
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-20",
+          "checkedDate": "2026-12-21",
           "verifiedInGame": false,
           "attachments": [
             {
@@ -12293,12 +12333,28 @@
               "unlockWeapon": "SANG 9mm",
               "level": 38,
               "match": "libellé correspondant"
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "Gâchette SANG Insta-F",
+              "sourceName": "Gâchette SANG Insta-F",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Gâchette SANG Insta-F",
+              "unlockWeapon": "Sang 9mm",
+              "level": 27,
+              "match": "libellé correspondant",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/sang-insta-f-trigger"
             }
           ]
         },
         "unlockCoverage": {
           "codFrance": 0,
-          "total": 5,
+          "total": 6,
           "fallback": [
             {
               "slot": "Bouche",
@@ -12344,6 +12400,15 @@
               "verifiedInGame": false,
               "match": "libellé correspondant",
               "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "Gâchette SANG Insta-F",
+              "level": "27",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/sang-insta-f-trigger",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             }
           ],
           "checkedDate": "2026-12-21"
@@ -12351,10 +12416,20 @@
       },
       "Mojave .357": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
+        "checkedDate": "2026-12-21",
         "verifiedAttachments": false,
         "verifiedUnlockLevels": false,
         "sources": [
+          {
+            "url": "https://codmunity.gg/fr/loadout/codmunity-mojave-357-mw4-apex-attachment",
+            "checkedDate": "2026-12-21",
+            "notes": "Version Apex CODMunity : conserve les quatre éléments publiés et complète les deux emplacements standards ; Sweatschool recense cette même variante, sans établir de recoupement indépendant complet. Classe alternative, non promue au tier supérieur."
+          },
+          {
+            "url": "https://sweatschool.app/mw4/loadouts/mojave-357-multiplayer/",
+            "checkedDate": "2026-12-21",
+            "notes": "Confirme la variante complète sélectionnée."
+          },
           {
             "url": "https://warzoneloadout.games/fr/mw4?page=2",
             "checkedDate": "2026-12-20",
@@ -12364,11 +12439,21 @@
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-20",
             "notes": "Catalogue FR, source provisoire de l’arme d’origine et du niveau. Niveaux non vérifiés en jeu."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments/mojave-speed-cylinder",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveau de déblocage de l’accessoire ajouté, non vérifié en jeu."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments/357-magnum-overpressured",
+            "checkedDate": "2026-12-21",
+            "notes": "Niveau de déblocage de l’accessoire ajouté, non vérifié en jeu."
           }
         ],
         "catalogUnlocks": {
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-20",
+          "checkedDate": "2026-12-21",
           "verifiedInGame": false,
           "attachments": [
             {
@@ -12430,12 +12515,44 @@
               "unlockWeapon": "Mojave .357",
               "level": 44,
               "match": "libellé correspondant"
+            },
+            {
+              "slot": "Barillet",
+              "accessory": "Barillet rapide Mojave",
+              "sourceName": "Barillet rapide Mojave",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Barillet rapide Mojave",
+              "unlockWeapon": "Mojave .357",
+              "level": 9,
+              "match": "libellé correspondant",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/mojave-speed-cylinder"
+            },
+            {
+              "slot": "Munitions",
+              "accessory": "Munitions haute pression .357 Magnum",
+              "sourceName": "Munitions haute pression .357 Magnum",
+              "sourceLevel": null,
+              "sourceSpecificLevels": {
+                "WZStats": null,
+                "CODFrance": null
+              },
+              "verifiedInGame": false,
+              "name": "Munitions haute pression .357 Magnum",
+              "unlockWeapon": "Mojave .357",
+              "level": 19,
+              "match": "libellé correspondant",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/357-magnum-overpressured"
             }
           ]
         },
         "unlockCoverage": {
           "codFrance": 0,
-          "total": 4,
+          "total": 6,
           "fallback": [
             {
               "slot": "Bouche",
@@ -12472,6 +12589,24 @@
               "verifiedInGame": false,
               "match": "libellé correspondant",
               "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+            },
+            {
+              "slot": "Barillet",
+              "accessory": "Barillet rapide Mojave",
+              "level": "9",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/mojave-speed-cylinder",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
+            },
+            {
+              "slot": "Munitions",
+              "accessory": "Munitions haute pression .357 Magnum",
+              "level": "19",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments/357-magnum-overpressured",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             }
           ],
           "checkedDate": "2026-12-21"
@@ -12544,7 +12679,7 @@
       },
       "multiplayer": {
         "cod": 128,
-        "fallback": 31
+        "fallback": 34
       }
     },
     "fallbackPolicy": "Si aucune valeur COD-France n'est retrouvée, conserver le niveau du catalogue Warzone Loadout déjà documenté, avec provenance, sans créer de double niveau ni présenter la valeur comme vérifiée par COD-France."
