@@ -411,6 +411,91 @@ const fullClassPresets={
     }
   ]
 };
+const fullClassAudit={
+  "checkedDate": "2026-12-21",
+  "scope": "BR, Résurgence et Multijoueur standard ; hors modes classés et règles événementielles spécifiques.",
+  "verifiedInGame": false,
+  "profiles": [
+    {
+      "mode": "br",
+      "profile": "Polyvalent",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "br",
+      "profile": "En retrait",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "br",
+      "profile": "Agressif",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "resurgence",
+      "profile": "Polyvalent",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "resurgence",
+      "profile": "En retrait",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "resurgence",
+      "profile": "Agressif",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "multiplayer",
+      "profile": "Polyvalent",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "multiplayer",
+      "profile": "Agressif",
+      "valid": true,
+      "slots": 10
+    },
+    {
+      "mode": "multiplayer",
+      "profile": "En retrait",
+      "valid": true,
+      "slots": 10
+    }
+  ],
+  "checks": [
+    "Catégories des atouts",
+    "Équipements compatibles avec le mode",
+    "Atouts d’élite et butin en partie",
+    "Niveaux joueur MULTI",
+    "Seuils des séries MULTI après patch",
+    "Présence des classes d’armes"
+  ],
+  "sources": {
+    "multiplayer": [
+      "https://www.cod-france.com/meta/mw4/deblocages/",
+      "https://www.cod-france.com/meta/mw4/atouts/",
+      "https://www.callofduty.com/fr/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+      "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "https://mw4builds.com/mw4-killstreaks"
+    ],
+    "warzone": [
+      "https://www.cod-france.com/meta/warzone/atouts/",
+      "https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1",
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
+    ]
+  },
+  "note": "Les recommandations sont éditoriales et la disponibilité du butin dépend du mode et de la sélection. Les niveaux de joueur sont distingués des seuils de séries."
+};
 const wzGearSource='https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1';
 const mpGearSource='https://www.callofduty.com/fr/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class';
 const wzGearPatch='https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes';
@@ -478,20 +563,24 @@ function renderFullClass(){
  '</div></details>';
  };
  const src=isMP?mpGearSource:wzGearSource,patchSrc=isMP?mpGearPatch:wzGearPatch;
+ const auditEntry=fullClassAudit.profiles.find(v=>v.mode===gameMode&&v.profile===modes[activeMode].label);
+ const auditNote=auditEntry?.valid?'Catégories et disponibilité documentées le '+date(fullClassAudit.checkedDate)+' · recommandations non testées en jeu.':'';
+ const progressionNote=isMP&&p.tac[0]==='Stimulant'?'Avant le niveau 47 : grenade flash (niveau 4).':!isMP&&p.perks[0][0]==='Infirmier de terrain'?'Profil orienté escouade. En solo, Chasseur est une alternative pour l’atout 1.':'';
  el.innerHTML='<article class="fullclass-card"><div class="fc-heading"><h2>Classe complète</h2><p>'+esc(label)+' · '+esc(modes[activeMode].label)+'</p></div>'+
  '<div class="fc-weapons-detail">'+guns.map(weapon).join('')+'</div>'+
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
  '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div></div>')+
- ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+$('rankdate').innerHTML+'</p><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+guns.filter(Boolean).map(g=>'<p class="fc-note"><strong>'+esc(g.name)+'</strong> · '+attachmentStatus(meta.buildSources?.[g.name])+' · '+esc(unlockSummary(meta.buildSources?.[g.name],g.build?.[3]||[]))+'</p>').join('')+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base sans Détermination, selon le patch officiel de lancement (+1 élimination par rapport au guide initial). Les objectifs participent aussi à la progression. Détermination réduit chaque seuil de 1. Spécialiste remplace les séries : atouts bonus à 2, 4 et 6 éliminations, bonus complet à 8. Apex : emplacement séparé, hors limite des 5 accessoires.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout ou sa fiche partenaire CODMunity. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':isMP?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://ssr.wzstats.gg/fr/mw4/loadouts/full-loadouts">Classes WZStats Multi</a> · <a target="_blank" rel="noopener" href="https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes">Coût officiel des séries</a> · Équipements Multi recoupés le 21/12/2026.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status" hidden></p></article>';
+ ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+$('rankdate').innerHTML+'</p><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+guns.filter(Boolean).map(g=>'<p class="fc-note"><strong>'+esc(g.name)+'</strong> · '+attachmentStatus(meta.buildSources?.[g.name])+' · '+esc(unlockSummary(meta.buildSources?.[g.name],g.build?.[3]||[]))+'</p>').join('')+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+(auditNote?'<p class="fc-note">'+esc(auditNote)+'</p>':'')+(progressionNote?'<p class="fc-note">'+esc(progressionNote)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base sans Détermination, selon le patch officiel de lancement (+1 élimination par rapport au guide initial). Les objectifs participent aussi à la progression : les seuils sont des équivalents éliminations. Détermination réduit chaque seuil de 1. Spécialiste remplace les séries : atouts bonus à 2, 4 et 6 éliminations, bonus complet à 8. Apex : emplacement séparé, hors limite des 5 accessoires.':'Séries, amélioration et atout d’élite : à récupérer en partie, selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout ou sa fiche partenaire CODMunity. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':isMP?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://ssr.wzstats.gg/fr/mw4/loadouts/full-loadouts">Classes WZStats Multi</a> · <a target="_blank" rel="noopener" href="https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes">Coût officiel des séries</a> · Équipements Multi recoupés le 21/12/2026 · <a target="_blank" rel="noopener" href="https://mw4builds.com/mw4-killstreaks">Recoupement des seuils</a>.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status" hidden></p></article>';
  const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass();const first=el.querySelector('.fc-weapon-detail');if(first)first.open=true};
  el.querySelector('.fc-copy').onclick=async()=>{
  const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
  guns.forEach((g,i)=>{lines.push('',(i===0?'Arme principale : ':'Arme secondaire : ')+(g?.name||'À confirmer'));if(g?.build?.[3]?.length)g.build[3].forEach(([s,n,l])=>lines.push(s+' : '+n+' ('+level(l)+')'));else lines.push('Accessoires à confirmer')});
- p.perks.forEach((v,i)=>lines.push('Atout '+(i+1)+' : '+v[0]));
- lines.push('Tactique : '+p.tac[0],'Mortel : '+p.lethal[0]);
- if(isMP)lines.push('Corps à corps : FSS Carbon Edge 1095');else lines.push('À récupérer en partie :','Atout d’élite : '+p.elite[0]);
- lines.push('Amélioration de combat : '+p.field[0],(isMP?'Séries : ':'Séries à privilégier : ')+p.streaks.map(v=>v.join(' · ')).join(' / '),'Recommandation indicative · Saison 1 Rechargée');
+ const gearText=v=>v[0]+(isMP&&v[1]?' ('+v[1].split(' · ')[0]+')':'');
+ p.perks.forEach((v,i)=>lines.push('Atout '+(i+1)+' : '+gearText(v)));
+ lines.push('Tactique : '+gearText(p.tac),'Mortel : '+gearText(p.lethal));
+ if(isMP)lines.push('Corps à corps : FSS Carbon Edge 1095 (Niv. joueur 4)');else lines.push('À récupérer en partie selon disponibilité :','Atout d’élite : '+p.elite[0]+' (6 000 $ si disponible en station)');
+ lines.push('Amélioration de combat : '+gearText(p.field),(isMP?'Séries (équiv. éliminations) : ':'Séries à privilégier : ')+p.streaks.map(v=>v.join(' · ')).join(' / '),'Recommandation WZ META FR · Sources vérifiées le '+date(fullClassAudit.checkedDate)+' · Non testée en jeu');
  const status=el.querySelector('.copy-status');status.hidden=false;try{await navigator.clipboard.writeText(lines.join('\n'));status.textContent='Classe complète copiée.'}catch{status.textContent='Copie indisponible sur ce navigateur.'}
  };
 }
