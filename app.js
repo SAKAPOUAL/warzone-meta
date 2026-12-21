@@ -285,42 +285,42 @@ const fullClassPresets={
     {
       "perks": [
         [
-          "Régénération rapide",
-          "Niv. joueur 4 · récupération"
+          "Fantôme",
+          "Niv. joueur 24 · discrétion"
         ],
         [
-          "Réflexes",
-          "Niv. joueur 20 · maniement"
+          "Ninja",
+          "Niv. joueur 30 · pas silencieux"
         ],
         [
-          "Endurci au combat",
-          "Niv. joueur 12 · résistance"
+          "Pillard",
+          "Niv. joueur 28 · munitions"
         ]
       ],
       "tac": [
-        "Grenade flash",
-        "Niv. joueur 4"
+        "Stimulant",
+        "Niv. joueur 47"
       ],
       "lethal": [
         "Grenade collante",
         "Niv. joueur 4"
       ],
       "field": [
-        "Système Trophy",
-        "Niv. joueur 14"
+        "Radar portatif",
+        "Niv. joueur 4"
       ],
       "streaks": [
         [
           "Drone",
-          "4 élim. · niv. 4"
+          "5 élim. · niv. 4"
         ],
         [
           "Drone de brouillage",
-          "6 élim. · niv. 31"
+          "7 élim. · niv. 31"
         ],
         [
           "Wheelson",
-          "8 élim. · niv. 16"
+          "9 élim. · niv. 16"
         ]
       ]
     },
@@ -336,7 +336,7 @@ const fullClassPresets={
         ],
         [
           "Endurci au combat",
-          "Niv. joueur 12 · résistance"
+          "Niv. joueur 12 · résistance tactique"
         ]
       ],
       "tac": [
@@ -354,15 +354,15 @@ const fullClassPresets={
       "streaks": [
         [
           "Drone",
-          "4 élim. · niv. 4"
+          "5 élim. · niv. 4"
         ],
         [
           "Drone de combat",
-          "6 élim. · niv. 26"
+          "7 élim. · niv. 26"
         ],
         [
           "Wheelson",
-          "8 élim. · niv. 16"
+          "9 élim. · niv. 16"
         ]
       ]
     },
@@ -373,12 +373,12 @@ const fullClassPresets={
           "Niv. joueur 24 · discrétion"
         ],
         [
-          "Ninja",
-          "Niv. joueur 30 · pas silencieux"
+          "Œil de lynx",
+          "Niv. joueur 40 · radar directionnel"
         ],
         [
-          "Traqueur",
-          "Niv. joueur 32 · repérage"
+          "Sang-froid",
+          "Niv. joueur 36 · protection ciblage"
         ]
       ],
       "tac": [
@@ -396,15 +396,15 @@ const fullClassPresets={
       "streaks": [
         [
           "Drone",
-          "4 élim. · niv. 4"
+          "5 élim. · niv. 4"
         ],
         [
           "Drone de brouillage",
-          "6 élim. · niv. 31"
+          "7 élim. · niv. 31"
         ],
         [
           "Drone amélioré",
-          "10 élim. · niv. 40"
+          "11 élim. · niv. 40"
         ]
       ]
     }
@@ -449,7 +449,7 @@ function renderBuild(target,x){
  const buildSource=safeUrl(provenance?.sources?.[0]?.url);
  const mpSources=isMP?(provenance?.sources||[]).filter(s=>safeUrl(s.url)).map(s=>{const label=s.url.includes('wzstats.gg')?'WZStats':s.url.includes('cod-france.com')?'COD-France':s.url.includes('warzoneloadout.games')?'Warzone Loadout':s.url.includes('codmunity.gg')?'CODMunity':'Source';return '<a href="'+safeUrl(s.url)+'" target="_blank" rel="noopener">'+label+'</a>'}).join(' · '):'';
  function row([slot,part,lvl],i){const a=chosen[i]>=0?alternatives[i][chosen[i]]:null,removed=chosen[i]===-2;return '<div class="partrow '+(a||removed?'modified':'')+'"><span class="slot">'+esc(slot)+'</span><span class="part">'+(removed?'Emplacement libre':esc(a?a.name:part))+'<small class="level">'+(removed?'Accessoire retiré':(a?'Alternative · ':'Déblocage : ')+esc(level(a?a.level: lvl))+(a&&!a.verifiedUnlockLevel?' (à confirmer)':''))+'</small></span></div>'}
- el.innerHTML='<article class="build"><h2><em>'+esc(x.name)+'</em> — '+(isMP&&!parts.length?'Fiche ': 'Classe ')+modeLabel+'</h2><div class="unlock">'+esc(x.build?.[2]||level(x.level))+'</div>'+(isMP&&buildSource?'<p class="note">'+(provenance.verifiedAttachments?'Classe concordante':'Classe indicative')+' · '+mpSources+' · Relevé '+esc(date(provenance.checkedDate||provenance.sources[0].checkedDate||provenance.sources[0].date))+'</p>':provenance?.observedBuild?'<p class="note">'+(provenance.sameAsBR?'Identique à notre classe BR, également observée en Résurgence.':'Variante observée en Résurgence.')+(buildSource?' · <a href="'+buildSource+'" target="_blank" rel="noopener">Source</a>':'')+'</p>':'')+(t?'<div class="tuning">'+chip(x)+esc(date(t.date))+' · '+esc(t.summary)+'</div>':'')+(isMP&&parts.some(p=>norm(p[0])==='apex')?'<p class="note">Apex : emplacement spécifique de l’arme.</p>':'')+(parts.length?'<div class="partrows"></div><p class="note">'+esc(unlockSummary(provenance,parts))+'</p><details class="progress"><summary>Un accessoire encore verrouillé ?</summary><p class="note">Choisis une alternative de progression ou laisse la case libre. Les performances ne sont pas garanties équivalentes. Les niveaux des alternatives sont à vérifier en jeu.</p><div class="progress-options">'+parts.map(([slot,part],i)=>'<div class="progress-option"><label for="'+target+'-part-'+i+'">'+esc(slot)+' · '+esc(part)+'</label><select id="'+target+'-part-'+i+'" data-i="'+i+'"><option value="-1">Garder la méta</option>'+alternatives[i].map((a,n)=>'<option value="'+n+'">'+esc(a.name)+' — '+esc(level(a.level))+'</option>').join('')+'<option value="-2">Laisser libre</option></select>'+(alternatives[i].length?alternatives[i].map(a=>'<p>'+esc(a.note||'Alternative de progression')+' · <a target="_blank" rel="noopener" href="'+safeUrl(a.source)+'">Source</a></p>').join(''):'<p>Pas de remplacement documenté.</p>')+'</div>').join('')+'</div></details><button class="copy" type="button">▢ Copier la classe</button><p class="copy-status" role="status">'+esc(info)+'</p>':'<p class="note">Configuration non documentée pour ce mode.'+(isMP?' <a href="https://ssr.wzstats.gg/mw4/meta" target="_blank" rel="noopener">Consulter les configurations MW4 disponibles chez WZStats.</a>':'')+'</p>')+'</article>';
+ el.innerHTML='<article class="build"><h2><em>'+esc(x.name)+'</em> — '+(isMP&&!parts.length?'Fiche ': 'Classe ')+modeLabel+'</h2><div class="unlock">'+esc(x.build?.[2]||level(x.level))+'</div>'+(isMP&&buildSource?'<p class="note">'+(provenance.verifiedAttachments?'Classe concordante':'Classe indicative')+' · '+mpSources+' · Relevé '+esc(date(provenance.checkedDate||provenance.sources[0].checkedDate||provenance.sources[0].date))+'</p>':provenance?.observedBuild?'<p class="note">'+(provenance.sameAsBR?'Identique à notre classe BR, également observée en Résurgence.':'Variante observée en Résurgence.')+(buildSource?' · <a href="'+buildSource+'" target="_blank" rel="noopener">Source</a>':'')+'</p>':'')+(t?'<div class="tuning">'+chip(x)+esc(date(t.date))+' · '+esc(t.summary)+'</div>':'')+(isMP&&parts.some(p=>norm(p[0])==='apex')?'<p class="note">Apex : emplacement séparé, hors limite des 5 accessoires.</p>':'')+(parts.length?'<div class="partrows"></div><p class="note">'+esc(unlockSummary(provenance,parts))+'</p><details class="progress"><summary>Un accessoire encore verrouillé ?</summary><p class="note">Choisis une alternative de progression ou laisse la case libre. Les performances ne sont pas garanties équivalentes. Les niveaux des alternatives sont à vérifier en jeu.</p><div class="progress-options">'+parts.map(([slot,part],i)=>'<div class="progress-option"><label for="'+target+'-part-'+i+'">'+esc(slot)+' · '+esc(part)+'</label><select id="'+target+'-part-'+i+'" data-i="'+i+'"><option value="-1">Garder la méta</option>'+alternatives[i].map((a,n)=>'<option value="'+n+'">'+esc(a.name)+' — '+esc(level(a.level))+'</option>').join('')+'<option value="-2">Laisser libre</option></select>'+(alternatives[i].length?alternatives[i].map(a=>'<p>'+esc(a.note||'Alternative de progression')+' · <a target="_blank" rel="noopener" href="'+safeUrl(a.source)+'">Source</a></p>').join(''):'<p>Pas de remplacement documenté.</p>')+'</div>').join('')+'</div></details><button class="copy" type="button">▢ Copier la classe</button><p class="copy-status" role="status">'+esc(info)+'</p>':'<p class="note">Configuration non documentée pour ce mode.'+(isMP?' <a href="https://ssr.wzstats.gg/mw4/meta" target="_blank" rel="noopener">Consulter les configurations MW4 disponibles chez WZStats.</a>':'')+'</p>')+'</article>';
  if(!parts.length)return;
  const rows=el.querySelector('.partrows'),status=el.querySelector('.copy-status'),button=el.querySelector('.copy');
  function refresh(){rows.innerHTML=parts.map(row).join('');const modified=chosen.some(n=>n!==-1);button.textContent=modified?'▢ Copier la classe adaptée':'▢ Copier la classe';status.textContent=modified?'Classe de progression · non équivalente à la méta.':info;button.disabled=chosen.every(n=>n===-2)}
@@ -462,7 +462,7 @@ function renderFullClass(){
  const el=$('fullclass'),p=fullClassPresets[gameMode]?.[modes[activeMode].preset];
  if(!el)return;
  if(!p||!duo.length){el.innerHTML='';return}
- const secondary=isMP?catalog.find(x=>x.name==='Sang 9mm'&&x.build?.[3]?.length):duo[1];
+ const secondary=isMP?catalog.find(x=>x.name===(modes[activeMode].preset===2?'Sang 9mm':'Krait P68')&&x.build?.[3]?.length):duo[1];
  const guns=isMP?[selectedHome,secondary]:[duo[0],duo[1]];
  const label=isMP?'MULTI':gameMode==='resurgence'?'RÉSU':'BR';
  const tile=(title,item,cls='')=>'<div class="fc-slot '+cls+'"><span class="fc-label">'+esc(title)+'</span><strong>'+esc(item?.[0]||'À confirmer')+'</strong>'+(item?.[1]?'<small>'+esc(item[1])+'</small>':'')+'</div>';
@@ -482,7 +482,7 @@ function renderFullClass(){
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
  '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div></div>')+
- ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base ; les objectifs participent aussi à la progression. Le mode Spécialiste remplace les séries. Noms FR des atouts à confirmer si différents en jeu.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
+ ' <div class="fc-actions"><button type="button" class="copy fc-copy">▢ Copier la classe complète</button><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base sans Détermination, selon le patch officiel de lancement (+1 élimination par rapport au guide initial). Les objectifs participent aussi à la progression. Détermination réduit chaque seuil de 1. Spécialiste remplace les séries : atouts bonus à 2, 4 et 6 éliminations, bonus complet à 8. Apex : emplacement séparé, hors limite des 5 accessoires.':'Séries et amélioration : butin ou achat selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Déblocages COD-France</a> · Référence prioritaire MW4 ; niveaux absents complétés par Warzone Loadout. Déblocages non testés en jeu'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':isMP?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://ssr.wzstats.gg/fr/mw4/loadouts/full-loadouts">Classes WZStats Multi</a> · <a target="_blank" rel="noopener" href="https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes">Coût officiel des séries</a> · Équipements Multi recoupés le 21/12/2026.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div><p class="copy-status fc-copy-feedback" role="status"></p></article>';
  const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass();const first=el.querySelector('.fc-weapon-detail');if(first)first.open=true};
  el.querySelector('.fc-copy').onclick=async()=>{
  const lines=['WZ META FR · '+label+' · '+modes[activeMode].label,'Configuration de base (sans alternatives de progression)'];
