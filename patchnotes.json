@@ -3,6 +3,147 @@
   "verified": true,
   "entries": [
     {
+      "date": "2026-12-14",
+      "title": "Cronen Osprey",
+      "weapon": "Cronen Osprey",
+      "type": "balance",
+      "summary": "Portée de l'arme de base améliorée ; Apex Helix Mk.II affaibli.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Han 86",
+      "weapon": "Han 86",
+      "type": "buff",
+      "summary": "Multiplicateur de tête augmenté ; effet de l'Apex Skybreaker élargi.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "CSG-35",
+      "weapon": "CSG-35",
+      "type": "buff",
+      "summary": "Recul visuel et ressenti réduit ; Apex Crossfire amélioré.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Wz.55 Striga",
+      "weapon": "Wz.55 Striga",
+      "type": "buff",
+      "summary": "Dégâts minimaux augmentés ; portées de l'Apex Rampage améliorées.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "X-58 Nyx",
+      "weapon": "X-58 Nyx",
+      "type": "buff",
+      "summary": "Apex Void : dégâts maximaux augmentés.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Warlord",
+      "weapon": "Warlord",
+      "type": "buff",
+      "summary": "Portée intermédiaire et mobilité améliorées.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Rezi 12",
+      "weapon": "Rezi 12",
+      "type": "buff",
+      "summary": "Deux paliers de portée intermédiaire améliorés.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "JAK 12",
+      "weapon": "JAK 12",
+      "type": "balance",
+      "summary": "Arme de base affaiblie, Apex Barrage renforcé.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Finn LMG",
+      "weapon": "Finn LMG",
+      "type": "buff",
+      "summary": "Apex Adverse : portée et dégâts intermédiaires améliorés.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Mosin-Nagant",
+      "weapon": "Mosin-Nagant",
+      "type": "buff",
+      "summary": "Apex Harpoon : mobilité et vitesse du projectile améliorées.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "MAR-9",
+      "weapon": "MAR-9",
+      "type": "buff",
+      "summary": "Visée plus rapide ; Apex MAR-9E1 amélioré.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Spécialiste",
+      "type": "balance",
+      "summary": "Corrections des interactions avec le réapprovisionnement et l'attaque de mêlée.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Lunette hybride AR",
+      "type": "balance",
+      "summary": "Correction du grossissement et de la pénalité de vitesse de visée dans MW4.",
+      "mode": "Multijoueur",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "checkedDate": "2026-12-21",
+      "affectsMeta": true
+    },
+    {
       "date": "2026-12-07",
       "title": "Correctifs Warzone",
       "summary": "Ajustements audio pour mieux distinguer les déplacements adverses et alliés ; correctifs des plaques, des rachats en Résurgence et de la stabilité."
