@@ -194,7 +194,13 @@ body[data-page="patch"] .mode-art{display:none}
 .site-header .header-tools{display:flex;align-items:center;gap:2px}
 .site-header .header-tools .ey{white-space:nowrap;letter-spacing:.6px}
 .site-header .brandline{margin-top:-2px}
-.site-header .mode-art{height:clamp(65px,22vw,100px);flex:1 1 190px;width:190px;max-width:235px;min-width:0;background-size:contain;background-position:right center;mask-image:none;border-radius:0;background-image:url("patch-squad.svg?v=clean14")}
-body[data-game-mode="resurgence"] .site-header .mode-art{background-image:url("hero-resurgence-heli.svg?v=clean14")}
-body[data-game-mode="multiplayer"] .site-header .mode-art{background-image:url("hero-meta-squad.svg?v=clean14")}
+.site-header .mode-art{height:clamp(65px,22vw,100px);flex:1 1 190px;width:190px;max-width:235px;min-width:0;background-size:contain;background-position:right center;mask-image:none;border-radius:0;background-image:url("patch-squad.svg?v=tags15")}
+body[data-game-mode="resurgence"] .site-header .mode-art{background-image:url("hero-resurgence-heli.svg?v=tags15")}
+body[data-game-mode="multiplayer"] .site-header .mode-art{background-image:url("hero-meta-squad.svg?v=tags15")}
 @media(max-width:350px){.site-header .header-tools .ey{font-size:9px;letter-spacing:0}.site-header .header-tools{gap:0}.site-header .mode-art{height:67px}}
+
+/* Patch notes: same compact header, separate illustration and return action. */
+body[data-page="patch"] .site-header .mode-art{display:block;background-image:url("patch-desk.svg?v=15")}
+.site-header .return-icon{display:none}
+body[data-page="patch"] .site-header .return-icon{display:block}
+body[data-page="patch"] .site-header .patch-icon,body[data-page="patch"] .site-header .patch-shortcut::after{display:none}
