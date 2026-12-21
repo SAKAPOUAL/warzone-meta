@@ -6352,8 +6352,8 @@
           ],
           [
             "Accessoire canon",
-            "Poignée FSS Tac90",
-            "17 · M4"
+            "Poignée FSS Fireline",
+            "33"
           ],
           [
             "Poignée arrière",
@@ -6672,8 +6672,8 @@
         [
           [
             "Lunette",
-            "SZ Prima-4 point rouge",
-            "38 · HAN 86"
+            "SZ Micro D-3",
+            "5 · Han 86"
           ],
           [
             "Bouche",
@@ -6687,8 +6687,8 @@
           ],
           [
             "Crosse",
-            "Crosse EXP Exodus-338",
-            "5"
+            "Crosse Demo Bar-7",
+            "15"
           ],
           [
             "Laser",
@@ -6920,14 +6920,14 @@
             "5"
           ],
           [
-            "Poignée arrière",
-            "Poignée en bois SANG",
-            "3"
+            "Canon",
+            "Canon TT CP-9 mm",
+            "6"
           ],
           [
             "Gâchette",
-            "Gâchette SANG Insta-F",
-            "27"
+            "SANG Highmatch",
+            "9"
           ],
           [
             "Apex",
@@ -6948,13 +6948,8 @@
           ],
           [
             "Canon",
-            "XRK Greywolf 7,5\"",
-            "7"
-          ],
-          [
-            "Laser",
-            "GW MDL-2",
-            "3 · Krait P68"
+            "Bryson Snub 2\"",
+            "15"
           ],
           [
             "Barillet",
@@ -6962,14 +6957,14 @@
             "9"
           ],
           [
-            "Munitions",
-            "Munitions haute pression .357 Magnum",
-            "19"
+            "Poignée arrière",
+            "Poignée CP37",
+            "35"
           ],
           [
-            "Apex",
-            "Mojave Hors-la-loi",
-            "44"
+            "Gâchette",
+            "M357 légère",
+            "23"
           ]
         ]
       ]
@@ -6985,14 +6980,19 @@
             "checkedDate": "2026-12-19"
           },
           {
-            "url": "https://warzoneloadout.games/fr/mw4/attachments",
-            "checkedDate": "2026-12-19",
-            "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
+            "url": "https://juicyclan.com/meta-loadouts",
+            "checkedDate": "2026-12-21",
+            "notes": "Même configuration publiée, mais indépendance des sources non établie."
           },
           {
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
             "checkedDate": "2026-12-21",
-            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
+            "notes": "Configuration partiellement concordante, chargeur différent."
+          },
+          {
+            "url": "https://warzoneloadout.games/fr/mw4/attachments",
+            "checkedDate": "2026-12-19",
+            "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
           },
           {
             "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
@@ -7132,6 +7132,12 @@
           "total": 5,
           "fallback": [],
           "checkedDate": "2026-12-21"
+        },
+        "checkedDate": "2026-12-21",
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "indicative",
+          "note": "Recoupement publié mais indépendance non suffisamment établie ; configuration conservée."
         }
       },
       "Rezi 12": {
@@ -7144,14 +7150,14 @@
             "checkedDate": "2026-12-19"
           },
           {
+            "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
+            "checkedDate": "2026-12-21",
+            "notes": "Variante différente ; niveaux COD-France conservés pour les accessoires correspondants."
+          },
+          {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
             "checkedDate": "2026-12-19",
             "notes": "Catalogue des accessoires MW4 : nom, arme et niveau de déblocage indicatifs. Ne valide pas la configuration ni les niveaux en jeu."
-          },
-          {
-            "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
-            "checkedDate": "2026-12-21",
-            "notes": "Niveaux d’arme des accessoires correspondants uniquement ; configuration du site conservée."
           },
           {
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
@@ -7277,12 +7283,28 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "checkedDate": "2026-12-21",
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "indicative",
+          "note": "Aucun recoupement complet de la configuration sélectionnée."
         }
       },
       "Warlord": {
         "mode": "multiplayer",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "sources": [
+          {
+            "url": "https://mw4intel.app/compare?w=warlord",
+            "checkedDate": "2026-12-21",
+            "notes": "Les cinq accessoires et l’Apex concordent avec la classe CODMunity."
+          },
+          {
+            "url": "https://www.gamingbible.com/news/modern-warfare-4-best-multiplayer-weapon-builds-loadouts-872536-20261026",
+            "checkedDate": "2026-12-21",
+            "notes": "Recoupement indépendant des cinq accessoires standards ; ne confirme pas l’Apex."
+          },
           {
             "url": "https://codmunity.gg/fr/loadout/codmunity-warlord-mw4-versatile",
             "date": "2026-10-25",
@@ -7432,6 +7454,12 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "checkedDate": "2026-12-21",
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Cinq accessoires recoupés par trois publications ; Apex concordant sur deux, sans essai en jeu."
         }
       },
       "Axion": {
@@ -9084,19 +9112,29 @@
       },
       "Patriot XMR": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
-            "url": "https://ssr.wzstats.gg/best-loadouts/patriot-xmr-mw4",
-            "checkedDate": "2026-12-20",
-            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+            "url": "https://www.cod-france.com/classes/mw4-patriot-xmr/",
+            "checkedDate": "2026-12-21",
+            "notes": "Variante sélectionnée : cinq accessoires et niveaux."
           },
           {
-            "url": "https://www.cod-france.com/classes/mw4-patriot-xmr/",
+            "url": "https://wzlab.org/loadouts?game=MW4",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration Fireline concordante."
+          },
+          {
+            "url": "https://www.oghub.fr/en/game/call-of-duty/mw4/metas/patriot-xmr-mw4?mode=mw4",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration Fireline concordante."
+          },
+          {
+            "url": "https://ssr.wzstats.gg/best-loadouts/patriot-xmr-mw4",
             "checkedDate": "2026-12-20",
-            "notes": "Recoupement partiel : 4/5 accessoires."
+            "notes": "Ancienne variante ; conservée pour traçabilité, non utilisée dans la classe affichée."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -9111,7 +9149,7 @@
         ],
         "catalogUnlocks": {
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-20",
+          "checkedDate": "2026-12-21",
           "verifiedInGame": false,
           "attachments": [
             {
@@ -9127,21 +9165,6 @@
               "name": "Meiko 30CAL-SP",
               "unlockWeapon": "Patriot XMR",
               "level": 62,
-              "match": "libellé correspondant"
-            },
-            {
-              "slot": "Accessoire canon",
-              "accessory": "Poignée FSS Tac90",
-              "sourceName": "FSS TAC90 GRIP",
-              "sourceLevel": "7",
-              "sourceSpecificLevels": {
-                "WZStats": 7,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Poignée FSS Tac90",
-              "unlockWeapon": "M4",
-              "level": 17,
               "match": "libellé correspondant"
             },
             {
@@ -9246,16 +9269,14 @@
             },
             {
               "slot": "Accessoire canon",
-              "accessory": "Poignée FSS Tac90",
-              "level": 17,
-              "unlockWeapon": "M4",
-              "previousLevel": "17 · M4",
+              "accessory": "Poignée FSS Fireline",
+              "level": 33,
+              "unlockWeapon": "Patriot XMR",
               "sources": [
-                "https://www.cod-france.com/classes/mw4-m4/"
+                "https://www.cod-france.com/classes/mw4-patriot-xmr/"
               ],
               "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
+              "verifiedInGame": false
             }
           ]
         },
@@ -9264,6 +9285,43 @@
           "total": 5,
           "fallback": [],
           "checkedDate": "2026-12-21"
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Bouche",
+              "Meiko 30CAL-SP",
+              "62"
+            ],
+            [
+              "Accessoire canon",
+              "Poignée FSS Tac90",
+              "17 · M4"
+            ],
+            [
+              "Poignée arrière",
+              "Poignée Schlager Attack-7",
+              "28"
+            ],
+            [
+              "Crosse",
+              "Hanbit B56T-L9",
+              "22"
+            ],
+            [
+              "Laser",
+              "SA Laz-500",
+              "12"
+            ]
+          ],
+          "source": "https://ssr.wzstats.gg/best-loadouts/patriot-xmr-mw4",
+          "reason": "Variante remplacée par une configuration mieux recoupée."
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Variante concordante ; la variante Tac90 de WZStats reste différente."
         }
       },
       "CSG-35": {
@@ -10371,14 +10429,19 @@
       },
       "Oris 8.6": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
             "url": "https://www.cod-france.com/classes/mw4-oris-86/",
-            "checkedDate": "2026-12-20",
-            "notes": "Configuration MW4 multijoueur publiée par COD-France."
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration complète multijoueur, niveaux COD-France prioritaires."
+          },
+          {
+            "url": "https://wzstats.gg/best-loadouts/oris-86-mw4",
+            "checkedDate": "2026-12-21",
+            "notes": "Les cinq accessoires standards et l’Apex correspondent."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -10567,6 +10630,11 @@
           "total": 6,
           "fallback": [],
           "checkedDate": "2026-12-21"
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Configuration complète concordante entre les sources citées."
         }
       },
       "Finn LMG": {
@@ -10939,14 +11007,24 @@
       },
       "APOC-338": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
+            "url": "https://wzlab.org/loadouts?game=MW4",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration sélectionnée, cinq accessoires."
+          },
+          {
+            "url": "https://neuralboost.gg/blog/guides/mw4/loadouts",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration concordante ; variante distincte de WZStats."
+          },
+          {
             "url": "https://ssr.wzstats.gg/best-loadouts/apoc-338-mw4",
             "checkedDate": "2026-12-20",
-            "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+            "notes": "Ancienne variante ; conservée pour traçabilité, non utilisée dans la classe affichée."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -10971,24 +11049,9 @@
         ],
         "catalogUnlocks": {
           "source": "https://warzoneloadout.games/fr/mw4/attachments",
-          "checkedDate": "2026-12-20",
+          "checkedDate": "2026-12-21",
           "verifiedInGame": false,
           "attachments": [
-            {
-              "slot": "Lunette",
-              "accessory": "SZ Prima-4 point rouge",
-              "sourceName": "SZ PRIMA-4 DOT",
-              "sourceLevel": "45",
-              "sourceSpecificLevels": {
-                "WZStats": 45,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "SZ Prima-4 point rouge",
-              "unlockWeapon": "M4",
-              "level": 33,
-              "match": "libellé correspondant"
-            },
             {
               "slot": "Bouche",
               "accessory": "EXP 450 RTL",
@@ -11020,21 +11083,6 @@
               "match": "libellé correspondant"
             },
             {
-              "slot": "Crosse",
-              "accessory": "Crosse EXP Exodus-338",
-              "sourceName": "EXP EXODUS-338 STOCK",
-              "sourceLevel": "4",
-              "sourceSpecificLevels": {
-                "WZStats": 4,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Crosse EXP Exodus-338",
-              "unlockWeapon": "APOC-338",
-              "level": 5,
-              "match": "libellé correspondant"
-            },
-            {
               "slot": "Laser",
               "accessory": "SZ Gen.6 PEQ",
               "sourceName": "SZ GEN.6 PEQ",
@@ -11048,6 +11096,26 @@
               "unlockWeapon": "M4",
               "level": 2,
               "match": "libellé correspondant"
+            },
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Micro D-3",
+              "name": "SZ Micro D-3",
+              "level": 43,
+              "unlockWeapon": "M4",
+              "match": "libellé correspondant",
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
+            },
+            {
+              "slot": "Crosse",
+              "accessory": "Crosse Demo Bar-7",
+              "name": "Crosse Demo Bar-7",
+              "level": 15,
+              "unlockWeapon": "APOC-338",
+              "match": "libellé correspondant",
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
             }
           ]
         },
@@ -11056,19 +11124,6 @@
           "referencePriority": true,
           "verifiedInGame": false,
           "attachments": [
-            {
-              "slot": "Lunette",
-              "accessory": "SZ Prima-4 point rouge",
-              "level": 38,
-              "unlockWeapon": "HAN 86",
-              "previousLevel": "33 · M4",
-              "sources": [
-                "https://www.cod-france.com/classes/mw4-han-86/"
-              ],
-              "checkedDate": "2026-12-21",
-              "verifiedInGame": false,
-              "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
-            },
             {
               "slot": "Accessoire canon",
               "accessory": "Poignée Bruen Renegade",
@@ -11094,6 +11149,17 @@
               "checkedDate": "2026-12-21",
               "verifiedInGame": false,
               "note": "Niveau indiqué par COD-France sur l’accessoire de même nom, avec l'arme d’origine affichée. Compatibilité et déblocage partagé non revérifiés en jeu."
+            },
+            {
+              "slot": "Lunette",
+              "accessory": "SZ Micro D-3",
+              "level": 5,
+              "unlockWeapon": "Han 86",
+              "sources": [
+                "https://www.cod-france.com/classes/mw4-han-86/"
+              ],
+              "checkedDate": "2026-12-21",
+              "verifiedInGame": false
             }
           ]
         },
@@ -11112,15 +11178,52 @@
             },
             {
               "slot": "Crosse",
-              "accessory": "Crosse EXP Exodus-338",
-              "level": "5",
+              "accessory": "Crosse Demo Bar-7",
+              "level": "15",
               "source": "https://warzoneloadout.games/fr/mw4/attachments",
               "verifiedInGame": false,
               "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Lunette",
+              "SZ Prima-4 point rouge",
+              "38 · HAN 86"
+            ],
+            [
+              "Bouche",
+              "EXP 450 RTL",
+              "19"
+            ],
+            [
+              "Accessoire canon",
+              "Poignée Bruen Renegade",
+              "7"
+            ],
+            [
+              "Crosse",
+              "Crosse EXP Exodus-338",
+              "5"
+            ],
+            [
+              "Laser",
+              "SZ Gen.6 PEQ",
+              "2 · M4"
+            ]
+          ],
+          "source": "https://ssr.wzstats.gg/best-loadouts/apoc-338-mw4",
+          "reason": "Variante remplacée par une configuration mieux recoupée."
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Configuration complète concordante entre les sources citées."
         }
       },
       "Type 73": {
@@ -11303,14 +11406,24 @@
       },
       "MAR-9": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
             "url": "https://www.cod-france.com/classes/mw4-mar-9/",
-            "checkedDate": "2026-12-20",
-            "notes": "Configuration MW4 multijoueur publiée par COD-France."
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration multijoueur et niveaux COD-France prioritaires."
+          },
+          {
+            "url": "https://dotesports.com/call-of-duty/guides/best-mar-9-loadout-mw4",
+            "checkedDate": "2026-12-21",
+            "notes": "Recoupement des cinq accessoires."
+          },
+          {
+            "url": "https://www.dexerto.fr/wikis/modern-warfare-4/meilleure-classe-mar-9-modern-warfare-4/",
+            "checkedDate": "2026-12-21",
+            "notes": "Recoupement de la configuration."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -11472,11 +11585,16 @@
           "total": 5,
           "fallback": [],
           "checkedDate": "2026-12-21"
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Configuration complète concordante entre les sources citées."
         }
       },
       "Cronen Squall": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
+        "checkedDate": "2026-12-21",
         "verifiedAttachments": false,
         "verifiedUnlockLevels": false,
         "sources": [
@@ -11484,6 +11602,16 @@
             "url": "https://ssr.wzstats.gg/best-loadouts/cronen-squall-mw4",
             "checkedDate": "2026-12-20",
             "notes": "Configuration de la section Modern Warfare 4 Multiplayer."
+          },
+          {
+            "url": "https://neuralboost.gg/blog/guides/mw4/loadouts/cronen-squall",
+            "checkedDate": "2026-12-21",
+            "notes": "Autre variante ; ne confirme pas la configuration actuellement affichée."
+          },
+          {
+            "url": "https://wzlab.org/loadouts?game=MW4",
+            "checkedDate": "2026-12-21",
+            "notes": "Autre variante publiée ; niveaux de déblocage de cette alternative à compléter."
           },
           {
             "url": "https://warzoneloadout.games/fr/mw4/attachments",
@@ -11653,6 +11781,11 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "indicative",
+          "note": "Configuration actuelle non recoupée ; l’autre variante n’est pas encore retenue faute de déblocages documentés selon les sources prioritaires."
         }
       },
       "Signal 50": {
@@ -12072,10 +12205,20 @@
       },
       ".50 GS": {
         "mode": "multiplayer",
-        "checkedDate": "2026-12-20",
-        "verifiedAttachments": false,
+        "checkedDate": "2026-12-21",
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
+          {
+            "url": "https://metka.gg/en/weapons/mw4/50-gs/",
+            "checkedDate": "2026-12-21",
+            "notes": "Recoupement complet des cinq accessoires ; variante publiée avec une légère différence orthographique."
+          },
+          {
+            "url": "https://codmunity.gg/fr/creators/meta/mw4/50-gs",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration concordante."
+          },
           {
             "url": "https://ssr.wzstats.gg/best-loadouts/50-gs-mw4",
             "checkedDate": "2026-12-20",
@@ -12220,18 +12363,38 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Configuration complète concordante entre les sources citées."
         }
       },
       "Sang 9mm": {
         "mode": "multiplayer",
         "checkedDate": "2026-12-21",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
+            "url": "https://wzstats.gg/best-loadouts/sang-9mm-mw4",
+            "checkedDate": "2026-12-21",
+            "notes": "Les cinq accessoires et l’Apex de la variante sélectionnée."
+          },
+          {
+            "url": "https://codmunity.gg/profile/GlizzyGobbler69",
+            "checkedDate": "2026-12-21",
+            "notes": "Variante complète publiée par le créateur Beans."
+          },
+          {
+            "url": "https://wzlab.org/loadouts?game=MW4",
+            "checkedDate": "2026-12-21",
+            "notes": "Recoupement des cinq accessoires standards."
+          },
+          {
             "url": "https://codmunity.gg/fr/loadout/codmunity-sang-9mm-mw4-versatile",
             "checkedDate": "2026-12-21",
-            "notes": "La variante CODMunity conserve les cinq éléments déjà publiés (Apex inclus) et complète le cinquième emplacement standard ; concorde avec TrevisxN du 03/12. Recoupement indépendant complet encore en attente."
+            "notes": "Ancienne variante ; conservée pour traçabilité, non utilisée dans la classe affichée."
           },
           {
             "url": "https://codmunity.gg/loadout/trevisxn-sang-9mm-mw4-versatile",
@@ -12305,21 +12468,6 @@
               "match": "libellé correspondant"
             },
             {
-              "slot": "Poignée arrière",
-              "accessory": "Poignée en bois SANG",
-              "sourceName": "Poignée en bois SANG",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Poignée en bois SANG",
-              "unlockWeapon": "SANG 9mm",
-              "level": 3,
-              "match": "libellé correspondant"
-            },
-            {
               "slot": "Apex",
               "accessory": "Sang Brèche",
               "sourceName": "Sang Brèche",
@@ -12335,20 +12483,24 @@
               "match": "libellé correspondant"
             },
             {
-              "slot": "Gâchette",
-              "accessory": "Gâchette SANG Insta-F",
-              "sourceName": "Gâchette SANG Insta-F",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Gâchette SANG Insta-F",
+              "slot": "Canon",
+              "accessory": "Canon TT CP-9 mm",
+              "name": "Canon TT CP-9 mm",
+              "level": 6,
               "unlockWeapon": "Sang 9mm",
-              "level": 27,
               "match": "libellé correspondant",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments/sang-insta-f-trigger"
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "SANG Highmatch",
+              "name": "SANG Highmatch",
+              "level": 9,
+              "unlockWeapon": "Sang 9mm",
+              "match": "libellé correspondant",
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
             }
           ]
         },
@@ -12384,13 +12536,22 @@
               "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
             },
             {
-              "slot": "Poignée arrière",
-              "accessory": "Poignée en bois SANG",
-              "level": "3",
+              "slot": "Canon",
+              "accessory": "Canon TT CP-9 mm",
+              "level": "6",
               "source": "https://warzoneloadout.games/fr/mw4/attachments",
               "verifiedInGame": false,
               "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "SANG Highmatch",
+              "level": "9",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             },
             {
               "slot": "Apex",
@@ -12400,30 +12561,73 @@
               "verifiedInGame": false,
               "match": "libellé correspondant",
               "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            },
-            {
-              "slot": "Gâchette",
-              "accessory": "Gâchette SANG Insta-F",
-              "level": "27",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments/sang-insta-f-trigger",
-              "verifiedInGame": false,
-              "match": "libellé correspondant",
-              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Bouche",
+              "Expedite Drill L4",
+              "23"
+            ],
+            [
+              "Lunette",
+              "Z-Dot 9",
+              "12 · Kastov 762"
+            ],
+            [
+              "Chargeur",
+              "Chargeur de 17 cartouches",
+              "5"
+            ],
+            [
+              "Poignée arrière",
+              "Poignée en bois SANG",
+              "3"
+            ],
+            [
+              "Gâchette",
+              "Gâchette SANG Insta-F",
+              "27"
+            ],
+            [
+              "Apex",
+              "Sang Brèche",
+              "38"
+            ]
+          ],
+          "source": "https://codmunity.gg/fr/loadout/codmunity-sang-9mm-mw4-versatile",
+          "reason": "Variante remplacée par une configuration mieux recoupée."
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Configuration complète concordante entre les sources citées."
         }
       },
       "Mojave .357": {
         "mode": "multiplayer",
         "checkedDate": "2026-12-21",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "verifiedUnlockLevels": false,
         "sources": [
           {
+            "url": "https://wzstats.gg/best-loadouts/mojave-357-mw4",
+            "checkedDate": "2026-12-21",
+            "notes": "Configuration standard à cinq accessoires."
+          },
+          {
+            "url": "https://codmunity.gg/fr/loadout/codmunity-mojave-357-mw4-versatile",
+            "checkedDate": "2026-12-21",
+            "notes": "Les cinq accessoires de la variante standard correspondent."
+          },
+          {
             "url": "https://codmunity.gg/fr/loadout/codmunity-mojave-357-mw4-apex-attachment",
             "checkedDate": "2026-12-21",
-            "notes": "Version Apex CODMunity : conserve les quatre éléments publiés et complète les deux emplacements standards ; Sweatschool recense cette même variante, sans établir de recoupement indépendant complet. Classe alternative, non promue au tier supérieur."
+            "notes": "Ancienne variante ; conservée pour traçabilité, non utilisée dans la classe affichée."
           },
           {
             "url": "https://sweatschool.app/mw4/loadouts/mojave-357-multiplayer/",
@@ -12472,51 +12676,6 @@
               "match": "libellé correspondant"
             },
             {
-              "slot": "Canon",
-              "accessory": "XRK Greywolf 7,5\"",
-              "sourceName": "XRK Greywolf 7,5\"",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "XRK Greywolf 7,5\"",
-              "unlockWeapon": "Mojave .357",
-              "level": 7,
-              "match": "libellé correspondant"
-            },
-            {
-              "slot": "Laser",
-              "accessory": "GW MDL-2",
-              "sourceName": "GW MDL-2",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "GW MDL-2",
-              "unlockWeapon": "Krait P68",
-              "level": 3,
-              "match": "libellé correspondant"
-            },
-            {
-              "slot": "Apex",
-              "accessory": "Mojave Hors-la-loi",
-              "sourceName": "Mojave Hors-la-loi",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Mojave Hors-la-loi",
-              "unlockWeapon": "Mojave .357",
-              "level": 44,
-              "match": "libellé correspondant"
-            },
-            {
               "slot": "Barillet",
               "accessory": "Barillet rapide Mojave",
               "sourceName": "Barillet rapide Mojave",
@@ -12533,26 +12692,40 @@
               "source": "https://warzoneloadout.games/fr/mw4/attachments/mojave-speed-cylinder"
             },
             {
-              "slot": "Munitions",
-              "accessory": "Munitions haute pression .357 Magnum",
-              "sourceName": "Munitions haute pression .357 Magnum",
-              "sourceLevel": null,
-              "sourceSpecificLevels": {
-                "WZStats": null,
-                "CODFrance": null
-              },
-              "verifiedInGame": false,
-              "name": "Munitions haute pression .357 Magnum",
+              "slot": "Canon",
+              "accessory": "Bryson Snub 2\"",
+              "name": "Bryson Snub 2\"",
+              "level": 15,
               "unlockWeapon": "Mojave .357",
-              "level": 19,
               "match": "libellé correspondant",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments/357-magnum-overpressured"
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
+            },
+            {
+              "slot": "Poignée arrière",
+              "accessory": "Poignée CP37",
+              "name": "Poignée CP37",
+              "level": 35,
+              "unlockWeapon": "Mojave .357",
+              "match": "libellé correspondant",
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "M357 légère",
+              "name": "M357 légère",
+              "level": 23,
+              "unlockWeapon": "Mojave .357",
+              "match": "libellé correspondant",
+              "verifiedInGame": false,
+              "source": "https://warzoneloadout.games/fr/mw4/attachments"
             }
           ]
         },
         "unlockCoverage": {
           "codFrance": 0,
-          "total": 6,
+          "total": 5,
           "fallback": [
             {
               "slot": "Bouche",
@@ -12565,30 +12738,12 @@
             },
             {
               "slot": "Canon",
-              "accessory": "XRK Greywolf 7,5\"",
-              "level": "7",
+              "accessory": "Bryson Snub 2\"",
+              "level": "15",
               "source": "https://warzoneloadout.games/fr/mw4/attachments",
               "verifiedInGame": false,
               "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            },
-            {
-              "slot": "Laser",
-              "accessory": "GW MDL-2",
-              "level": "3 · Krait P68",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
-              "verifiedInGame": false,
-              "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
-            },
-            {
-              "slot": "Apex",
-              "accessory": "Mojave Hors-la-loi",
-              "level": "44",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments",
-              "verifiedInGame": false,
-              "match": "libellé correspondant",
-              "note": "Niveau antérieur conservé faute de valeur retrouvée dans COD-France."
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             },
             {
               "slot": "Barillet",
@@ -12600,16 +12755,67 @@
               "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             },
             {
-              "slot": "Munitions",
-              "accessory": "Munitions haute pression .357 Magnum",
-              "level": "19",
-              "source": "https://warzoneloadout.games/fr/mw4/attachments/357-magnum-overpressured",
+              "slot": "Poignée arrière",
+              "accessory": "Poignée CP37",
+              "level": "35",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
+              "verifiedInGame": false,
+              "match": "libellé correspondant",
+              "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
+            },
+            {
+              "slot": "Gâchette",
+              "accessory": "M357 légère",
+              "level": "23",
+              "source": "https://warzoneloadout.games/fr/mw4/attachments",
               "verifiedInGame": false,
               "match": "libellé correspondant",
               "note": "Niveau du catalogue Warzone Loadout, faute de valeur retrouvée dans COD-France."
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "previousBuild": {
+          "checkedDate": "2026-12-21",
+          "attachments": [
+            [
+              "Bouche",
+              "Compensateur Matuzek H357-M",
+              "2"
+            ],
+            [
+              "Canon",
+              "XRK Greywolf 7,5\"",
+              "7"
+            ],
+            [
+              "Laser",
+              "GW MDL-2",
+              "3 · Krait P68"
+            ],
+            [
+              "Barillet",
+              "Barillet rapide Mojave",
+              "9"
+            ],
+            [
+              "Munitions",
+              "Munitions haute pression .357 Magnum",
+              "19"
+            ],
+            [
+              "Apex",
+              "Mojave Hors-la-loi",
+              "44"
+            ]
+          ],
+          "source": "https://codmunity.gg/fr/loadout/codmunity-mojave-357-mw4-apex-attachment",
+          "reason": "Variante remplacée par une configuration mieux recoupée."
+        },
+        "sourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "concordante",
+          "note": "Variante standard mieux recoupée, sans Apex ; l’ancienne variante Apex est conservée dans l’historique."
         }
       }
     },
