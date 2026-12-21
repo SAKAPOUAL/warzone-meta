@@ -10,8 +10,11 @@ window.addEventListener('pageshow',()=>{
 });
 $('refresh-page')?.addEventListener('click',()=>window.location.reload());
 let onPatchOpened=()=>{};
-function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(k==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);if(k==='patch')onPatchOpened();window.scrollTo(0,0)}
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
+const patchButton=document.querySelector('[data-go="patch"]');
+let patchUnread=false;
+function syncPatchShortcut(){if(!patchButton)return;const back=document.body.dataset.page==='patch';const label=back?'Retour au mode de jeu':patchUnread?'Consulter les Patch notes — nouvelles notes non lues':'Consulter les Patch notes';patchButton.toggleAttribute('data-unread',!back&&patchUnread);patchButton.setAttribute('aria-label',label);patchButton.title=label}
+function show(k){k=sections.includes(k)?k:'meta';document.body.dataset.page=k;sections.forEach(s=>$(s).hidden=s!==k);document.querySelectorAll('[data-go]').forEach(b=>b.dataset.go===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('game-switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(k==='meta'&&b.dataset.game===(document.body.dataset.gameMode||'br'))));if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);if(k==='patch')onPatchOpened();syncPatchShortcut();window.scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go==='patch'&&document.body.dataset.page==='patch'?'meta':b.dataset.go)));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 try{
 const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
 if(!Array.isArray(br.groups)||!Array.isArray(br.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
@@ -26,8 +29,7 @@ const seenPatchKey='wz-patch-seen-v1';
 const patchKeys=[...new Set(patchFeed.map(e=>JSON.stringify([e.date||'',e.title||'',e.weapon||'',e.type||'',e.mode||'',e.summary||''])))];
 let readPatchKeys=new Set(patchKeys);
 try{const stored=JSON.parse(localStorage.getItem(seenPatchKey)||'null');if(Array.isArray(stored))readPatchKeys=new Set(stored);else localStorage.setItem(seenPatchKey,JSON.stringify(patchKeys))}catch{}
-const patchButton=document.querySelector('[data-go="patch"]');
-function updatePatchBadge(){const unread=patchKeys.some(k=>!readPatchKeys.has(k));if(!patchButton)return;patchButton.toggleAttribute('data-unread',unread);const label=unread?'Consulter les Patch notes — nouvelles notes non lues':'Consulter les Patch notes';patchButton.setAttribute('aria-label',label);patchButton.title=label}
+function updatePatchBadge(){patchUnread=patchKeys.some(k=>!readPatchKeys.has(k));syncPatchShortcut()}
 onPatchOpened=()=>{readPatchKeys=new Set([...readPatchKeys,...patchKeys]);try{localStorage.setItem(seenPatchKey,JSON.stringify([...readPatchKeys]))}catch{}updatePatchBadge()};
 if(document.body.dataset.page==='patch')onPatchOpened();else updatePatchBadge();
 window.addEventListener('storage',e=>{if(e.key!==seenPatchKey)return;try{const keys=JSON.parse(e.newValue||'null');if(Array.isArray(keys)){readPatchKeys=new Set(keys);updatePatchBadge()}}catch{}});
