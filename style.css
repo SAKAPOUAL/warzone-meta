@@ -501,3 +501,17 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
 .fc-weapon-tab[aria-pressed="false"] .fc-label{padding-left:0;padding-right:14px}
 .fc-weapon-tab:focus-visible{outline:2px solid white;outline-offset:1px}
 
+
+/* Afficher la classe et son classement ensemble au premier chargement. */
+.class-loading{display:none}
+#modecontent[aria-busy="true"]{min-height:100vh;min-height:100svh}
+#modecontent[aria-busy="true"] .class-loading{
+ display:block;grid-column:1/-1;align-self:start;padding:18px;border:1px solid var(--line);
+ border-radius:12px;color:var(--muted);background:#142833;font-size:14px
+}
+#modecontent[aria-busy="true"] :is(#duoarea,#rankpanel){display:none}
+.level-pending,.level-note a{color:var(--gold)}
+.level-note{font-size:12px;line-height:1.35;color:var(--muted);margin:5px 0 2px}
+.rank-empty{grid-column:1/-1;padding:12px 0}
+.rank-empty p{margin:0 0 8px}
+.rank-empty button{color:var(--ink);min-height:44px}
