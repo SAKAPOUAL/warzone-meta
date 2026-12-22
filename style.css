@@ -269,7 +269,7 @@ body[data-page="patch"] .site-header .mode-art{display:none}
 }
 @media(min-width:980px){
  main{padding:18px 24px 28px}
- .site-header{grid-template-columns:minmax(235px,auto) minmax(0,1fr) 44px;grid-template-rows:56px 145px;gap:14px 18px;margin-bottom:18px;padding:0}
+ .site-header{grid-template-columns:minmax(235px,auto) minmax(0,1fr) 44px;--header-row:56px;grid-template-rows:var(--header-row) 145px;gap:14px 18px;margin-bottom:18px;padding:0}
  .site-header .brand{font-size:29px;letter-spacing:-1px}
  .site-header .header-brand{grid-row:1;grid-column:1}
  .site-header .refresh-page{grid-row:1;grid-column:3;color:var(--gold)}
@@ -282,7 +282,7 @@ body[data-page="patch"] .site-header .mode-art{display:none}
  .mode-heading h1:before{content:"";display:inline-block;width:10px;height:.81em;background:var(--gold);transform:skew(-20deg);margin-right:16px}
  .mode-heading .mode-date{font-size:14px;margin:6px 0 0 29px}
  .site-header .mode-art{grid-row:2;grid-column:1/-1;width:40%;max-width:460px;margin-right:20px;height:145px;background-size:contain;z-index:1}
- body[data-page="patch"] .site-header{grid-template-rows:56px}
+ body[data-page="patch"] .site-header{grid-template-rows:var(--header-row)}
  #modecontent{display:grid;grid-template-columns:minmax(310px,.95fr) minmax(0,2fr);gap:18px;align-items:start}
  #duoarea{padding:14px;border:1px solid #526873;border-radius:13px;background:#13252f}
  #duoarea>.sectiontitle{margin:0 0 12px;font-size:22px}
@@ -314,7 +314,7 @@ body[data-page="patch"] .site-header .mode-art{display:none}
  footer{margin-top:24px}
 }
 @media(min-width:1300px){
- .site-header{grid-template-rows:64px 160px}
+ .site-header{--header-row:64px;grid-template-rows:var(--header-row) 160px}
  .site-header .brand{font-size:34px}
  .site-header .mode-art{height:160px}
  #modecontent{grid-template-columns:minmax(350px,.93fr) minmax(0,2fr);gap:20px}
@@ -341,14 +341,14 @@ body[data-page="patch"] .site-header .mode-art{display:none}
 
 /* Bandeau PC compact : priorité aux classes et aux classements. */
 @media(min-width:980px){
- body[data-page="meta"] .site-header{grid-template-rows:56px 90px;row-gap:10px;margin-bottom:14px}
+ body[data-page="meta"] .site-header{grid-template-rows:var(--header-row) 90px;row-gap:10px;margin-bottom:14px}
  body[data-page="meta"] .site-header .mode-heading{padding:9px 42% 9px 24px}
  body[data-page="meta"] .mode-heading h1{font-size:clamp(28px,2.8vw,38px)}
  body[data-page="meta"] .mode-heading .mode-date{font-size:12px;margin:3px 0 0 26px}
  body[data-page="meta"] .site-header .mode-art{height:86px;margin-right:20px}
 }
 @media(min-width:1300px){
- body[data-page="meta"] .site-header{grid-template-rows:64px 96px}
+ body[data-page="meta"] .site-header{grid-template-rows:var(--header-row) 96px}
  body[data-page="meta"] .site-header .mode-art{height:92px}
 }
 
@@ -450,7 +450,7 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
 /* V26 — garder la classe au-dessus de la navigation et des zones système. */
 @media(max-width:649px) and (orientation:portrait){
  body[data-page="meta"] .site-header{margin:0;padding:0;row-gap:0}
- body[data-page="meta"] .site-header .header-tools{display:none}
+ body[data-page] .site-header .header-tools{display:none}
  body[data-page="meta"] .site-header .mode-art{height:42px}
  body[data-page="meta"] .site-header .mode-heading{padding:0}
  body[data-page="meta"] .mode-heading .mode-date{margin-top:1px}
@@ -469,14 +469,14 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
  .fullclass-card h3,.fullclass-card h4{margin:4px 0 2px}
  .fc-actions{margin-top:1px}
  .fc-actions .fc-info summary{padding:3px 0}
- body[data-page="meta"] .site-header .mode-nav{padding-block:3px calc(3px + env(safe-area-inset-bottom,0px))}
- body[data-page="meta"] .site-header .mode-nav a{min-height:46px;gap:2px;padding:3px}
+ body[data-page] .site-header .mode-nav{padding-block:3px calc(3px + env(safe-area-inset-bottom,0px))}
+ body[data-page] .site-header .mode-nav a{min-height:46px;gap:2px;padding:3px}
 }
 @media(max-width:649px) and (orientation:portrait) and (max-height:765px){
  body[data-page="meta"] .site-header{grid-template-columns:auto 1fr 44px;gap:4px}
  body[data-page="meta"] .site-header .mode-heading{grid-column:2;grid-row:1;text-align:right}
  body[data-page="meta"] .site-header .mode-heading h1{font-size:16px}
- body[data-page="meta"] .site-header .brand{font-size:19px}
+ body[data-page] .site-header .brand{font-size:19px}
  body[data-page="meta"] .site-header .refresh-page{grid-column:3}
  body[data-page="meta"] .site-header .mode-art{display:none}
 }
