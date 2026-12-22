@@ -446,3 +446,37 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
  .fc-accessory-head .fc-primary-choice .fc-select{min-height:30px}
  .fc-accessory-head .fc-unlock{min-width:0}
 }
+
+/* V26 — garder la classe au-dessus de la navigation et des zones système. */
+@media(max-width:649px) and (orientation:portrait){
+ body[data-page="meta"] .site-header{margin:0;padding:0;row-gap:0}
+ body[data-page="meta"] .site-header .header-tools{display:none}
+ body[data-page="meta"] .site-header .mode-art{height:42px}
+ body[data-page="meta"] .site-header .mode-heading{padding:0}
+ body[data-page="meta"] .mode-heading .mode-date{margin-top:1px}
+ #duoarea>.sectiontitle{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+ #duotypes{margin-top:5px}
+ .fullclass-card{padding:7px;margin-top:5px}
+ .fc-weapon-tab{min-height:45px;padding:4px 6px}
+ .fc-accessories{margin-top:4px;padding-block:2px}
+ .fc-accessories .fc-parts,body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{
+   height:auto;min-height:130px;grid-auto-rows:minmax(21px,auto);align-content:stretch;overflow:visible
+ }
+ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{min-height:155px}
+ .fc-accessories .fc-part{grid-template-columns:66px minmax(0,1fr) 60px;padding:2px 0}
+ .fc-slot{padding:3px 4px;min-height:32px}
+ .fc-loot{margin-top:3px}
+ .fullclass-card h3,.fullclass-card h4{margin:4px 0 2px}
+ .fc-actions{margin-top:1px}
+ .fc-actions .fc-info summary{padding:3px 0}
+ body[data-page="meta"] .site-header .mode-nav{padding-block:3px calc(3px + env(safe-area-inset-bottom,0px))}
+ body[data-page="meta"] .site-header .mode-nav a{min-height:46px;gap:2px;padding:3px}
+}
+@media(max-width:649px) and (orientation:portrait) and (max-height:765px){
+ body[data-page="meta"] .site-header{grid-template-columns:auto 1fr 44px;gap:4px}
+ body[data-page="meta"] .site-header .mode-heading{grid-column:2;grid-row:1;text-align:right}
+ body[data-page="meta"] .site-header .mode-heading h1{font-size:16px}
+ body[data-page="meta"] .site-header .brand{font-size:19px}
+ body[data-page="meta"] .site-header .refresh-page{grid-column:3}
+ body[data-page="meta"] .site-header .mode-art{display:none}
+}
