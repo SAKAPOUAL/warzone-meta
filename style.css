@@ -338,6 +338,7 @@ body[data-page="patch"] .site-header .mode-art{display:none}
 }
 @media(max-width:360px){.fc-streaks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+
 /* Bandeau PC compact : priorité aux classes et aux classements. */
 @media(min-width:980px){
  body[data-page="meta"] .site-header{grid-template-rows:56px 90px;row-gap:10px;margin-bottom:14px}
@@ -349,4 +350,99 @@ body[data-page="patch"] .site-header .mode-art{display:none}
 @media(min-width:1300px){
  body[data-page="meta"] .site-header{grid-template-rows:64px 96px}
  body[data-page="meta"] .site-header .mode-art{height:92px}
+}
+
+
+/* V24 — classe compacte : cartes stables, une seule fiche d’accessoires. */
+.fc-weapon-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}
+.fc-weapon-tab{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:5px;min-width:0;min-height:64px;padding:8px;border:1px solid color-mix(in srgb,var(--weapon-accent) 60%,var(--line));border-radius:10px;background:#14232d;color:var(--ink);box-shadow:none}
+.fc-weapon-tab[aria-pressed=true]{border-color:var(--weapon-accent);background:linear-gradient(145deg,#203644,color-mix(in srgb,var(--weapon-accent) 15%,#14232d));box-shadow:inset 0 -3px var(--weapon-accent)}
+.fc-tab-text{min-width:0;display:block}
+.fc-weapon-tab .fc-label{display:block;color:var(--weapon-accent);font-size:10px;letter-spacing:0;margin:0 0 4px;line-height:1.15}
+.fc-weapon-tab .fc-weapon-name{font-size:16px;line-height:1.12;overflow-wrap:anywhere}
+.fc-weapon-tab .tier{flex:none;font-size:12px;padding:3px 4px;min-width:24px}
+.fc-accessories{margin-top:7px;border:1px solid #ffffff25;border-radius:10px;background:#0d192255;padding:6px 9px;min-width:0}
+.fc-accessory-head{display:flex;align-items:center;min-height:25px;margin-bottom:1px}
+.fc-accessory-head .fc-unlock{margin:0;font-size:12px;line-height:1.25}
+.fc-accessories .fc-parts{height:205px;overflow-y:auto;overscroll-behavior:contain;display:grid;grid-auto-rows:minmax(39px,auto);align-content:start;scrollbar-width:thin}
+.fc-accessories .fc-part{grid-template-columns:minmax(56px,.72fr) minmax(0,1.9fr) minmax(48px,.75fr);gap:5px;padding:5px 0;align-items:center}
+.fc-accessories .fc-part-slot{font-size:12px;line-height:1.2}
+.fc-accessories .fc-part strong{font-size:12px;line-height:1.2;font-weight:700;overflow-wrap:anywhere}
+.fc-accessories .fc-part small{font-size:12px;line-height:1.2;margin:0;text-align:right;overflow-wrap:anywhere}
+.fc-primary-choice{display:flex;align-items:center;gap:7px;margin-bottom:4px}
+.fc-primary-choice .fc-select-label{margin:0;flex:0 0 73px;font-size:12px}
+.fc-primary-choice .fc-select{margin:0;min-height:40px;padding:5px 7px;font-size:13px;min-width:0}
+.fc-primary-choice .fc-select:disabled{opacity:.55}
+.rank-dialog{width:min(560px,calc(100% - 24px));max-height:76dvh;overflow:auto;overscroll-behavior:contain;margin:auto;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);box-shadow:0 10px 40px #0008}
+.rank-dialog::backdrop{background:#07101980}
+.rank-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:5px}
+.rank-dialog-head span{font-size:13px;color:var(--muted);font-weight:700}
+.rank-dialog-close{font-size:23px;min-width:44px;min-height:44px;padding:0}
+.rank-dialog .rank-detail{margin:0}
+.rank-dialog .build{padding:10px;margin:0;border:0;background:#0d192255}
+.rank-dialog .partrows{gap:0;margin:8px 0}
+.rank-dialog .partrow{border:0;border-bottom:1px solid #ffffff19;border-radius:0;background:transparent;padding:5px 2px;grid-template-columns:minmax(75px,.8fr) minmax(0,2fr);gap:7px;font-size:12px}
+.rank-dialog .slot,.rank-dialog .level{font-size:12px}
+body:has(.rank-dialog[open]){overflow:hidden}
+@media(max-width:649px){.rank-dialog{margin:auto auto max(8px,env(safe-area-inset-bottom,0px));max-height:72dvh}}
+@media(min-width:980px){.fc-weapon-tab{flex-wrap:wrap;min-height:70px}.fc-weapon-tab .fc-tab-text{flex-basis:100%}.fc-weapon-tab .tier{margin-right:auto}}
+@media(max-width:350px){.fc-weapon-tab{padding:6px}.fc-weapon-tab .fc-weapon-name{font-size:14px}.fc-accessories{padding-inline:6px}.fc-accessories .fc-part{grid-template-columns:minmax(49px,.7fr) minmax(0,1.85fr) minmax(44px,.7fr)}}
+html{scrollbar-gutter:stable}
+body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
+
+/* V25 — noms compacts sur smartphone, noms exacts dans Infos et sources. */
+.fc-short-label{display:none}
+@media(max-width:649px){
+ .fc-accessories .fc-full-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .fc-short-label{display:inline}
+ .fullclass-card{margin:6px 0 10px;padding:8px}
+ .fc-heading{margin-bottom:5px}
+ .fc-heading h2{font-size:18px}
+ .fc-weapon-tabs{gap:5px}
+ .fc-weapon-tab{min-height:48px;padding:5px 7px}
+ .fc-weapon-tab .fc-label{margin-bottom:2px;font-size:10px}
+ .fc-weapon-tab .fc-weapon-name{font-size:15px}
+ .fc-accessories{margin-top:5px;padding:3px 6px}
+ .fc-accessory-head{min-height:21px;margin:0}
+ .fc-accessory-head .fc-unlock{font-size:12px}
+ .fc-accessories .fc-parts{height:150px;grid-auto-rows:minmax(29px,auto)}
+ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:180px}
+ .fc-accessories .fc-part{grid-template-columns:minmax(48px,.65fr) minmax(0,2.1fr) minmax(49px,.7fr);padding:3px 0;gap:4px}
+ .fc-accessories .fc-part strong,.fc-accessories .fc-part-slot,.fc-accessories .fc-part small{font-size:12px;line-height:1.13}
+ .fc-accessories .fc-part strong{text-transform:none}
+ .fc-primary-choice{margin-bottom:2px}
+ .fc-primary-choice .fc-select{min-height:32px;padding:3px 6px}
+ .fullclass-card h3{margin:5px 0 3px;font-size:12px;line-height:1.15}
+ .fullclass-card h4{margin:5px 0 3px;font-size:11px;line-height:1.15}
+ .fullclass-card .fc-grid{gap:4px}
+ .fc-slot{min-height:34px;padding:4px 5px}
+ .fc-slot .fc-label{font-size:10px;line-height:1.05;margin-bottom:2px}
+ .fc-slot strong{font-size:12px;line-height:1.12}
+ .fc-streaks .fc-slot strong{font-size:12px}
+ .fc-streaks .fc-slot small{margin-top:1px;font-size:10px}
+ .fc-loot{margin-top:5px}
+ .fc-actions{margin-top:3px}
+ .fc-info summary{min-height:24px;padding:4px 0;font-size:12px}
+ body[data-page="meta"] .site-header{padding-bottom:4px;margin-bottom:2px;row-gap:2px}
+ body[data-page="meta"] .site-header .mode-art{height:53px}
+ #duoarea>.sectiontitle{font-size:17px;margin:5px 0 5px}
+ #duotypes{gap:5px}
+ #duotypes button{min-height:44px;padding:4px 3px}
+ .rank-dialog .partrow{padding:4px 2px}
+}
+@media(max-width:365px){
+ .fc-accessories .fc-part{grid-template-columns:minmax(47px,.65fr) minmax(0,1.9fr) minmax(42px,.7fr)}
+ .fc-slot{padding:3px 4px}
+}
+/* Le sélecteur MULTI partage la ligne de déblocage, sans nouvelle rangée. */
+.fc-accessory-head:has(.fc-primary-choice){justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fc-accessory-head .fc-primary-choice{flex:1;min-width:120px;margin:0}
+.fc-accessory-head .fc-primary-choice .fc-select-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fc-accessory-head .fc-primary-choice .fc-select{flex:1;width:100%}
+@media(max-width:649px){
+ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:175px}
+ .fc-accessory-head:has(.fc-primary-choice){flex-wrap:nowrap;gap:5px;margin-bottom:2px}
+ .fc-accessory-head .fc-primary-choice{min-width:96px;max-width:48%}
+ .fc-accessory-head .fc-primary-choice .fc-select{min-height:30px}
+ .fc-accessory-head .fc-unlock{min-width:0}
 }
