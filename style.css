@@ -513,3 +513,16 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
 .rank-empty{grid-column:1/-1;padding:12px 0}
 .rank-empty p{margin:0 0 8px}
 .rank-empty button{color:var(--ink);min-height:44px}
+
+/* Déblocage de chaque arme, visible avant sélection */
+.fc-weapon-tabs .fc-weapon-tab{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;gap:4px;align-items:center}
+.fc-weapon-tabs .fc-weapon-tab .tier{margin:0}
+.weapon-unlock{display:block;color:#c1deef;font-size:12px;line-height:1.25;font-style:normal;font-weight:600;letter-spacing:0;text-transform:none;white-space:normal;overflow-wrap:anywhere}
+.fc-weapon-tab .weapon-unlock{grid-column:1/-1}
+.fc-weapon-tab[aria-pressed="true"] .weapon-unlock{color:#102532}
+.rankrow .weapon-unlock{margin-top:3px}
+.rank-dialog .unlock{color:#c1deef;font-weight:600;font-size:13px}
+.fc-accessory-head:empty{display:none}
+.fc-accessory-head .fc-primary-choice .fc-select-label{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}
+.fc-accessory-head:has(.fc-primary-choice) .fc-primary-choice{max-width:100%;display:flex;align-items:center;gap:6px}
+.fc-accessory-head .fc-primary-choice .fc-select{min-width:0}
