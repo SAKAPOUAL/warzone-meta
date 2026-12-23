@@ -1,3 +1,52 @@
+function wzGuard(){
+ const modes=['br','resurgence','multiplayer'],data=(m,k)=>k==='br'?m:m[k];
+ const str=v=>typeof v==='string'&&v.trim().length>0,day=v=>str(v)&&/^\d{4}-\d\d-\d\d$/.test(v)&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;
+ const official=u=>/^https:\/\/(www\.)?callofduty\.com\//.test(u);
+ const unique=a=>new Set(a).size===a.length;
+ const applies=(e,k)=>e.mode==='Tous'||(k==='multiplayer'?e.mode==='Multijoueur':e.mode==='Warzone'||e.mode===(k==='br'?'BR':'Résurgence'));
+ const valid=f=>{try{return !!f()}catch{return false}};
+ const patches=p=>valid(()=>p.entries.length&&unique(p.entries.map(e=>e.id))&&p.entries.every(e=>str(e.id)&&day(e.date)&&day(e.checkedDate)&&e.checkedDate>=e.date&&str(e.title)&&str(e.summary)&&official(e.source)&&modes.some(k=>applies(e,k))&&['buff','nerf','balance','weapon','meta','info'].includes(e.type)&&typeof e.affectsMeta==='boolean'&&(!['buff','nerf'].includes(e.type)||str(e.weapon))));
+ function mode(x,k){return valid(()=>{
+  const mp=k==='multiplayer',groups=x.groups,names=groups.flatMap(g=>g[3].map(a=>a[0])),built=x.builds.map(b=>b[0]);
+  const slot=a=>Array.isArray(a)&&str(a[0])&&a.every(str);
+  if(!day(x.rankingCheckedDate)||!unique(names)||!unique(built)||!unique(groups.map(g=>g[0]))||!Array.isArray(x.reviewedPatchIds)||!groups.every(([key,label,color,items])=>str(key)&&str(label)&&items.length&&items.every(([n,l,t])=>str(n)&&l&&str(t))))return false;
+  if(mp?(names.length<37||built.length<31||groups.length<9):(!['long','short','sniper'].every(key=>groups.find(g=>g[0]===key)?.[3].length===(key==='sniper'?3:5))||names.length!==13||built.length!==13))return false;
+  if(!x.builds.every(([n,key,unlock,parts])=>groups.find(g=>g[0]===key)?.[3].some(a=>a[0]===n)&&str(unlock)&&parts.length&&parts.filter(a=>a[0]!=='Apex').length<=5&&parts.every(([s,v,l])=>str(s)&&str(v)&&l!=null&&!/\d\s*\/\s*\d/.test(l))&&Array.isArray(x.buildSources[n].sources)&&x.buildSources[n].sources.length))return false;
+  if(!mp&&(!day(x.modeStats.checkedDate)||x.modeStats.metric!=='killShare'||x.modeStats.period!=='24 h'||!names.every(n=>{const v=x.modeStats.values[n];return Number.isFinite(v)&&v>=0&&v<=100})))return false;
+  const ps=x.profileSet;
+  return day(ps.checkedDate)&&official(ps.source)&&str(ps.note)&&ps.items.length===3&&ps.items.every((p,i)=>{
+   const label=(mp?['Polyvalent','Agressif','En retrait']:['Polyvalent','En retrait','Agressif'])[i];
+   return p.label===label&&str(p.description)&&str(p.sub)&&p.perks.length===3&&p.streaks.length===3&&[...p.perks,...p.streaks,p.tac,p.lethal,p.field,mp?p.melee:p.elite].every(slot)&&(mp?p.names.length&&unique([...p.names,p.secondary])&&[...p.names,p.secondary].every(n=>built.includes(n))&&names.includes(p.melee[0]):p.keys.length===2&&unique(p.keys)&&p.keys.every(key=>groups.some(g=>g[0]===key)))
+  })&&(x.alternatives||[]).every(a=>x.builds.find(b=>b[0]===a.weapon)?.[3].some(([s,v,l])=>a.slot===s&&a.replaces===v&&str(a.name)&&parseInt(a.level)<parseInt(l)&&!String(a.level).includes('·')));
+ })}
+ function pending(x,p,k){
+  return p.entries.filter(e=>e.affectsMeta&&applies(e,k)&&!x.reviewedPatchIds.includes(e.id)).sort((a,b)=>b.date.localeCompare(a.date));
+ }
+ function prepare(m,p,write=false){
+  if(!patches(p))throw Error('Journal de patch invalide');
+  for(const k of modes){
+   const x=data(m,k);
+   if(!mode(x,k))throw Error('Mode invalide '+k);
+   const missing=pending(x,p,k),first=missing[0];
+   const flag=first?{date:first.date,source:first.source,ids:missing.map(e=>e.id)}:undefined;
+   if(write){if(flag)x.pendingMetaPatch=flag;else delete x.pendingMetaPatch}
+   if(JSON.stringify(x.pendingMetaPatch)!==JSON.stringify(flag))throw Error('Alerte incohérente '+k);
+   let cod=0,fallback=0;
+   for(const [name,,,parts] of x.builds){
+    const c=x.buildSources[name].unlockCoverage;
+    if(c.total!==parts.length||c.codFrance+c.fallback.length!==parts.length)throw Error('Couverture '+name);
+    cod+=c.codFrance;fallback+=c.fallback.length;
+   }
+   const totals=m.unlockReference.coverage;
+   if(write)totals[k]={cod,fallback};
+   if(totals[k].cod!==cod||totals[k].fallback!==fallback)throw Error('Compteurs '+k);
+  }
+  return true;
+ }
+ return {modes,data,mode,patches,prepare,pending,applies};
+}
+if(typeof document==='undefined'&&typeof module!=='undefined')module.exports=wzGuard();
+else
 
 (async()=>{
 const $=id=>document.getElementById(id);
@@ -31,8 +80,36 @@ if(location.hash==='#meta'||location.hash==='#patch')history.replaceState(null,'
 if(initialRoute!=='patch')lastGame=initialRoute==='home'?'br':initialRoute;
 document.body.dataset.gameMode=lastGame;updateHead(initialRoute);show(initialRoute==='patch'?'patch':'meta');
 try{
-const [br,patch]=await Promise.all(['meta.json','patchnotes.json'].map(async p=>{const r=await fetch(new URL(p,base),{cache:'no-cache'});if(!r.ok)throw Error(p);return r.json()}));
-if(!Array.isArray(br.groups)||!Array.isArray(br.builds)||!Array.isArray(patch.entries))throw Error('Données invalides');
+const guard=wzGuard(),warnings=[];
+async function loadJSON(file){
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),6500);
+ try{
+  const res=await fetch(new URL(file,base),{cache:'no-cache',signal:ctrl.signal});
+  return res.ok?await res.json():null;
+ }catch{return null}finally{clearTimeout(timer)}
+}
+function saved(key){try{return JSON.parse(localStorage.getItem('wzm34:'+key))}catch{return null}}
+function remember(key,value){try{localStorage.setItem('wzm34:'+key,JSON.stringify(value))}catch{}}
+async function recover(file,valid,label){
+ const live=await loadJSON(file);
+ if(valid(live)){remember(file,live);return live}
+ let copy=saved(file);
+ if(!valid(copy))copy=await loadJSON('secours/'+file);
+ if(valid(copy)){warnings.push(label+' · sauvegarde affichée');return copy}
+ warnings.push(label+' · données indisponibles');
+ return null
+}
+const [metaResult,patchResult]=await Promise.all([
+ recover('meta.json',m=>guard.modes.every(k=>guard.mode(guard.data(m,k),k)),'Méta'),
+ recover('patchnotes.json',guard.patches,'Patch notes')
+]);
+const br=metaResult||{},patch=patchResult||{entries:[]};
+if(warnings.length){
+ const notice=document.createElement('p');notice.setAttribute('role','status');notice.className='error';
+ notice.textContent=warnings.join(' — ')+'. Actualise la page pour réessayer.';
+ document.querySelector('header').after(notice)
+}
+
 const colors={long:'#82bdd9',short:'#ef956d',sniper:'#d7bb83'};
 const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):d||'Non daté';
 const tier=x=>'<span class="tier '+(x==='S+'?'top':x==='S'?'good':'other')+'">'+esc(x)+'</span>';
@@ -41,475 +118,35 @@ const patchFeed=patch.entries.slice().sort((a,b)=>String(b.date).localeCompare(S
 const entries=patchFeed.filter(e=>['buff','nerf','balance','weapon','meta'].includes(String(e.type||'').toLowerCase())||e.affectsMeta===true);
 // Memorise only the published content, not crawl dates or source metadata.
 const seenPatchKey='wz-patch-seen-v1';
-const patchKeys=[...new Set(patchFeed.map(e=>JSON.stringify([e.date||'',e.title||'',e.weapon||'',e.type||'',e.mode||'',e.summary||''])))];
+const patchKeys=patchFeed.map(e=>e.id);
+function readKeys(keys){
+ const result=new Set(keys);
+ for(const key of keys)try{
+  const [day,title,weapon,type,mode]=JSON.parse(key);
+  const old=patchFeed.find(e=>e.date===day&&(e.weapon||e.title)===(weapon||title)&&(!mode||e.mode===mode));
+  if(old)result.add(old.id);
+ }catch{}
+ return result
+}
 let readPatchKeys=new Set(patchKeys);
-try{const stored=JSON.parse(localStorage.getItem(seenPatchKey)||'null');if(Array.isArray(stored))readPatchKeys=new Set(stored);else localStorage.setItem(seenPatchKey,JSON.stringify(patchKeys))}catch{}
+try{const stored=JSON.parse(localStorage.getItem(seenPatchKey)||'null');if(Array.isArray(stored))readPatchKeys=readKeys(stored);else if(patchResult&&!warnings.some(v=>v.startsWith('Patch notes')))localStorage.setItem(seenPatchKey,JSON.stringify(patchKeys))}catch{}
 function updatePatchBadge(){patchUnread=patchKeys.some(k=>!readPatchKeys.has(k));syncPatchShortcut()}
-onPatchOpened=()=>{readPatchKeys=new Set([...readPatchKeys,...patchKeys]);try{localStorage.setItem(seenPatchKey,JSON.stringify([...readPatchKeys]))}catch{}updatePatchBadge()};
+onPatchOpened=()=>{if(!patchResult)return;readPatchKeys=new Set([...readPatchKeys,...patchKeys]);try{localStorage.setItem(seenPatchKey,JSON.stringify([...readPatchKeys]))}catch{}updatePatchBadge()};
 if(document.body.dataset.page==='patch')onPatchOpened();else updatePatchBadge();
-window.addEventListener('storage',e=>{if(e.key!==seenPatchKey)return;try{const keys=JSON.parse(e.newValue||'null');if(Array.isArray(keys)){readPatchKeys=new Set(keys);updatePatchBadge()}}catch{}});
+window.addEventListener('storage',e=>{if(e.key!==seenPatchKey)return;try{const keys=JSON.parse(e.newValue||'null');if(Array.isArray(keys)){readPatchKeys=readKeys(keys);updatePatchBadge()}}catch{}});
 const source=typeof patch.source==='string'&&patch.source.startsWith('https://www.callofduty.com/')?patch.source:'https://www.callofduty.com/patchnotes';
 const safeUrl=url=>typeof url==='string'&&/^https:\/\//.test(url)?esc(url):'';
 const norm=v=>String(v??'').trim().toLowerCase();
-const patchApplies=(e,mode)=>{const m=norm(e.mode).normalize('NFD').replace(/[\u0300-\u036f]/g,'');return ['tous','all','tous les modes'].includes(m)||(mode==='multiplayer'?['multijoueur','multiplayer','mw4 multiplayer','mw4 multijoueur'].includes(m):['warzone','warzone mw4'].includes(m)||(mode==='br'?['br','battle royale'].includes(m):['resurgence','resu'].includes(m)))};
-const tuning=(x,mode)=>entries.find(e=>patchApplies(e,mode)&&norm(e.weapon)===norm(x.name)&&['buff','nerf'].includes(e.type));
+const patchApplies=guard.applies;
+const tuning=(x,mode)=>{
+ const recent=entries.filter(e=>patchApplies(e,mode)&&norm(e.weapon)===norm(x.name));
+ const latest=recent[0];
+ return latest&&['buff','nerf'].includes(latest.type)&&!recent.some(e=>e.date===latest.date&&e.type!==latest.type)?latest:null
+};
 const chip=(x,mode)=>{const e=tuning(x,mode);return e?'<span class="chip '+e.type+'" title="'+esc(e.mode)+' · '+esc(date(e.date))+'">'+(e.type==='buff'?'BUFF':'NERF')+'</span>':''};
 // Garder le style de duo et la catégorie d’arme sélectionnée lors du changement de mode.
 let preferredDuoMode=0;try{const saved=Number(localStorage.getItem('wz-playstyle'));if([0,1,2].includes(saved))preferredDuoMode=saved}catch{}
 
-const fullClassPresets={
-  "br": [
-    {
-      "perks": [
-        [
-          "Infirmier de terrain",
-          "Réanimation accélérée"
-        ],
-        [
-          "Pillard",
-          "Butin de ravitaillement"
-        ],
-        [
-          "Trempé",
-          "Armure complète en 2 plaques"
-        ]
-      ],
-      "tac": [
-        "Grenade fumigène"
-      ],
-      "lethal": [
-        "Grenade collante"
-      ],
-      "elite": [
-        "Art du terrain"
-      ],
-      "field": [
-        "Boîte d’armure"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone amélioré"
-        ],
-        [
-          "Bombardement"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Incognito",
-          "Détection réduite"
-        ],
-        [
-          "Habileté",
-          "Plaques et équipement plus rapides"
-        ],
-        [
-          "Survivant",
-          "Récupération et résistance"
-        ]
-      ],
-      "tac": [
-        "Grenade fumigène"
-      ],
-      "lethal": [
-        "Charge pénétrante"
-      ],
-      "elite": [
-        "Fantôme"
-      ],
-      "field": [
-        "Boîte multifonction"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone amélioré"
-        ],
-        [
-          "Bombardement"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Examinateur",
-          "Repérage après élimination"
-        ],
-        [
-          "Adaptation",
-          "Mobilité selon l’armure"
-        ],
-        [
-          "Régénération rapide",
-          "Santé après élimination ou plaque"
-        ]
-      ],
-      "tac": [
-        "Stimulant"
-      ],
-      "lethal": [
-        "Grenade collante"
-      ],
-      "elite": [
-        "Athlétisme"
-      ],
-      "field": [
-        "Boîte d’armure"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone de brouillage"
-        ],
-        [
-          "Bombardement"
-        ]
-      ]
-    }
-  ],
-  "resurgence": [
-    {
-      "perks": [
-        [
-          "Infirmier de terrain",
-          "Réanimation accélérée"
-        ],
-        [
-          "Habileté",
-          "Plaques plus rapides"
-        ],
-        [
-          "Frère d’armes",
-          "Rachat réduit · retour accéléré"
-        ]
-      ],
-      "tac": [
-        "Grenade fumigène"
-      ],
-      "lethal": [
-        "Grenade collante"
-      ],
-      "elite": [
-        "Art du terrain"
-      ],
-      "field": [
-        "Boîte d’armure"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone de brouillage"
-        ],
-        [
-          "Drone amélioré"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Incognito",
-          "Détection réduite"
-        ],
-        [
-          "Habileté",
-          "Plaques et équipement plus rapides"
-        ],
-        [
-          "Survivant",
-          "Récupération et résistance"
-        ]
-      ],
-      "tac": [
-        "Grenade fumigène"
-      ],
-      "lethal": [
-        "Charge pénétrante"
-      ],
-      "elite": [
-        "Fantôme"
-      ],
-      "field": [
-        "Boîte multifonction"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone amélioré"
-        ],
-        [
-          "Bombardement"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Examinateur",
-          "Repérage après élimination"
-        ],
-        [
-          "Adaptation",
-          "Mobilité selon l’armure"
-        ],
-        [
-          "Berserker",
-          "Maniement après élimination"
-        ]
-      ],
-      "tac": [
-        "Stimulant"
-      ],
-      "lethal": [
-        "Grenade collante"
-      ],
-      "elite": [
-        "Athlétisme"
-      ],
-      "field": [
-        "Boîte de munitions"
-      ],
-      "streaks": [
-        [
-          "Drone"
-        ],
-        [
-          "Drone de brouillage"
-        ],
-        [
-          "Bombardement"
-        ]
-      ]
-    }
-  ],
-  "multiplayer": [
-    {
-      "perks": [
-        [
-          "Fantôme",
-          "Niv. joueur 24 · discrétion"
-        ],
-        [
-          "Ninja",
-          "Niv. joueur 30 · pas silencieux"
-        ],
-        [
-          "Pillard",
-          "Niv. joueur 28 · munitions"
-        ]
-      ],
-      "tac": [
-        "Stimulant",
-        "Niv. joueur 47"
-      ],
-      "lethal": [
-        "Grenade collante",
-        "Niv. joueur 4"
-      ],
-      "field": [
-        "Radar portatif",
-        "Niv. joueur 4"
-      ],
-      "streaks": [
-        [
-          "Drone",
-          "5 élim. · niv. 4"
-        ],
-        [
-          "Drone de brouillage",
-          "7 élim. · niv. 31"
-        ],
-        [
-          "Wheelson",
-          "9 élim. · niv. 16"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Régénération rapide",
-          "Niv. joueur 4 · récupération"
-        ],
-        [
-          "Ruée sanglante",
-          "Niv. joueur 4 · sprint tactique"
-        ],
-        [
-          "Endurci au combat",
-          "Niv. joueur 12 · résistance tactique"
-        ]
-      ],
-      "tac": [
-        "Stimulant",
-        "Niv. joueur 47"
-      ],
-      "lethal": [
-        "Grenade collante",
-        "Niv. joueur 4"
-      ],
-      "field": [
-        "Boîte de munitions",
-        "Niv. joueur 6"
-      ],
-      "streaks": [
-        [
-          "Drone",
-          "5 élim. · niv. 4"
-        ],
-        [
-          "Drone de combat",
-          "7 élim. · niv. 26"
-        ],
-        [
-          "Wheelson",
-          "9 élim. · niv. 16"
-        ]
-      ]
-    },
-    {
-      "perks": [
-        [
-          "Fantôme",
-          "Niv. joueur 24 · discrétion"
-        ],
-        [
-          "Œil de lynx",
-          "Niv. joueur 40 · radar directionnel"
-        ],
-        [
-          "Sang-froid",
-          "Niv. joueur 36 · protection ciblage"
-        ]
-      ],
-      "tac": [
-        "Grenade fumigène",
-        "Niv. joueur 4"
-      ],
-      "lethal": [
-        "Grenade à fragmentation",
-        "Niv. joueur 4"
-      ],
-      "field": [
-        "Radar portatif",
-        "Niv. joueur 4"
-      ],
-      "streaks": [
-        [
-          "Drone",
-          "5 élim. · niv. 4"
-        ],
-        [
-          "Drone de brouillage",
-          "7 élim. · niv. 31"
-        ],
-        [
-          "Drone amélioré",
-          "11 élim. · niv. 40"
-        ]
-      ]
-    }
-  ]
-};
-const fullClassAudit={
-  "checkedDate": "2026-12-21",
-  "scope": "BR, Résurgence et Multijoueur standard ; hors modes classés et règles événementielles spécifiques.",
-  "verifiedInGame": false,
-  "profiles": [
-    {
-      "mode": "br",
-      "profile": "Polyvalent",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "br",
-      "profile": "En retrait",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "br",
-      "profile": "Agressif",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "resurgence",
-      "profile": "Polyvalent",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "resurgence",
-      "profile": "En retrait",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "resurgence",
-      "profile": "Agressif",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "multiplayer",
-      "profile": "Polyvalent",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "multiplayer",
-      "profile": "Agressif",
-      "valid": true,
-      "slots": 10
-    },
-    {
-      "mode": "multiplayer",
-      "profile": "En retrait",
-      "valid": true,
-      "slots": 10
-    }
-  ],
-  "checks": [
-    "Catégories des atouts",
-    "Équipements compatibles avec le mode",
-    "Atouts d’élite et butin en partie",
-    "Niveaux joueur MULTI",
-    "Seuils des séries MULTI après patch",
-    "Présence des classes d’armes"
-  ],
-  "sources": {
-    "multiplayer": [
-      "https://www.cod-france.com/meta/mw4/deblocages/",
-      "https://www.cod-france.com/meta/mw4/atouts/",
-      "https://www.callofduty.com/fr/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
-      "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
-      "https://mw4builds.com/mw4-killstreaks"
-    ],
-    "warzone": [
-      "https://www.cod-france.com/meta/warzone/atouts/",
-      "https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1",
-      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
-    ]
-  },
-  "note": "Les recommandations sont éditoriales et la disponibilité du butin dépend du mode et de la sélection. Les niveaux de joueur sont distingués des seuils de séries."
-};
 const wzGearSource='https://www.callofduty.com/fr/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1';
 const mpGearSource='https://www.callofduty.com/fr/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class';
 const wzGearPatch='https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes';
@@ -519,23 +156,21 @@ function renderMeta(meta, gameMode, modeInfo=''){
 const isMP=gameMode==='multiplayer';
 const tune=x=>tuning(x,gameMode);
 const catalog=meta.groups.flatMap(([key,label,_,items])=>items.map(([name,level,tier],i)=>({name,key,label,level,tier,rank:i+1,color:isMP?_:colors[key]||'#b4c4cf',build:meta.builds.find(b=>String(b[0]).toLowerCase()===String(name).toLowerCase())})));
-function modeStat(x){const v=meta.modeStats?.values?.[x.name];return typeof v==='number'?'<small style="color:var(--muted);font-weight:500;display:block">'+esc(v.toLocaleString('fr-FR',{maximumFractionDigits:1}))+' % des éliminations</small>':''}
+function modeStat(x){const v=meta.modeStats?.values?.[x.name];return typeof v==='number'?'<small style="color:var(--muted);font-weight:500;display:block">'+esc(v.toLocaleString('fr-FR',{maximumFractionDigits:1}))+' % des éliminations · 24 h · '+esc(date(meta.modeStats.checkedDate))+'</small>':''}
 const snapshots=(Array.isArray(meta.rankingHistory)?meta.rankingHistory:[]).filter(s=>s.groups&&s.date).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
 const latest=snapshots.at(-1),previous=snapshots.at(-2);
-const comparable=latest&&previous&&latest.scope===previous.scope&&latest.source&&previous.source&&latest.date!==previous.date&&meta.groups.every(([k,_,c,items])=>JSON.stringify(latest.groups[k]?.map(norm))===JSON.stringify(items.map(x=>norm(x[0]))));
+const publisher=url=>{try{return new URL(url).hostname.replace(/^(www|ssr)\./,'')}catch{return ''}};
+const comparable=latest&&previous&&latest.scope===previous.scope&&publisher(latest.source)&&publisher(latest.source)===publisher(previous.source)&&latest.date!==previous.date&&meta.groups.every(([k,_,c,items])=>JSON.stringify(latest.groups[k]?.map(norm))===JSON.stringify(items.map(x=>norm(x[0]))));
 function trend(x){if(!comparable)return '<span class="trend" title="Historique insuffisant">—</span>';let old=previous.groups[x.key]?.map(norm).indexOf(norm(x.name));if(old===undefined)return '<span class="trend">—</span>';if(old<0)return '<span class="trend up" title="Nouvelle entrée">•</span>';let delta=old+1-x.rank;return '<span class="trend '+(delta>0?'up':delta<0?'down':'')+'" title="'+(delta>0?'Monte de '+delta+' place(s)':delta<0?'Descend de '+(-delta)+' place(s)':'Stable')+'">'+(delta>0?'↑'+delta:delta<0?'↓'+(-delta):'＝')+'</span>'}
 $('ranktitle').textContent='Classement méta'+(isMP?' · '+catalog.length+' armes':'');
 $('duoarea').hidden=false;$('duoarea').querySelector('.sectiontitle').textContent='Choisis ton style de jeu';$('mpsearch').hidden=!isMP;$('ranklegend').hidden=isMP;
 if(isMP){const ready=catalog.filter(x=>x.build?.[3]?.length).length;const checked=catalog.filter(x=>meta.buildSources?.[x.name]?.verifiedAttachments).length;const retained=catalog.filter(x=>!meta.buildSources?.[x.name]?.verifiedAttachments&&meta.buildSources?.[x.name]?.selectedByPolicy).length;$('rankdate').innerHTML=ready+' classes · '+checked+' concordantes'+(retained?' · '+retained+' retenues':'')+' · '+catalog.length+' armes. Classement indicatif (S+ = Méta) : <a href="https://ssr.wzstats.gg/mw4/meta" target="_blank" rel="noopener">WZStats</a> / <a href="https://www.cod-france.com/meta/mw4/" target="_blank" rel="noopener">COD-France</a> · '+esc(date(meta.rankingCheckedDate))+'.'}else $('rankdate').textContent=(comparable?'Comparaison du '+date(previous.date)+' au '+date(latest.date)+' · ':'Historique en cours · ')+'Courte distance : mitraillettes. Tiers selon WZStats.'+(meta.modeStats?.checkedDate?' · Part des éliminations : GG Ranked, 24 h, '+date(meta.modeStats.checkedDate)+'.':'');
-const modes=isMP?[
- {label:'Polyvalent',sub:'Assaut',names:['Axion','Cronen Osprey'],preset:0,note:'Une classe équilibrée pour la plupart des cartes.'},
- {label:'Agressif',sub:'Rapproché',names:['ISO Nightshade','VEL 46'],preset:1,note:'Favorise la mobilité et les combats rapprochés.'},
- {label:'En retrait',sub:'Distance',names:['KG-7 Vulcan','Mosin-Nagant'],preset:2,note:'Privilégie la précision et la discrétion.'}
-]:[
- {label:'Polyvalent',sub:'Longue + courte',keys:['long','short'],preset:0,note:'Couvre les combats à longue et courte distance.'},
- {label:'Agressif',sub:'Courte + sniper',keys:['short','sniper'],preset:2,note:'La mitraillette en priorité, avec une arme de précision en complément.'},
- {label:'En retrait',sub:'Sniper + longue',keys:['sniper','long'],preset:1,note:'Privilégie les combats à distance et la survie.'}
-];
+const gear=meta.profileSet;
+const modes=[0,1,2].map(n=>{
+ const preset=isMP?n:[0,2,1][n],p=gear.items[preset];
+ return {...p,preset,sub:p.sub,note:p.description||''}
+});
+
 let activeMode=preferredDuoMode,duo=[],selectedHome=null,selectedMeta=null,filter='all',activeWeapon=0;
 function chooseDuo(){if(isMP){duo=modes[activeMode].names.map(n=>catalog.find(x=>norm(x.name)===norm(n)&&x.build?.[3]?.length)).filter(Boolean);selectedHome=duo[0]||null;return}duo=modes[activeMode].keys.map(k=>catalog.find(x=>x.key===k&&x.rank===1)).filter(Boolean);selectedHome=duo[0]||null}
 chooseDuo();
@@ -566,10 +201,10 @@ function renderBuild(target,x){
 }
 
 function renderFullClass(){
- const el=$('fullclass'),p=fullClassPresets[gameMode]?.[modes[activeMode].preset];
+ const el=$('fullclass'),p=modes[activeMode];
  if(!el)return;
  if(!p||!duo.length){el.innerHTML='';return}
- const secondary=isMP?catalog.find(x=>x.name===(modes[activeMode].preset===2?'Sang 9mm':'Krait P68')&&x.build?.[3]?.length):duo[1];
+ const secondary=isMP?catalog.find(x=>x.name===p.secondary&&x.build?.[3]?.length):duo[1];
  const guns=isMP?[selectedHome,secondary]:[duo[0],duo[1]];
  const label=isMP?'MULTI':gameMode==='resurgence'?'RÉSU':'BR';
  const tile=(title,item,cls='')=>'<div class="fc-slot '+cls+'"><span class="fc-label">'+esc(title)+'</span><strong>'+esc(item?.[0]||'À confirmer')+'</strong>'+((isMP&&title.startsWith('Série ')&&item?.[1])?'<small>'+esc(item[1].split(' · ')[0])+'</small>':'')+'</div>';
@@ -584,16 +219,16 @@ function renderFullClass(){
  const accessories=()=>'<div class="fc-accessory-head">'+
  (isMP&&duo.length>1?'<div class="fc-primary-choice"><label class="fc-select-label" for="fc-primary">Arme principale</label><select id="fc-primary" class="fc-select" '+(activeWeapon!==0?'disabled':'')+'>'+duo.map((g,j)=>'<option value="'+j+'"'+(g===selectedHome?' selected':'')+'>'+esc(g.name)+'</option>').join('')+'</select></div>':'')+'</div>'+
  (parts.length?'<div class="fc-parts">'+parts.map(partLine).join('')+'</div>':'<p class="fc-note">Accessoires non documentés pour ce mode.</p>');
- const src=isMP?mpGearSource:wzGearSource,patchSrc=isMP?mpGearPatch:wzGearPatch;
- const auditEntry=fullClassAudit.profiles.find(v=>v.mode===gameMode&&v.profile===modes[activeMode].label);
- const auditNote=auditEntry?.valid?'Catégories et disponibilité documentées le '+date(fullClassAudit.checkedDate)+' · recommandations non testées en jeu.':'';
- const progressionNote=isMP&&p.tac[0]==='Stimulant'?'Avant le niveau 47 : grenade flash (niveau 4).':!isMP&&p.perks[0][0]==='Infirmier de terrain'?'Profil orienté escouade. En solo, Chasseur est une alternative pour l’atout 1.':'';
+ const src=isMP?mpGearSource:wzGearSource,patchSrc=safeUrl(gear.source);
+
+ const auditNote='Équipements documentés le '+date(gear.checkedDate)+' · recommandations non testées en jeu.';
+ const progressionNote=p.tip||'';
  el.innerHTML='<article class="fullclass-card"><div class="fc-heading"><h2>Classe complète</h2><p>'+esc(label)+' · '+esc(modes[activeMode].label)+'</p></div>'+
  '<div class="fc-weapon-tabs" aria-label="Choisir une arme">'+guns.map(weapon).join('')+'</div><div id="fc-accessories" class="fc-accessories" aria-live="polite">'+accessories()+'</div>'+
  '<h3>Atouts</h3><div class="fc-grid fc-perks">'+p.perks.map((v,i)=>tile('Atout '+(i+1),v)).join('')+'</div>'+
- '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',['FSS Carbon Edge 1095','Niv. joueur 4'])+tile('Amélioration de combat',p.field):'')+'</div>'+
+ '<h3>Équipement</h3><div class="fc-grid">'+tile('Tactique',p.tac)+tile('Mortel',p.lethal)+(isMP?tile('Corps à corps',p.melee)+tile('Amélioration de combat',p.field):'')+'</div>'+
  (isMP?'<h3>Séries d’éliminations</h3><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Série '+(i+1),v)).join('')+'</div>':'<div class="fc-loot"><h3>À récupérer en partie</h3><div class="fc-grid">'+tile('Atout d’élite',p.elite)+tile('Amélioration de combat',p.field)+'</div><h4>Séries à privilégier</h4><div class="fc-grid fc-streaks">'+p.streaks.map((v,i)=>tile('Priorité '+(i+1),v)).join('')+'</div></div>')+
- ' <div class="fc-actions"><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+$('rankdate').innerHTML+'</p><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+guns.filter(Boolean).map(g=>'<p class="fc-note"><strong>'+esc(g.name)+'</strong> · '+attachmentStatus(meta.buildSources?.[g.name])+'</p>').join('')+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+(auditNote?'<p class="fc-note">'+esc(auditNote)+'</p>':'')+(progressionNote?'<p class="fc-note">'+esc(progressionNote)+'</p>':'')+guns.filter(g=>g?.build?.[3]?.length).map(g=>'<p class="fc-note"><strong>Accessoires · '+esc(g.name)+'</strong></p><ul class="fc-info-list">'+g.build[3].map(([slot,name])=>'<li>'+esc(slot)+' : '+esc(name)+'</li>').join('')+'</ul>').join('')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[['FSS Carbon Edge 1095','Niv. joueur 4']]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+(isMP?'Seuils de base sans Détermination, selon le patch officiel de lancement (+1 élimination par rapport au guide initial). Les objectifs participent aussi à la progression : les seuils sont des équivalents éliminations. Détermination réduit chaque seuil de 1. Spécialiste remplace les séries : atouts bonus à 2, 4 et 6 éliminations, bonus complet à 8. Apex : emplacement séparé, hors limite des 5 accessoires.':'Séries, amélioration et atout d’élite : à récupérer en partie, selon disponibilité. Un seul atout d’élite à la fois.')+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Niveaux joueur · COD-France</a>'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · Équipements BR recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station.':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a> · Équipements RÉSU recoupés le 21/12/2026 ; atout d’élite : 6 000 $ si disponible en station. Frère d’armes : avantages personnels conservés après élimination (patch du 2 décembre). M4, KG-7 Vulcan et Astaroth .57 : variantes observées sur GG Ranked, sans second recoupement complet.':isMP?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://ssr.wzstats.gg/fr/mw4/loadouts/full-loadouts">Classes WZStats Multi</a> · <a target="_blank" rel="noopener" href="https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes">Coût officiel des séries</a> · Équipements Multi recoupés le 21/12/2026 · <a target="_blank" rel="noopener" href="https://mw4builds.com/mw4-killstreaks">Recoupement des seuils</a>.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div></article>';
+ ' <div class="fc-actions"><details class="fc-info"><summary>Infos et sources</summary><p class="fc-note">'+$('rankdate').innerHTML+'</p><p class="fc-note">'+esc(modes[activeMode].note)+'</p>'+guns.filter(Boolean).map(g=>'<p class="fc-note"><strong>'+esc(g.name)+'</strong> · '+attachmentStatus(meta.buildSources?.[g.name])+'</p>').join('')+(modeInfo?'<p class="fc-note">'+esc(modeInfo)+'</p>':'')+(auditNote?'<p class="fc-note">'+esc(auditNote)+'</p>':'')+(progressionNote?'<p class="fc-note">'+esc(progressionNote)+'</p>':'')+guns.filter(g=>g?.build?.[3]?.length).map(g=>'<p class="fc-note"><strong>Accessoires · '+esc(g.name)+'</strong></p><ul class="fc-info-list">'+g.build[3].map(([slot,name])=>'<li>'+esc(slot)+' : '+esc(name)+'</li>').join('')+'</ul>').join('')+'<ul class="fc-info-list">'+[...p.perks,p.tac,p.lethal,p.field,...(isMP?[p.melee]:[]),...p.streaks].filter(v=>v?.[1]).map(v=>'<li><strong>'+esc(v[0])+'</strong> · '+esc(v[1])+'</li>').join('')+'</ul><p class="fc-note">'+esc(gear.note)+'</p><p class="fc-note">Recommandation WZ META FR · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/deblocages/">Niveaux joueur · COD-France</a>'+(gameMode==='br'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a>':gameMode==='resurgence'?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/warzone/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://wzstats.gg/fr/warzone/meta/resurgence/loadouts">Classes WZStats Résurgence</a>':isMP?' · <a target="_blank" rel="noopener" href="https://www.cod-france.com/meta/mw4/atouts/">Atouts COD-France</a> · <a target="_blank" rel="noopener" href="https://ssr.wzstats.gg/fr/mw4/loadouts/full-loadouts">Classes WZStats Multi</a> · <a target="_blank" rel="noopener" href="https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes">Coût officiel des séries</a> · <a target="_blank" rel="noopener" href="https://mw4builds.com/mw4-killstreaks">Recoupement des seuils</a>.':'')+' · <a target="_blank" rel="noopener" href="'+src+'">Équipements officiels</a> · <a target="_blank" rel="noopener" href="'+patchSrc+'">Patch officiel</a></p></details></div></article>';
  el.querySelectorAll('.fc-weapon-tab').forEach(button=>button.onclick=()=>{const i=Number(button.dataset.weapon);if(i===activeWeapon)return;activeWeapon=i;renderFullClass();el.querySelector('[data-weapon="'+i+'"]')?.focus({preventScroll:true})});
  const primary=el.querySelector('#fc-primary');if(primary)primary.onchange=()=>{selectedHome=duo[Number(primary.value)]||duo[0];renderFullClass();el.querySelector('#fc-primary')?.focus({preventScroll:true})};
 
@@ -660,7 +295,7 @@ function renderPatch(){
  }).join('');
  $('patchlist').innerHTML='<div class="pn-grid">'+(cards||'<article class="patchitem"><p>Aucun changement documenté pour cette sélection.</p></article>')+'</div><p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
 }
-renderPatch();
+if(patchResult)renderPatch();else $('patchlist').textContent='Les notes sont temporairement indisponibles.';
 let gameMode=lastGame;
 function currentMode(){return gameMode==='multiplayer'?br.multiplayer:gameMode==='resurgence'?br.resurgence:br}
 function selectGame(mode){
@@ -668,11 +303,11 @@ function selectGame(mode){
  try{localStorage.setItem('wz-game-mode',mode)}catch{}
  syncModeLinks();syncPatchShortcut();
  const d=currentMode(),available=Array.isArray(d?.groups)&&d.groups.length>0;
- $('modecontent').hidden=!available;$('modeempty').hidden=available;$('modeempty').textContent='Les données de ce mode seront affichées après vérification.';
+ $('modecontent').hidden=!available;$('modeempty').hidden=available;$('modeempty').textContent='Données temporairement indisponibles. Réessaie dans quelques instants.';
  const checked=d?.rankingCheckedDate||d?.reportedDate||'';
  $('mode-title').textContent=({br:'Battle Royale',resurgence:'Résurgence',multiplayer:'Multijoueur'})[mode];
  $('mode-date').textContent=checked?'Méta relevée le '+date(checked):'Date de relevé à confirmer';
- const newerPatch=entries.find(e=>e.affectsMeta===true&&patchApplies(e,mode)&&String(e.date)>checked);
+ const newerPatch=available?guard.pending(d,patch,mode)[0]:null;
  const pending=[d?.pendingMetaPatch?.date,newerPatch?.date].filter(Boolean).sort().at(-1);
  const modeInfo=pending?'Patch du '+date(pending)+' publié · méta post-patch en cours de vérification. Les classes restent indicatives.':mode==='multiplayer'?(available?'Multijoueur · Saison 1 Rechargée · classes distinctes du BR et de la Résurgence.':'Armurerie MW4 en cours de vérification.'):mode==='resurgence'?(available?'Classement Résurgence · '+(d.verified?'sources recoupées':'source WZStats · recoupement indépendant en attente')+'. Classes observées dans ce mode ; les variantes non recoupées sont signalées.':'Classement Résurgence en cours de vérification.'):'';
 

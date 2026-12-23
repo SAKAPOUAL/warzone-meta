@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportedDate": "2026-12-17",
   "verified": false,
-  "automaticUpdate": false,
+  "automaticUpdate": true,
   "groups": [
     [
       "long",
@@ -2616,6 +2616,11 @@
       "url": "https://www.cod-france.com/meta/warzone/",
       "checkedDate": "2026-12-21",
       "notes": "Classement vérifié le 21 décembre : concordance du tier A pour WZ.55 Striga et ordre des armes BR affichées, source commune Warzone (non séparée par mode)."
+    },
+    {
+      "url": "https://wzstats.gg/",
+      "checkedDate": "2026-12-23",
+      "notes": "Ordre par catégorie contrôlé sans changement. Courte distance limitée aux mitraillettes."
     }
   ],
   "unlockSources": [
@@ -2694,7 +2699,7 @@
       }
     }
   ],
-  "rankingCheckedDate": "2026-12-21",
+  "rankingCheckedDate": "2026-12-23",
   "alternatives": [
     {
       "weapon": "Axion",
@@ -2712,25 +2717,6 @@
         "previousLevel": "6",
         "unlockWeapon": "Axion",
         "level": 6,
-        "verifiedInGame": false
-      }
-    },
-    {
-      "weapon": "HAN 86",
-      "slot": "Lunette",
-      "replaces": "Locus PX3 incliné",
-      "name": "SZ Micro D-3",
-      "level": "43 · M4",
-      "source": "https://infil.app/loadouts/han-86/",
-      "checkedDate": "2026-12-19",
-      "note": "Classe multijoueur de progression ; performance Warzone non validée",
-      "verifiedUnlockLevel": false,
-      "catalogUnlock": {
-        "url": "https://warzoneloadout.games/fr/mw4/attachments",
-        "checkedDate": "2026-12-19",
-        "previousLevel": "5",
-        "unlockWeapon": "M4",
-        "level": 43,
         "verifiedInGame": false
       }
     },
@@ -2809,50 +2795,12 @@
         "level": 2,
         "verifiedInGame": false
       }
-    },
-    {
-      "weapon": "ISO Nightshade",
-      "slot": "Chargeur",
-      "replaces": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
-      "name": "Chargeur de 40 cartouches",
-      "level": "10 · Hyeon Burst",
-      "source": "https://infil.app/loadouts/iso-nightshade/",
-      "checkedDate": "2026-12-19",
-      "note": "Classe Warzone alternative documentée",
-      "verifiedUnlockLevel": false,
-      "catalogUnlock": {
-        "url": "https://warzoneloadout.games/fr/mw4/attachments",
-        "checkedDate": "2026-12-19",
-        "previousLevel": "10",
-        "unlockWeapon": "Hyeon Burst",
-        "level": 10,
-        "verifiedInGame": false
-      }
-    },
-    {
-      "weapon": "Mosin-Nagant",
-      "slot": "Lunette",
-      "replaces": "SCHLAGER X7",
-      "name": "Cronen R808",
-      "level": "70 · M4",
-      "source": "https://infil.app/loadouts/mosin-nagant/",
-      "checkedDate": "2026-12-19",
-      "note": "Classe multijoueur documentée ; performance Warzone non validée",
-      "verifiedUnlockLevel": false,
-      "catalogUnlock": {
-        "url": "https://warzoneloadout.games/fr/mw4/attachments",
-        "checkedDate": "2026-12-19",
-        "previousLevel": "9",
-        "unlockWeapon": "M4",
-        "level": 70,
-        "verifiedInGame": false
-      }
     }
   ],
   "resurgence": {
     "reportedDate": "2026-12-19",
     "verified": false,
-    "rankingCheckedDate": "2026-12-21",
+    "rankingCheckedDate": "2026-12-23",
     "groups": [
       [
         "long",
@@ -2961,6 +2909,11 @@
         "url": "https://wzstats.gg/warzone/meta/resurgence",
         "checkedDate": "2026-12-21",
         "notes": "Ordre et tiers des 13 armes inchangés ; courte distance filtrée aux mitraillettes, JAK 12 exclu."
+      },
+      {
+        "url": "https://wzstats.gg/warzone/meta/resurgence",
+        "checkedDate": "2026-12-23",
+        "notes": "Ordre par catégorie contrôlé sans changement. Courte distance limitée aux mitraillettes."
       }
     ],
     "builds": [
@@ -4259,6 +4212,11 @@
           "total": 5,
           "fallback": [],
           "checkedDate": "2026-12-21"
+        },
+        "lastObservation": {
+          "date": "2026-12-23",
+          "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/m4?slice=resurgence",
+          "status": "matches_single_source"
         }
       },
       "CSG-35": {
@@ -5471,6 +5429,11 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "lastObservation": {
+          "date": "2026-12-23",
+          "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kg-7-vulcan?slice=resurgence",
+          "status": "matches_single_source"
         }
       },
       "Astaroth .57": {
@@ -5619,6 +5582,11 @@
             }
           ],
           "checkedDate": "2026-12-21"
+        },
+        "lastObservation": {
+          "date": "2026-12-23",
+          "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/astaroth-57?slice=resurgence",
+          "status": "insufficient_sample"
         }
       }
     },
@@ -5652,19 +5620,19 @@
     ],
     "modeStats": {
       "source": "https://ggranked.com/games/call-of-duty-warzone/modes/resurgence/meta",
-      "checkedDate": "2026-12-22",
+      "checkedDate": "2026-12-23",
       "metric": "killShare",
       "period": "24 h",
       "values": {
-        "Axion": 39.7,
-        "CSG-35": 16.7,
-        "PPSh-41": 6.9,
-        "M4": 6,
-        "VEL 46": 4.6,
-        "WZ.55 Striga": 3.2,
-        "HAN 86": 2.5,
+        "Axion": 39.3,
+        "CSG-35": 17,
+        "PPSh-41": 7,
+        "M4": 5.8,
+        "VEL 46": 4.7,
+        "WZ.55 Striga": 3.1,
+        "HAN 86": 2.8,
         "ISO Nightshade": 2.6,
-        "Mosin-Nagant": 2.3,
+        "Mosin-Nagant": 2.4,
         "Cronen Osprey": 1.5,
         "Kastov 762": 1.5,
         "KG-7 Vulcan": 1.4,
@@ -5682,32 +5650,197 @@
         "checkedDate": "2026-12-19",
         "notes": "Source de référence provisoire des déblocages d'accessoires ; l'arme d'origine est affichée si différente. Les homonymes et chargeurs génériques d'une autre arme restent à confirmer."
       }
-    ]
+    ],
+    "profileSet": {
+      "checkedDate": "2026-12-21",
+      "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "items": [
+        {
+          "perks": [
+            [
+              "Infirmier de terrain",
+              "Réanimation accélérée"
+            ],
+            [
+              "Habileté",
+              "Plaques plus rapides"
+            ],
+            [
+              "Frère d’armes",
+              "Rachat réduit · retour accéléré"
+            ]
+          ],
+          "tac": [
+            "Grenade fumigène"
+          ],
+          "lethal": [
+            "Grenade collante"
+          ],
+          "elite": [
+            "Art du terrain"
+          ],
+          "field": [
+            "Boîte d’armure"
+          ],
+          "streaks": [
+            [
+              "Drone"
+            ],
+            [
+              "Drone de brouillage"
+            ],
+            [
+              "Drone amélioré"
+            ]
+          ],
+          "label": "Polyvalent",
+          "keys": [
+            "long",
+            "short"
+          ],
+          "tip": "Profil orienté escouade. En solo, Chasseur est une alternative pour l’atout 1.",
+          "description": "Couvre les combats à longue et courte distance.",
+          "sub": "Longue + courte"
+        },
+        {
+          "perks": [
+            [
+              "Incognito",
+              "Détection réduite"
+            ],
+            [
+              "Habileté",
+              "Plaques et équipement plus rapides"
+            ],
+            [
+              "Survivant",
+              "Récupération et résistance"
+            ]
+          ],
+          "tac": [
+            "Grenade fumigène"
+          ],
+          "lethal": [
+            "Charge pénétrante"
+          ],
+          "elite": [
+            "Fantôme"
+          ],
+          "field": [
+            "Boîte multifonction"
+          ],
+          "streaks": [
+            [
+              "Drone"
+            ],
+            [
+              "Drone amélioré"
+            ],
+            [
+              "Bombardement"
+            ]
+          ],
+          "label": "En retrait",
+          "keys": [
+            "sniper",
+            "long"
+          ],
+          "tip": "",
+          "description": "Privilégie les combats à distance et la survie.",
+          "sub": "Sniper + longue"
+        },
+        {
+          "perks": [
+            [
+              "Examinateur",
+              "Repérage après élimination"
+            ],
+            [
+              "Adaptation",
+              "Mobilité selon l’armure"
+            ],
+            [
+              "Berserker",
+              "Maniement après élimination"
+            ]
+          ],
+          "tac": [
+            "Stimulant"
+          ],
+          "lethal": [
+            "Grenade collante"
+          ],
+          "elite": [
+            "Athlétisme"
+          ],
+          "field": [
+            "Boîte de munitions"
+          ],
+          "streaks": [
+            [
+              "Drone"
+            ],
+            [
+              "Drone de brouillage"
+            ],
+            [
+              "Bombardement"
+            ]
+          ],
+          "label": "Agressif",
+          "keys": [
+            "short",
+            "sniper"
+          ],
+          "tip": "",
+          "description": "La mitraillette en priorité, avec une arme de précision en complément.",
+          "sub": "Courte + sniper"
+        }
+      ],
+      "note": "Séries, amélioration et atout d’élite à récupérer en partie selon disponibilité. Un seul atout d’élite à la fois. Frère d’armes conserve ses avantages personnels après élimination. M4 et KG-7 Vulcan restent indicatives. Les données récentes sont insuffisantes pour confirmer Astaroth .57."
+    },
+    "reviewedPatchIds": [
+      "2026-12-02|warzone|axion",
+      "2026-12-02|warzone|cronen osprey",
+      "2026-12-02|warzone|patriot xmr",
+      "2026-12-02|warzone|iso nightshade",
+      "2026-12-02|warzone|wz.55 striga",
+      "2026-12-02|warzone|ppsh-41",
+      "2026-12-02|warzone|csg-35",
+      "2026-12-02|warzone|vel 46",
+      "2026-12-02|warzone|astaroth .57",
+      "2026-12-02|warzone|kg-7 vulcan",
+      "2026-12-02|warzone|maniabilité des armes mw4",
+      "2026-12-02|warzone|chasseur et frère d’armes",
+      "2026-12-02|warzone|molotov et c4",
+      "2026-12-02|warzone|séries de warzone"
+    ],
+    "automaticUpdate": true
   },
   "modeStats": {
     "source": "https://ggranked.com/games/call-of-duty-warzone/modes/battle-royale/meta",
-    "checkedDate": "2026-12-22",
+    "checkedDate": "2026-12-23",
     "metric": "killShare",
     "period": "24 h",
     "values": {
-      "Axion": 44.8,
-      "CSG-35": 13.9,
-      "M4": 5.6,
-      "KG-7 Vulcan": 4.3,
-      "HAN 86": 3.2,
-      "PPSh-41": 5.9,
-      "WZ.55 Striga": 2.5,
-      "Mosin-Nagant": 2.7,
+      "Axion": 45.3,
+      "CSG-35": 14.1,
+      "M4": 5.8,
+      "KG-7 Vulcan": 4.2,
+      "HAN 86": 3,
+      "PPSh-41": 6,
+      "WZ.55 Striga": 2.4,
+      "Mosin-Nagant": 3.1,
       "Cronen Osprey": 2.1,
-      "ISO Nightshade": 1.4,
-      "VEL 46": 2.1,
-      "Kastov 762": 1.6,
-      "Astaroth .57": 0.6
+      "ISO Nightshade": 1.5,
+      "VEL 46": 1.9,
+      "Kastov 762": 1.4,
+      "Astaroth .57": 0.5
     }
   },
   "multiplayer": {
     "reportedDate": "2026-12-20",
-    "rankingCheckedDate": "2026-12-21",
+    "rankingCheckedDate": "2026-12-23",
     "verified": false,
     "scope": "MW4 Multiplayer",
     "groups": [
@@ -12874,6 +13007,11 @@
         "date": "2026-12-21",
         "checkedDate": "2026-12-21",
         "note": "Confirme le trio Axion / ISO Nightshade / Cronen Osprey ; les autres divergences existantes restent documentées."
+      },
+      {
+        "url": "https://ssr.wzstats.gg/mw4/meta",
+        "checkedDate": "2026-12-23",
+        "notes": "Ordre par catégorie contrôlé sans changement. Armurerie standard."
       }
     ],
     "unlockSources": [
@@ -12910,7 +13048,195 @@
       "names": "COD-France, libellé français Warzone Loadout en complément",
       "unlockLevels": "COD-France, puis Warzone Loadout ; fiche partenaire CODMunity si catalogue générique ambigu. Un seul niveau affiché.",
       "inGameVerified": false
-    }
+    },
+    "profileSet": {
+      "checkedDate": "2026-12-21",
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "items": [
+        {
+          "perks": [
+            [
+              "Fantôme",
+              "Niv. joueur 24 · discrétion"
+            ],
+            [
+              "Ninja",
+              "Niv. joueur 30 · pas silencieux"
+            ],
+            [
+              "Pillard",
+              "Niv. joueur 28 · munitions"
+            ]
+          ],
+          "tac": [
+            "Stimulant",
+            "Niv. joueur 47"
+          ],
+          "lethal": [
+            "Grenade collante",
+            "Niv. joueur 4"
+          ],
+          "field": [
+            "Radar portatif",
+            "Niv. joueur 4"
+          ],
+          "streaks": [
+            [
+              "Drone",
+              "5 élim. · niv. 4"
+            ],
+            [
+              "Drone de brouillage",
+              "7 élim. · niv. 31"
+            ],
+            [
+              "Wheelson",
+              "9 élim. · niv. 16"
+            ]
+          ],
+          "label": "Polyvalent",
+          "names": [
+            "Axion",
+            "Cronen Osprey"
+          ],
+          "secondary": "Krait P68",
+          "melee": [
+            "FSS Carbon Edge 1095",
+            "Niv. joueur 4"
+          ],
+          "tip": "Avant le niveau 47, privilégie la grenade flash (niveau 4).",
+          "description": "Une classe équilibrée pour la plupart des cartes.",
+          "sub": "Assaut"
+        },
+        {
+          "perks": [
+            [
+              "Régénération rapide",
+              "Niv. joueur 4 · récupération"
+            ],
+            [
+              "Ruée sanglante",
+              "Niv. joueur 4 · sprint tactique"
+            ],
+            [
+              "Endurci au combat",
+              "Niv. joueur 12 · résistance tactique"
+            ]
+          ],
+          "tac": [
+            "Stimulant",
+            "Niv. joueur 47"
+          ],
+          "lethal": [
+            "Grenade collante",
+            "Niv. joueur 4"
+          ],
+          "field": [
+            "Boîte de munitions",
+            "Niv. joueur 6"
+          ],
+          "streaks": [
+            [
+              "Drone",
+              "5 élim. · niv. 4"
+            ],
+            [
+              "Drone de combat",
+              "7 élim. · niv. 26"
+            ],
+            [
+              "Wheelson",
+              "9 élim. · niv. 16"
+            ]
+          ],
+          "label": "Agressif",
+          "names": [
+            "ISO Nightshade",
+            "VEL 46"
+          ],
+          "secondary": "Krait P68",
+          "melee": [
+            "FSS Carbon Edge 1095",
+            "Niv. joueur 4"
+          ],
+          "tip": "Avant le niveau 47, privilégie la grenade flash (niveau 4).",
+          "description": "Favorise la mobilité et les combats rapprochés.",
+          "sub": "Rapproché"
+        },
+        {
+          "perks": [
+            [
+              "Fantôme",
+              "Niv. joueur 24 · discrétion"
+            ],
+            [
+              "Œil de lynx",
+              "Niv. joueur 40 · radar directionnel"
+            ],
+            [
+              "Sang-froid",
+              "Niv. joueur 36 · protection ciblage"
+            ]
+          ],
+          "tac": [
+            "Grenade fumigène",
+            "Niv. joueur 4"
+          ],
+          "lethal": [
+            "Grenade à fragmentation",
+            "Niv. joueur 4"
+          ],
+          "field": [
+            "Radar portatif",
+            "Niv. joueur 4"
+          ],
+          "streaks": [
+            [
+              "Drone",
+              "5 élim. · niv. 4"
+            ],
+            [
+              "Drone de brouillage",
+              "7 élim. · niv. 31"
+            ],
+            [
+              "Drone amélioré",
+              "11 élim. · niv. 40"
+            ]
+          ],
+          "label": "En retrait",
+          "names": [
+            "KG-7 Vulcan",
+            "Mosin-Nagant"
+          ],
+          "secondary": "Sang 9mm",
+          "melee": [
+            "FSS Carbon Edge 1095",
+            "Niv. joueur 4"
+          ],
+          "tip": "",
+          "description": "Privilégie la précision et la discrétion.",
+          "sub": "Distance"
+        }
+      ],
+      "note": "Seuils de base sans Détermination. Les objectifs contribuent à la progression. Détermination réduit chaque seuil de 1. Spécialiste remplace les séries avec des atouts bonus à 2, 4 et 6 éliminations et le bonus complet à 8. Apex occupe un emplacement séparé."
+    },
+    "reviewedPatchIds": [
+      "2026-12-14|multijoueur|cronen osprey",
+      "2026-12-14|multijoueur|han 86",
+      "2026-12-14|multijoueur|csg-35",
+      "2026-12-14|multijoueur|wz.55 striga",
+      "2026-12-14|multijoueur|x-58 nyx",
+      "2026-12-14|multijoueur|warlord",
+      "2026-12-14|multijoueur|rezi 12",
+      "2026-12-14|multijoueur|jak 12",
+      "2026-12-14|multijoueur|finn lmg",
+      "2026-12-14|multijoueur|mosin-nagant",
+      "2026-12-14|multijoueur|mar-9",
+      "2026-12-14|multijoueur|spécialiste",
+      "2026-12-14|multijoueur|lunette hybride ar"
+    ],
+    "automaticUpdate": true
   },
   "unlockReference": {
     "name": "COD-France",
@@ -12920,7 +13246,7 @@
     "verifiedInGame": false,
     "conflictPolicy": "COD-France MW4 prioritaire sur COD-France Warzone ; valeurs divergentes conservées uniquement en provenance.",
     "coverage": {
-      "checkedDate": "2026-12-21",
+      "checkedDate": "2026-12-23",
       "br": {
         "cod": 65,
         "fallback": 0
@@ -12930,10 +13256,236 @@
         "fallback": 5
       },
       "multiplayer": {
-        "cod": 128,
-        "fallback": 34
+        "cod": 129,
+        "fallback": 31
       }
     },
     "fallbackPolicy": "Si aucune valeur COD-France n'est retrouvée, conserver le niveau du catalogue Warzone Loadout déjà documenté, avec provenance, sans créer de double niveau ni présenter la valeur comme vérifiée par COD-France."
-  }
+  },
+  "profileSet": {
+    "checkedDate": "2026-12-21",
+    "source": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+    "items": [
+      {
+        "perks": [
+          [
+            "Infirmier de terrain",
+            "Réanimation accélérée"
+          ],
+          [
+            "Pillard",
+            "Butin de ravitaillement"
+          ],
+          [
+            "Trempé",
+            "Armure complète en 2 plaques"
+          ]
+        ],
+        "tac": [
+          "Grenade fumigène"
+        ],
+        "lethal": [
+          "Grenade collante"
+        ],
+        "elite": [
+          "Art du terrain"
+        ],
+        "field": [
+          "Boîte d’armure"
+        ],
+        "streaks": [
+          [
+            "Drone"
+          ],
+          [
+            "Drone amélioré"
+          ],
+          [
+            "Bombardement"
+          ]
+        ],
+        "label": "Polyvalent",
+        "keys": [
+          "long",
+          "short"
+        ],
+        "tip": "Profil orienté escouade. En solo, Chasseur est une alternative pour l’atout 1.",
+        "description": "Couvre les combats à longue et courte distance.",
+        "sub": "Longue + courte"
+      },
+      {
+        "perks": [
+          [
+            "Incognito",
+            "Détection réduite"
+          ],
+          [
+            "Habileté",
+            "Plaques et équipement plus rapides"
+          ],
+          [
+            "Survivant",
+            "Récupération et résistance"
+          ]
+        ],
+        "tac": [
+          "Grenade fumigène"
+        ],
+        "lethal": [
+          "Charge pénétrante"
+        ],
+        "elite": [
+          "Fantôme"
+        ],
+        "field": [
+          "Boîte multifonction"
+        ],
+        "streaks": [
+          [
+            "Drone"
+          ],
+          [
+            "Drone amélioré"
+          ],
+          [
+            "Bombardement"
+          ]
+        ],
+        "label": "En retrait",
+        "keys": [
+          "sniper",
+          "long"
+        ],
+        "tip": "",
+        "description": "Privilégie les combats à distance et la survie.",
+        "sub": "Sniper + longue"
+      },
+      {
+        "perks": [
+          [
+            "Examinateur",
+            "Repérage après élimination"
+          ],
+          [
+            "Adaptation",
+            "Mobilité selon l’armure"
+          ],
+          [
+            "Régénération rapide",
+            "Santé après élimination ou plaque"
+          ]
+        ],
+        "tac": [
+          "Stimulant"
+        ],
+        "lethal": [
+          "Grenade collante"
+        ],
+        "elite": [
+          "Athlétisme"
+        ],
+        "field": [
+          "Boîte d’armure"
+        ],
+        "streaks": [
+          [
+            "Drone"
+          ],
+          [
+            "Drone de brouillage"
+          ],
+          [
+            "Bombardement"
+          ]
+        ],
+        "label": "Agressif",
+        "keys": [
+          "short",
+          "sniper"
+        ],
+        "tip": "",
+        "description": "La mitraillette en priorité, avec une arme de précision en complément.",
+        "sub": "Courte + sniper"
+      }
+    ],
+    "note": "Séries, amélioration et atout d’élite à récupérer en partie selon disponibilité. Un seul atout d’élite à la fois."
+  },
+  "reviewedPatchIds": [
+    "2026-12-02|warzone|axion",
+    "2026-12-02|warzone|cronen osprey",
+    "2026-12-02|warzone|patriot xmr",
+    "2026-12-02|warzone|iso nightshade",
+    "2026-12-02|warzone|wz.55 striga",
+    "2026-12-02|warzone|ppsh-41",
+    "2026-12-02|warzone|csg-35",
+    "2026-12-02|warzone|vel 46",
+    "2026-12-02|warzone|astaroth .57",
+    "2026-12-02|warzone|kg-7 vulcan",
+    "2026-12-02|warzone|maniabilité des armes mw4",
+    "2026-12-02|warzone|chasseur et frère d’armes",
+    "2026-12-02|warzone|molotov et c4",
+    "2026-12-02|warzone|séries de warzone"
+  ],
+  "alternativesArchived": [
+    {
+      "weapon": "HAN 86",
+      "slot": "Lunette",
+      "replaces": "Locus PX3 incliné",
+      "name": "SZ Micro D-3",
+      "level": "43 · M4",
+      "source": "https://infil.app/loadouts/han-86/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur de progression ; performance Warzone non validée",
+      "verifiedUnlockLevel": false,
+      "catalogUnlock": {
+        "url": "https://warzoneloadout.games/fr/mw4/attachments",
+        "checkedDate": "2026-12-19",
+        "previousLevel": "5",
+        "unlockWeapon": "M4",
+        "level": 43,
+        "verifiedInGame": false
+      },
+      "reason": "Progression sur une autre arme, accès anticipé non établi"
+    },
+    {
+      "weapon": "ISO Nightshade",
+      "slot": "Chargeur",
+      "replaces": "CHARGEUR À TAMBOUR DE 50 CARTOUCHES",
+      "name": "Chargeur de 40 cartouches",
+      "level": "10 · Hyeon Burst",
+      "source": "https://infil.app/loadouts/iso-nightshade/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe Warzone alternative documentée",
+      "verifiedUnlockLevel": false,
+      "catalogUnlock": {
+        "url": "https://warzoneloadout.games/fr/mw4/attachments",
+        "checkedDate": "2026-12-19",
+        "previousLevel": "10",
+        "unlockWeapon": "Hyeon Burst",
+        "level": 10,
+        "verifiedInGame": false
+      },
+      "reason": "Progression sur une autre arme, accès anticipé non établi"
+    },
+    {
+      "weapon": "Mosin-Nagant",
+      "slot": "Lunette",
+      "replaces": "SCHLAGER X7",
+      "name": "Cronen R808",
+      "level": "70 · M4",
+      "source": "https://infil.app/loadouts/mosin-nagant/",
+      "checkedDate": "2026-12-19",
+      "note": "Classe multijoueur documentée ; performance Warzone non validée",
+      "verifiedUnlockLevel": false,
+      "catalogUnlock": {
+        "url": "https://warzoneloadout.games/fr/mw4/attachments",
+        "checkedDate": "2026-12-19",
+        "previousLevel": "9",
+        "unlockWeapon": "M4",
+        "level": 70,
+        "verifiedInGame": false
+      },
+      "reason": "Progression sur une autre arme, accès anticipé non établi"
+    }
+  ]
 }
