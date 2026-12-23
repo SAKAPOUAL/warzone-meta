@@ -526,3 +526,33 @@ body[data-game-mode="multiplayer"] .fc-accessories .fc-parts{height:239px}
 .fc-accessory-head .fc-primary-choice .fc-select-label{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}
 .fc-accessory-head:has(.fc-primary-choice) .fc-primary-choice{max-width:100%;display:flex;align-items:center;gap:6px}
 .fc-accessory-head .fc-primary-choice .fc-select{min-width:0}
+
+/* Patch notes · synthèse par mode et par date */
+#patchfilters{display:block;margin:12px 0 0}
+.pn-modes,.pn-overview,.pn-grid{display:grid;gap:10px}
+.pn-modes{grid-template-columns:1.3fr 1fr 1fr;gap:5px;margin-bottom:10px}
+.pn-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pn-buff{--signal:#86e9b9;--tint:#17382f}
+.pn-nerf{--signal:#ffa49c;--tint:#42242a}
+.pn-other{--signal:var(--gold);--tint:#383429}
+#patchfilters .pn-card{min-width:0;display:flex;flex-direction:column;text-align:left;border-radius:13px;border:1px solid var(--signal);padding:13px;color:var(--ink);background:linear-gradient(145deg,var(--tint),#101d27 82%);overflow-wrap:anywhere}
+#patchfilters .pn-card[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--signal)}
+.pn-title,.pn-action,.pn-tag{color:var(--signal);font-weight:850}
+.pn-title{font-size:clamp(14px,2vw,18px);letter-spacing:-.3px;display:flex;gap:6px;align-items:center}
+.pn-title b{font-size:1.35em;line-height:1}
+.pn-date{color:#c1ced8;font-weight:600;font-size:12px;margin:10px 0 3px}
+.pn-names{font-size:14px;line-height:1.5;margin-bottom:8px}
+.pn-action{margin-top:auto;padding-top:8px;border-top:1px solid #ffffff26;width:100%;font-size:12px}
+#patchfilters .pn-card[aria-pressed=true] .pn-action{background:var(--signal);color:#10202a;padding:5px;border-radius:6px;text-align:center}
+.pn-bar,.pn-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.pn-bar{margin:8px 0;font-weight:800;font-size:14px}
+#patchfilters .pn-bar button{padding-inline:12px}
+#patchfilters button:focus-visible{outline:3px solid white;outline-offset:2px}
+#patchlist .patchitem{border-left:4px solid var(--signal,var(--gold));margin:0;min-width:0;overflow-wrap:anywhere;background:#14232e}
+.pn-meta{font-size:12px;font-weight:600;color:#c1ced8}
+.pn-tag{font-size:12px;letter-spacing:.5px;text-transform:uppercase;background:var(--tint);padding:4px 8px;border-radius:6px}
+#patchlist .patchitem h2{color:var(--signal);font-size:20px;margin:8px 0 3px;line-height:1.2}
+#patchlist .patchitem p{color:#dae4ec;line-height:1.45}
+@media(min-width:740px){.pn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pn-overview{gap:7px}#patchfilters .pn-card{padding:10px 8px}.pn-date{font-size:11px}.pn-names{font-size:13px}.pn-title{gap:3px}}
+@media(max-width:345px){.pn-title{font-size:12px}.pn-action{font-size:11px}}

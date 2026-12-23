@@ -626,12 +626,39 @@ $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.datas
 $('weapon-search').value='';$('weapon-search').oninput=isMP?()=>{selectedMeta=null;renderRank()}:null;
 renderHome();renderRank();
 }
-let patchFilter='all';
+let patchFilter='all',patchMode='all';
+const patchKinds={buff:['↑','Améliorées','Buff'],nerf:['↓','Affaiblies','Nerf']};
+const changeKind=e=>['buff','nerf'].includes(norm(e.type||''))?norm(e.type):'other';
 function renderPatch(){
- $('patchfilters').innerHTML=[['all','Tous'],['buff','Buffs'],['nerf','Nerfs']].map(([k,l])=>'<button data-patch="'+k+'" aria-pressed="'+(k===patchFilter)+'">'+l+'</button>').join('');
- $('patchfilters').querySelectorAll('button').forEach(b=>b.onclick=()=>{patchFilter=b.dataset.patch;renderPatch()});
- const shown=patchFeed.filter(e=>patchFilter==='all'||e.type===patchFilter);
- $('patchlist').innerHTML=(shown.length?shown.map(e=>'<article class="patchitem"><div class="patchtype '+(e.type==='buff'?'buff':e.type==='nerf'?'nerf':'')+'">'+esc(({buff:'Buff',nerf:'Nerf',balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||(e.affectsMeta?'Impact méta':'Information'))+' · '+esc(date(e.date))+(e.mode?' · '+esc(e.mode):'')+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(e.summary)+'</p>'+ (safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>').join(''):'<article class="patchitem"><p>Aucun changement d’équilibrage documenté dans cette catégorie.</p></article>')+'<p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
+ const feed=patchFeed.filter(e=>patchMode==='all'||patchApplies(e,patchMode)||(patchMode==='br'&&patchApplies(e,'resurgence')));
+ const shown=feed.filter(e=>patchFilter==='all'||changeKind(e)===patchFilter);
+ const modes=[['all','Tous les modes'],['br','Warzone'],['multiplayer','Multi']];
+ const overview=Object.entries(patchKinds).map(([key,[arrow,label]])=>{
+  const changes=feed.filter(e=>changeKind(e)===key);
+  const groups=new Map();
+  for(const e of changes){
+   const heading=[e.mode,date(e.date)].filter(Boolean).join(' · ');
+   if(!groups.has(heading))groups.set(heading,new Set());
+   groups.get(heading).add(e.weapon||e.title);
+  }
+  const lines=[...groups].slice(0,2).map(([heading,names])=>'<span class="pn-date">'+esc(heading)+'</span><span class="pn-names">'+esc([...names].join(' · '))+'</span>').join('');
+  return '<button type="button" class="pn-card pn-'+key+'" data-patch="'+key+'" aria-controls="patchlist" aria-pressed="'+(patchFilter===key)+'"><span class="pn-title"><b aria-hidden="true">'+arrow+'</b>'+label+'</span>'+(lines||'<span class="pn-names">Aucune arme signalée</span>')+(groups.size>2?'<span class="pn-date">Autres changements dans le détail</span>':'')+'<span class="pn-action">'+(patchFilter===key?'Retirer le filtre':'Voir les '+patchKinds[key][2].toLowerCase()+'s')+' ('+changes.length+')</span></button>';
+ }).join('');
+ const controls=$('patchfilters');
+ controls.innerHTML='<div class="pn-modes" role="group" aria-label="Mode de jeu">'+modes.map(([k,label])=>'<button type="button" data-pmode="'+k+'" aria-pressed="'+(patchMode===k)+'">'+label+'</button>').join('')+'</div><div class="pn-overview">'+overview+'</div><div class="pn-bar"><span role="status">'+shown.length+' '+(shown.length===1?'note':'notes')+' '+({all:'',buff:'· Buffs',nerf:'· Nerfs'})[patchFilter]+'</span><button type="button" data-patch="all" aria-pressed="'+(patchFilter==='all')+'">Toutes les notes</button></div>';
+ controls.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  const mode=b.dataset.pmode,key=b.dataset.patch;
+  if(mode){patchMode=mode;patchFilter='all'}else patchFilter=key===patchFilter?'all':key;
+  renderPatch();
+  controls.querySelector(mode?'[data-pmode="'+mode+'"]':'[data-patch="'+key+'"]').focus({preventScroll:true});
+ });
+ const cards=shown.map(e=>{
+  const kind=changeKind(e),info=patchKinds[kind];
+  const tag=info?info[0]+' '+info[2]:({balance:'Équilibrage',weapon:'Armes',meta:'Méta'})[e.type]||(e.affectsMeta?'Impact méta':'Information');
+  const weapon=e.weapon||e.title;
+  return '<article class="patchitem pn-'+kind+'"><div class="pn-meta"><span class="pn-tag">'+esc(tag)+'</span>'+esc([e.mode,date(e.date)].filter(Boolean).join(' · '))+'</div><h2>'+esc(weapon)+'</h2>'+(e.title&&weapon!==e.title?'<strong>'+esc(e.title)+'</strong>':'')+'<p>'+esc(e.summary)+'</p>'+(safeUrl(e.source)?'<a href="'+safeUrl(e.source)+'" target="_blank" rel="noopener">Notes officielles ↗</a>':'')+'</article>';
+ }).join('');
+ $('patchlist').innerHTML='<div class="pn-grid">'+(cards||'<article class="patchitem"><p>Aucun changement documenté pour cette sélection.</p></article>')+'</div><p><a href="'+esc(source)+'">Consulter les notes officielles →</a></p>';
 }
 renderPatch();
 let gameMode=lastGame;
