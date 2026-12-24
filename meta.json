@@ -4214,9 +4214,11 @@
           "checkedDate": "2026-12-21"
         },
         "lastObservation": {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/m4?slice=resurgence",
-          "status": "matches_single_source"
+          "status": "matches_single_source",
+          "comparisonUrl": "https://codmunity.gg/creators/meta/warzone/m4",
+          "notes": "La variante Warzone de WhosImmortal sur CODMunity partage quatre accessoires, mais remplace la crosse PF1 par une poignée FSS Tac90."
         }
       },
       "CSG-35": {
@@ -5431,9 +5433,11 @@
           "checkedDate": "2026-12-21"
         },
         "lastObservation": {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kg-7-vulcan?slice=resurgence",
-          "status": "matches_single_source"
+          "status": "matches_single_source",
+          "comparisonUrl": "https://codmunity.gg/loadout/asmo-kg-7-vulcan-warzone-2-sniper",
+          "notes": "La variante Warzone d’asmo utilise les munitions haute vitesse à la place du busc TT Type 40."
         }
       },
       "Astaroth .57": {
@@ -5584,9 +5588,11 @@
           "checkedDate": "2026-12-21"
         },
         "lastObservation": {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "url": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/astaroth-57?slice=resurgence",
-          "status": "insufficient_sample"
+          "status": "insufficient_sample",
+          "comparisonUrl": "https://codmunity.gg/creators/meta/warzone/astaroth-57",
+          "notes": "Échantillon insuffisant en Résurgence. Les variantes Warzone de CODMunity ne confirment pas la classe complète."
         }
       }
     },
@@ -7115,12 +7121,12 @@
     "buildSources": {
       "JAK 12": {
         "mode": "multiplayer",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "sources": [
           {
             "url": "https://codmunity.gg/fr/loadout/codmunity-jak-12-mw4-versatile",
             "date": "2026-12-02",
-            "checkedDate": "2026-12-19"
+            "checkedDate": "2026-12-24"
           },
           {
             "url": "https://juicyclan.com/meta-loadouts",
@@ -7129,7 +7135,7 @@
           },
           {
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
-            "checkedDate": "2026-12-21",
+            "checkedDate": "2026-12-24",
             "notes": "Variante du 19 décembre : chargeur 20 cartouches différent de la configuration majoritaire retenue."
           },
           {
@@ -7146,6 +7152,16 @@
             "url": "https://www.cod-france.com/classes/warzone-jak-12/",
             "checkedDate": "2026-12-21",
             "notes": "Référence de déblocage pour l’accessoire nommé ; ne remplace pas la configuration sélectionnée."
+          },
+          {
+            "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/jak-12",
+            "checkedDate": "2026-12-24",
+            "notes": "CODMunity et la première configuration observée sur GG Ranked en Multi concordent sur les cinq accessoires, tambour de 30 cartouches inclus. COD-France et WZStats proposent la variante à 20 cartouches."
+          },
+          {
+            "url": "https://wzstats.gg/fr/best-loadouts/jak-12-mw4",
+            "checkedDate": "2026-12-24",
+            "notes": "Variante Multi à 20 cartouches, quatre autres accessoires identiques."
           }
         ],
         "catalogUnlocks": {
@@ -7276,21 +7292,26 @@
           "fallback": [],
           "checkedDate": "2026-12-21"
         },
-        "checkedDate": "2026-12-21",
+        "checkedDate": "2026-12-24",
         "sourceReview": {
+          "checkedDate": "2026-12-24",
+          "result": "concordante",
+          "note": "CODMunity et la première configuration observée sur GG Ranked en Multi concordent sur les cinq accessoires, tambour de 30 cartouches inclus. COD-France et WZStats proposent la variante à 20 cartouches."
+        },
+        "selectedByPolicy": true,
+        "previousSourceReview": {
           "checkedDate": "2026-12-21",
           "result": "retenue",
           "note": "Configuration majoritaire retenue selon l’arbitrage validé ; COD-France recommande un chargeur différent depuis le 19 décembre. Les cinq niveaux de la configuration retenue sont documentés via COD-France."
-        },
-        "selectedByPolicy": true
+        }
       },
       "Rezi 12": {
         "mode": "multiplayer",
-        "verifiedAttachments": false,
+        "verifiedAttachments": true,
         "sources": [
           {
             "url": "https://www.cod-france.com/classes/mw4-rezi-12/",
-            "checkedDate": "2026-12-21",
+            "checkedDate": "2026-12-24",
             "notes": "Configuration principale à quatre accessoires et niveaux publiés. Cinquième emplacement laissé libre."
           },
           {
@@ -7308,6 +7329,11 @@
             "url": "https://www.cod-france.com/classes/mw4-jak-12/",
             "checkedDate": "2026-12-21",
             "notes": "Référence de déblocage pour l’accessoire nommé ; ne remplace pas la configuration sélectionnée."
+          },
+          {
+            "url": "https://wzstats.gg/best-loadouts/rezi-12-mw4",
+            "checkedDate": "2026-12-24",
+            "notes": "COD-France et WZStats (Multijoueur, polyvalent) concordent sur les quatre accessoires. Cinquième emplacement libre. Niveaux COD-France conservés car WZStats indique un niveau de moins pour chacun."
           }
         ],
         "catalogUnlocks": {
@@ -7415,11 +7441,11 @@
           "fallback": [],
           "checkedDate": "2026-12-21"
         },
-        "checkedDate": "2026-12-21",
+        "checkedDate": "2026-12-24",
         "sourceReview": {
-          "checkedDate": "2026-12-21",
-          "result": "retenue",
-          "note": "Classe COD-France retenue intégralement, avec quatre accessoires (cinquième emplacement libre)."
+          "checkedDate": "2026-12-24",
+          "result": "concordante",
+          "note": "COD-France et WZStats (Multijoueur, polyvalent) concordent sur les quatre accessoires. Cinquième emplacement libre. Niveaux COD-France conservés car WZStats indique un niveau de moins pour chacun."
         },
         "previousBuild": {
           "checkedDate": "2026-12-21",
@@ -7453,7 +7479,12 @@
           "source": "https://codmunity.gg/fr/loadout/knt-rezi-12-mw4-versatile",
           "reason": "Arbitrage selon les sources de référence validées."
         },
-        "selectedByPolicy": true
+        "selectedByPolicy": true,
+        "previousSourceReview": {
+          "checkedDate": "2026-12-21",
+          "result": "retenue",
+          "note": "Classe COD-France retenue intégralement, avec quatre accessoires (cinquième emplacement libre)."
+        }
       },
       "Warlord": {
         "mode": "multiplayer",
